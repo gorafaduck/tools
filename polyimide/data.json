@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T03:20:43+00:00",
+ "generated_at": "2026-11-29T02:06:03+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 42,
-  "paper": 92,
-  "preprint": 9
+  "paper": 93,
+  "preprint": 10
  },
  "tags": [
   "PSPI·리소그래피",
@@ -41,6 +41,53 @@
    "first_seen": "2026-11-28"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "A bionic strong and tough amphibious adhesive inspired by barnacles and articular cartilage",
+   "url": "https://doi.org/10.26599/nr.2026.94909211",
+   "source": "Nano Research",
+   "date": "2026-11-27",
+   "authors": [
+    "Wei Tian",
+    "Jiajia Deng",
+    "Jing Zheng",
+    "Zhongrong Zhou"
+   ],
+   "abstract": "Developing strong and tough amphibious adhesives that can achieve high adhesion strength in both dry and wet environments remains a major challenge. Herein, inspired by the hydrophobic–hydrophilic adhesion strategy of barnacle cement proteins and the fibre-reinforced load-bearing structure of articular cartilage, a bioinspired polyurethane adhesive (TA@WS2/PU) with strong, tough, and durable underwater adhesion was developed. In this system, catechol-containing chain extenders were introduced to provide robust substrate anchoring, while fluorinated polyimide segments induced pronounced microphase separation and generated low-surface-energy hydrophobic nanodomains for interfacial dewetting. Furthermore, tannic-acid-modified tungsten disulfide nanosheets (TA@WS2) were incorporated into the optimized polyurethane matrix to construct a cartilage-mimetic reinforcing network, in which high-aspect-ratio nanosheets acted as load-bearing skeletons and tannic-acid-rich surfaces formed dense hydrogen-bonding interactions with polyurethane chains. The resulting 10%-TA@WS2/PU adhesive (the addition of TA@WS2 is 10 wt.%) exhibited a tensile strength of 108 MPa, elongation at break of 1150%, and…",
+   "doi": "10.26599/nr.2026.94909211",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thick film",
+   "tags": [
+    "접착·신뢰성"
+   ],
+   "score": 3,
+   "first_seen": "2026-10-20"
+  },
+  {
+   "type": "preprint",
+   "origin": "OpenAlex",
+   "title": "A Flexible Electrolyte-Side-Gated Organic Transistor for Noninvasive Salivary Glucose Sensing",
+   "url": "https://doi.org/10.21203/rs.3.rs-11752820/v1",
+   "source": "Research Square",
+   "date": "2026-11-27",
+   "authors": [
+    "Masoud Nasehi",
+    "Zoheir Kordrostami",
+    "Mehdi Hosseini"
+   ],
+   "abstract": "Noninvasive monitoring of glucose in saliva offers a promising alternative to conventional blood-based measurements; however, the low physiological glucose concentration, matrix complexity, and interfacial instability of flexible sensors remain major challenges. Here, we report a flexible, low-voltage electrolyte side-gated organic transistor (ESGOT) on a polyimide substrate for salivary glucose detection. Interdigitated source–drain microelectrodes and a planar side gate were patterned by electroless copper deposition followed by galvanostatic silver electroplating (Cu/Ag). The channel is a solution-processed p-type Spiro-OMeTAD thin film doped with lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) and 4-tert-butylpyridine (tBP), while the on-chip Ag quasi-reference electrode is functionalized with glucose oxidase (GOx) encapsulated in a permselective Nafion matrix. Operating at V DS = − 1.0 V and V GS = − 0.8 V, the device enables interfacial oxidation of enzymatically generated hydrogen peroxide at the functionalized side gate, which modulates the effective gate potential and changes the channel current. The sensor exhibited a measurable response over 0.1–1000 µM, with a vali…",
+   "doi": "10.21203/rs.3.rs-11752820/v1",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 3,
+   "first_seen": "2026-11-29"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Polyimide Tape Market to Reach US$ 4.45 Billion by 2035 at 8.9%",
@@ -57,6 +104,29 @@
    ],
    "score": 4,
    "first_seen": "2026-11-27"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Tin hierarchy engineering in amorphous tin–zinc‐oxide for high performance flexible display backplanes",
+   "url": "https://doi.org/10.1002/flm2.70173",
+   "source": "FlexMat.",
+   "date": "2026-11-26",
+   "authors": [
+    "Goutham Raj Perumallapelli",
+    "Yeoungjin Chang",
+    "Narendra Naik Mude",
+    "Jin Hyuk Jang",
+    "Ravindra Naik Bukke"
+   ],
+   "abstract": "Tin hierarchy engineering in crystalline zinc oxide (c‐ZnO) semiconductors has emerged as an effective strategy to realize high‐performance, mechanically robust thin‐film transistors (TFTs) for next‐generation flexible display backplanes. In this work, we demonstrate solution‐processed, amorphous tin zinc oxide (a‐SnZnO) TFTs fabricated on both rigid glass and flexible polyimide (PI) substrates. Controlled incorporation of tin within the c‐ZnO matrix enables optimized carrier transport while preserving the amorphous phase, ensuring excellent uniformity and large‐area process compatibility. The a‐SnZnO TFTs fabricated on PI substrates exhibit electrical characteristics comparable to those on glass, confirming their suitability for flexible electronics. The flexible a‐SnZnO TFTs exhibits excellent electrical characteristics, with field effect mobility (μ FE) of 8.11 ± 1.22 cm 2 V −1 s −1, subthreshold swing at 187 ± 19 mV dec −1, threshold voltage of (V TH) at 1.31 ± 0.25 V, and ON–OFF current ratio (I ON / I OFF) of (1.10 ± 0.02) × 10 8. The devices show outstanding operational stability, with a minimal threshold voltage shift (Δ V TH) of ∼0.18 V under positive bias temperature str…",
+   "doi": "10.1002/flm2.70173",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [],
+   "score": 4,
+   "first_seen": "2026-11-29"
   },
   {
    "type": "news",
@@ -160,12 +230,14 @@
     "Ru Guo",
     "Dou Zhang"
    ],
-   "abstract": "High‐temperature capacitive energy storage requires polymer dielectrics to combine a wide optical bandgap (E g) with a high glass‐transition temperature (T g), properties that are often difficult to optimize simultaneously through conventional backbone design. Here, we introduce conformational mismatch into semi‐alicyclic polyimide copolymers and identify promising monomer combinations through a multistage workflow integrating machine‐learning prediction of T g, density‐functional‐theory calculations of electronic structure, and molecular‐dynamics analysis of chain conformations. Incorporating a methyl‐substituted diamine yields Co‐PI‐tC, in which local conformational mismatch modifies molecular fluctuations and chain packing while suppressing thermally activated charge transport. Conformational entropy estimates derived from atomic fluctuations quantitatively capture these changes and complement conventional structural and electronic descriptors. The resulting Co‐PI‐tC film combines a T g of 271.52°C with E g of 4.28 eV, delivers a discharged energy density of 8.6 J cm −3 at 200°C with 90% efficiency and retains 6.7 J cm −3 at 250°C, setting a high‐temperature energy‐storage reco…",
+   "abstract": "High-temperature capacitive energy storage requires polymer dielectrics to combine a wide optical bandgap (Eg) with a high glass-transition temperature (Tg), properties that are often difficult to optimize simultaneously through conventional backbone design. Here, we introduce conformational mismatch into semi-alicyclic polyimide copolymers and identify promising monomer combinations through a multistage workflow integrating machine-learning prediction of Tg, density-functional-theory calculations of electronic structure, and molecular-dynamics analysis of chain conformations. Incorporating a methyl-substituted diamine yields Co-PI-tC, in which local conformational mismatch modifies molecular fluctuations and chain packing while suppressing thermally activated charge transport. Conformational entropy estimates derived from atomic fluctuations quantitatively capture these changes and complement conventional structural and electronic descriptors. The resulting Co-PI-tC film combines a Tg of 271.52°C with Eg of 4.28 eV, delivers a discharged energy density of 8.6 J cm-3 at 200°C with 90% efficiency and retains 6.7 J cm-3 at 250°C, setting a high-temperature energy-storage record amon…",
    "doi": "10.1002/adma.75857",
    "cited_by": 0,
    "lang": "en",
    "query": "high glass transition temperature polyimide",
-   "tags": [],
+   "tags": [
+    "고내열성"
+   ],
    "score": 4,
    "first_seen": "2026-11-27"
   },
@@ -429,7 +501,7 @@
    "doi": "10.1016/j.compscitech.2026.111938",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide low temperature cure",
+   "query": "polyimide redistribution layer",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -798,7 +870,7 @@
    "doi": "10.21203/rs.3.rs-11420924/v1",
    "cited_by": 0,
    "lang": "en",
-   "query": "low transmittance polyimide",
+   "query": "polyimide wafer level packaging",
    "tags": [
     "PSPI·리소그래피"
    ],
@@ -2861,30 +2933,6 @@
    ],
    "score": 7,
    "first_seen": "2026-10-18"
-  },
-  {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "A bionic strong and tough amphibious adhesive inspired by barnacles and articular cartilage",
-   "url": "https://doi.org/10.26599/nr.2026.94909211",
-   "source": "Nano Research",
-   "date": "2026-09-23",
-   "authors": [
-    "Wei Tian",
-    "Jiajia Deng",
-    "Jing Zheng",
-    "Zhongrong Zhou"
-   ],
-   "abstract": "Abstract Developing strong and tough amphibious adhesives that can achieve high adhesion strength in both dry and wet environments remains a major challenge. Herein, inspired by the hydrophobic–hydrophilic adhesion strategy of barnacle cement proteins and the fibre-reinforced load-bearing structure of articular cartilage, a bioinspired polyurethane adhesive (TA@WS2/PU) with strong, tough, and durable underwater adhesion was developed. In this system, catechol-containing chain extenders were introduced to provide robust substrate anchoring, while fluorinated polyimide segments induced pronounced microphase separation and generated low-surface-energy hydrophobic nanodomains for interfacial dewetting. Furthermore, tannic-acid-modified tungsten disulfide nanosheets (TA@WS2) were incorporated into the optimized polyurethane matrix to construct a cartilage-mimetic reinforcing network, in which high-aspect-ratio nanosheets acted as load-bearing skeletons and tannic-acid-rich surfaces formed dense hydrogen-bonding interactions with polyurethane chains. The resulting 10%-TA@WS2/PU adhesive (the addition of TA@WS2 is 10 wt%) exhibited a tensile strength of 108 MPa, elongation at break of 11…",
-   "doi": "10.26599/nr.2026.94909211",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "polyimide temporary bonding debonding",
-   "tags": [
-    "접착·신뢰성"
-   ],
-   "score": 3,
-   "first_seen": "2026-10-20"
   },
   {
    "type": "paper",
