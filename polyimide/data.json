@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T02:06:03+00:00",
+ "generated_at": "2026-11-30T02:44:48+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 42,
-  "paper": 93,
+  "news": 43,
+  "paper": 94,
   "preprint": 10
  },
  "tags": [
@@ -22,6 +22,52 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Asahi Kasei and JNC to expand photosensitive polyimide production capacity",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHVPVHd1Uy12ZHdOZVZ2YThiSTNMdzBJMUJXdS1KS2plQ080ZFFFOU9SbGJsOWF1cnUtZktvSEdGUG1KbWRqeFVtQjVhN0NNUTRsQXYtVmVYVWNOYWRLTG5ENXBXU0hHRUw3M0dsYWlBX1FyS3p2QWRtQUpXeVZrT2R6N3d4RGlkN2xZdEVsUUYwSUJYU05IR2pYUHphb19BZWRXaVVFR01HVmF0SlFJLUtocFN0OWJpNmpSa3l1eVBoQlByOThUV9IBzwFBVV95cUxQUlQ0UVRsSW9HeHVVd2hoeFZIQ3Y0SlVTZGJ1UkxCY2RvbmJZTEVUQTJ6Um5JaC15TXdsUHRJNXFhUDFXYWUtM1ZWZlM5VG54ZXNSS25mdm1SRTF5Uk1NU0ZtU3VyTkxCX2txOGZSQkZVSk9vbjRMSmpHQjlaQ19ldXZydUZzX2huVzM1MFlkZ1Z1SWw3NUJmWXJLeGozTUpMMGh4b1dEeURoaHdIb1NQaS02Tll4eTJKRUJEdzBxVml1SHJmUDVJVy05UDdnNnc?oc=5",
+   "source": "Indian Chemical News",
+   "date": "2026-11-29",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide advanced packaging",
+   "tags": [
+    "PSPI·리소그래피",
+    "시장·기업"
+   ],
+   "score": 7,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Electronic determination of high-temperature thermal inactivation kinetics of human coronavirus 229E on sub-100 millisecond timescales",
+   "url": "https://doi.org/10.1038/s41598-026-82015-6",
+   "source": "Scientific Reports",
+   "date": "2026-11-29",
+   "authors": [
+    "Bahman K. Boroujeni",
+    "Simon T. Herrmann",
+    "Jan Frede",
+    "Rudolph Reimer",
+    "Luca D. Bertzbach",
+    "Hans Kleemann",
+    "Stephanie Pfaender"
+   ],
+   "abstract": "Abstract Thermal inactivation kinetics describe how fast a microbe loses infectivity when exposed to heat. Experimental data on the thermal stability of viruses at temperatures above 100 °C are scarce and hard to measure because biomolecules unfold or degrade within sub-seconds. This study describes virus inactivation kinetics up to 188.8 °C using a recently developed electronic system that generates millisecond transient heat waves with a flat peak on a flexible polyimide substrate. The inactivation rate constant of dried human coronavirus 229E (HCoV-229E) is extracted from the viral titers. Assuming first-order kinetics, both the Arrhenius and Eyring equations remain valid over 51–189 °C and fit the measured data, yielding an activation energy E a = 57.75 kJ mol − 1 , activation enthalpy Δ H = 54.65 kJ mol − 1 and entropy Δ S = -92.59 J mol − 1 K − 1 , with root-mean-square errors of 44.1% and 44.0%, respectively. The correlation between these thermodynamic parameters suggests that protein denaturation is the primary cause of inactivation. RT-qPCR did not reveal a substantial reduction in detectable viral RNA following millisecond-scale high-temperature heating. These results an…",
+   "doi": "10.1038/s41598-026-82015-6",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide low temperature cure",
+   "tags": [
+    "고내열성"
+   ],
+   "score": 4,
+   "first_seen": "2026-11-30"
+  },
   {
    "type": "news",
    "origin": "Google News",
@@ -190,7 +236,7 @@
    "doi": "10.1021/acsami.6c23337",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide temporary bonding debonding",
+   "query": "photosensitive polyimide",
    "tags": [],
    "score": 6,
    "first_seen": "2026-11-25"
@@ -382,7 +428,7 @@
    "doi": "10.58445/469egc55",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "low transmittance polyimide",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -501,7 +547,7 @@
    "doi": "10.1016/j.compscitech.2026.111938",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide redistribution layer",
+   "query": "polyimide semiconductor packaging",
    "tags": [
     "코팅·박막/후막"
    ],
