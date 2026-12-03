@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T16:50:15+00:00",
+ "generated_at": "2026-12-03T21:01:46+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 48,
-  "paper": 100,
+  "news": 49,
+  "paper": 101,
   "preprint": 11
  },
  "tags": [
@@ -52,7 +52,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide coating semiconductor",
+   "query": "polyimide advanced packaging",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
@@ -227,6 +227,31 @@
    "first_seen": "2026-12-02"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Toughness‐Informed Diamine Design Enables High‐Field Energy Storage in Semi‐Alicyclic Polyimides at 200°C",
+   "url": "https://doi.org/10.1002/aenm.71894",
+   "source": "Advanced Energy Materials",
+   "date": "2026-11-30",
+   "authors": [
+    "Guanghu He",
+    "Yuan Liu",
+    "Haoran Xie",
+    "Deng Hu",
+    "Yuting Wan",
+    "Dou Zhang",
+    "Hang Luo"
+   ],
+   "abstract": "Polyimides (PIs) are promising high‐temperature dielectrics, but their conjugated backbones facilitate charge transport, whereas conjugation‐disrupting alicyclic units can weaken interchain cohesion and mechanical toughness. Here, we combine data‐guided identification of a mechanical‐toughening motif with fluorination‐induced electronic regulation to address the mechanical and electrical limitations of high‐temperature PI dielectrics. Statistical analysis of 152 mechanical‐property records from 30 primary studies prioritized ether‐containing diamines as candidates for balancing strength and ductility. Three PIs were therefore synthesized from a common alicyclic dianhydride and structurally distinct diamines. Extending the ether‐containing segment enhanced conformational adaptability and stress dissipation, increasing the tensile toughness at 200°C from 32.9 to 325.4 MJ m −3. Subsequent trifluoromethyl substitution localized charge and suppressed thermally activated carrier transport while retaining a toughness of 115.8 MJ m −3. The resulting PI (TFPI) delivered a discharged energy density of 8.83 J cm −3 at 200°C, surpassing most reported polymer dielectrics under comparable condi…",
+   "doi": "10.1002/aenm.71894",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "high glass transition temperature polyimide",
+   "tags": [],
+   "score": 5,
+   "first_seen": "2026-12-03"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Asahi Kasei and JNC to expand photosensitive polyimide production capacity",
@@ -294,9 +319,9 @@
   },
   {
    "type": "preprint",
-   "origin": "arXiv",
+   "origin": "OpenAlex",
    "title": "Sulfur Plasma Opens Low-Temperature Reactive Sputtering to Diverse Sulfides",
-   "url": "https://arxiv.org/abs/2611.38622v1",
+   "url": "https://doi.org/10.48550/arxiv.2611.38622",
    "source": "arXiv",
    "date": "2026-11-28",
    "authors": [
@@ -306,9 +331,10 @@
     "Takahisa Omata"
    ],
    "abstract": "Reactive sputtering underpins oxide and nitride thin-film technologies, but an equivalent approach for sulfides has remained elusive. Elemental sulfur vapor comprises mainly poorly reactive S8 molecules, whereas H2S is highly toxic and can introduce hydrogen impurities. Here, sulfur plasma generated from elemental sulfur provides a H2S-free platform for extending reactive sputtering to sulfides. The plasma supplies dissociated sulfur species carrying high chemical energy to the growth surface at a rate controlled independently of the metal supply. These characteristics enable low-temperature crystal growth without post-annealing and control over film composition, while maintaining high deposition rates of metal atoms, typically 60-80% of those without sulfur supply. Using a single sulfur plasma source with W, Mo, Zn, and Cu metallic targets yields layered WS2 and MoS2 films grown at 300 °C with their van der Waals planes parallel to the substrate, including MoS2 on polyimide film. ZnS films exhibit reduced sulfur deficiency through adjustment of the metal-to-sulfur supply ratio, while Cu1.8S is deposited on unheated substrates. Sulfur plasma thus provides a reactive sulfur source…",
-   "doi": "",
+   "doi": "10.48550/arxiv.2611.38622",
+   "cited_by": 0,
    "lang": "en",
-   "query": "all:polyimide OR all:\"polyamic acid\" OR all:\"poly(amic acid)\"",
+   "query": "polyimide thin film processing",
    "tags": [
     "코팅·박막/후막",
     "시장·기업"
@@ -769,7 +795,7 @@
    "doi": "10.1002/pola.70396",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) solution coating film",
+   "query": "poly(amic acid) dielectric",
    "tags": [
     "저온경화"
    ],
@@ -852,7 +878,7 @@
    "doi": "10.1088/2631-7990/aebb75",
    "cited_by": 0,
    "lang": "en",
-   "query": "spin-coated polyimide film thickness",
+   "query": "polyimide low CTE film",
    "tags": [
     "시장·기업"
    ],
@@ -1098,6 +1124,24 @@
    ],
    "score": 4,
    "first_seen": "2026-11-13"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "[리포트 브리핑]PI첨단소재, 'ASP는 맑음, 전방 수요는 흐림' 목표가 25,000원 - 메리츠증권",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TW14MkxSS3BhcEVxMllVeXRPbW5ycUJVUjRra1F2eHhtY1VsZ283WHlqY19GUzJvRHRHQmRLM3ZOcW9wTUhkZ20telJWZWxEeWN1d2doRUhSekFE?oc=5",
+   "source": "뉴스핌",
+   "date": "2026-11-13",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "PI첨단소재",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-03"
   },
   {
    "type": "preprint",
@@ -1578,7 +1622,7 @@
    "doi": "10.1021/acssuschemeng.6c09184",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "polyimide low CTE film",
    "tags": [
     "저CTE·휨",
     "시장·기업",
