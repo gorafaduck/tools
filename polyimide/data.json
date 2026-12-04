@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T21:01:46+00:00",
+ "generated_at": "2026-12-04T10:41:57+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 49,
-  "paper": 101,
-  "preprint": 11
+  "paper": 102,
+  "preprint": 12
  },
  "tags": [
   "PSPI·리소그래피",
@@ -22,6 +22,59 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Dynamic-static coordination-crosslinked hybrid polyimides with ultrahigh thermal stability and closed-loop recyclability",
+   "url": "https://doi.org/10.1007/s42114-026-02210-x",
+   "source": "Advanced Composites and Hybrid Materials",
+   "date": "2026-12-03",
+   "authors": [
+    "Rui Shang",
+    "Peiyan Zhang",
+    "Di Wu",
+    "Xiuting Li",
+    "Xin Zhao",
+    "Jie Dong",
+    "Qinghua Zhang"
+   ],
+   "abstract": "Achieving both ultrahigh glass transition temperature ( T g ) and closed-loop recyclability in polymers remains challenging. Here, we report a “quasi-static” crosslinking strategy using a copper-benzimidazole network in a polyimide backbone with bulky -CF 3 groups adjacent to benzimidazole sites. These -CF 3 groups create free volume for segmental motion, facilitating dynamic exchange of coordination bonds under heating. The resulting polyimide-Cu50% film exhibits a record-high T g of 430 °C for a dynamic polymer network, along with a Young’s modulus of 4.4 GPa, tensile strength of 128 MPa, and excellent fatigue resistance (residual strain < 0.5% after 20 cycles). Thanks to suppressed ion motion and dipolar relaxation, polyimide-Cu50% exhibits lower loss tangent and higher breakdown strength than neat polyimide at ambient temperature, with stable dielectric properties from − 150 to 250 °C. Upon heating to ~ 200 °C, the network becomes dynamic, yielding over three times the elongation at break of neat polyimide while remaining higher strength and modulus. The film can be completely depolymerized by mild ethylenediaminetetraacetic acid (EDTA) treatment despite excellent solvent resi…",
+   "doi": "10.1007/s42114-026-02210-x",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "저온경화",
+    "고내열성"
+   ],
+   "score": 8,
+   "first_seen": "2026-12-04"
+  },
+  {
+   "type": "preprint",
+   "origin": "arXiv",
+   "title": "Activated Cellulose-Enabled Multilayer Fluorinated Polyimide Film for High-Temperature Energy Storage",
+   "url": "https://arxiv.org/abs/2612.05456v1",
+   "source": "arXiv",
+   "date": "2026-12-03",
+   "authors": [
+    "Yao Su",
+    "Xin Yang",
+    "Yongbo Fan",
+    "Weijia Wang",
+    "Huiqing Fan"
+   ],
+   "abstract": "High-temperature polymer dielectrics are attractive for capacitive energy storage, yet their performance is often constrained by the trade-off between relative permittivity and breakdown strength. Here, a functional trilayer film is developed using cellulose-fluorinated polyimide shield and KNbO3/fluorinated polyimide core to improve polarization and high-field insulation simultaneously. Hydrogen-bonding interactions between cellulose and FPI improve the thermomechanical stability, while the KNbO3 platelets enhance dielectric polarization. Meanwhile, the multilayer interfaces redistribute the local electric field and retard electrical-tree propagation. The optimized trilayer film delivers a discharged energy density 4.53 J cm-3 at 200 °C, with the charge-discharged efficiency over 90% at 100 Hz. This work offers a feasible route toward capacitive energy storage for next generation power electronics.",
+   "doi": "10.1016/j.est.2026.125457",
+   "lang": "en",
+   "query": "all:polyimide OR all:\"polyamic acid\" OR all:\"poly(amic acid)\"",
+   "tags": [
+    "저온경화",
+    "고내열성"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-04"
+  },
   {
    "type": "news",
    "origin": "Google News",
@@ -52,7 +105,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide advanced packaging",
+   "query": "polyimide coating semiconductor",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
@@ -290,7 +343,7 @@
    "doi": "10.1038/s41598-026-82015-6",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "polyimide thick film",
    "tags": [
     "고내열성"
    ],
@@ -319,9 +372,9 @@
   },
   {
    "type": "preprint",
-   "origin": "OpenAlex",
+   "origin": "arXiv",
    "title": "Sulfur Plasma Opens Low-Temperature Reactive Sputtering to Diverse Sulfides",
-   "url": "https://doi.org/10.48550/arxiv.2611.38622",
+   "url": "https://arxiv.org/abs/2611.38622v1",
    "source": "arXiv",
    "date": "2026-11-28",
    "authors": [
@@ -331,10 +384,9 @@
     "Takahisa Omata"
    ],
    "abstract": "Reactive sputtering underpins oxide and nitride thin-film technologies, but an equivalent approach for sulfides has remained elusive. Elemental sulfur vapor comprises mainly poorly reactive S8 molecules, whereas H2S is highly toxic and can introduce hydrogen impurities. Here, sulfur plasma generated from elemental sulfur provides a H2S-free platform for extending reactive sputtering to sulfides. The plasma supplies dissociated sulfur species carrying high chemical energy to the growth surface at a rate controlled independently of the metal supply. These characteristics enable low-temperature crystal growth without post-annealing and control over film composition, while maintaining high deposition rates of metal atoms, typically 60-80% of those without sulfur supply. Using a single sulfur plasma source with W, Mo, Zn, and Cu metallic targets yields layered WS2 and MoS2 films grown at 300 °C with their van der Waals planes parallel to the substrate, including MoS2 on polyimide film. ZnS films exhibit reduced sulfur deficiency through adjustment of the metal-to-sulfur supply ratio, while Cu1.8S is deposited on unheated substrates. Sulfur plasma thus provides a reactive sulfur source…",
-   "doi": "10.48550/arxiv.2611.38622",
-   "cited_by": 0,
+   "doi": "",
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "all:polyimide OR all:\"polyamic acid\" OR all:\"poly(amic acid)\"",
    "tags": [
     "코팅·박막/후막",
     "시장·기업"
@@ -443,7 +495,7 @@
    "doi": "10.1002/flm2.70173",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "polyimide spin coating",
    "tags": [],
    "score": 4,
    "first_seen": "2026-11-29"
@@ -1438,7 +1490,7 @@
    "doi": "10.1002/advs.78699",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "polyimide low CTE film",
    "tags": [],
    "score": 5,
    "first_seen": "2026-11-11"
