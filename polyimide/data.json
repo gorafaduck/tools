@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T02:56:29+00:00",
+ "generated_at": "2026-12-06T02:22:42+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 49,
+  "news": 50,
   "paper": 102,
   "preprint": 12
  },
@@ -371,6 +371,25 @@
    "first_seen": "2026-12-02"
   },
   {
+   "type": "news",
+   "origin": "Google News",
+   "title": "감광성 폴리이미드(PSPI) 시장 규모 및 성장 | 2035년",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMllWdHNaZjlzam9fbnNkbTRmMHRkZFQxN3o5QTZpZ0hoNDY5QkNLS25zUUwtcHdLb3VSWHFYT3dVQTlnVUZUQUR3NFFvcDN2UU1rV1Bmck9GRElFVVZ4eEtBTjBuVXZVUFdBdkRqSzFqNzRNeDFib3NQWFdXd3VnLXllUXUwNERHSzZFN1BXcjU0NTQzUzdtcHl5Z19qQQ?oc=5",
+   "source": "Market Growth Reports",
+   "date": "2026-11-28",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 코팅",
+   "tags": [
+    "PSPI·리소그래피",
+    "시장·기업"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-06"
+  },
+  {
    "type": "preprint",
    "origin": "arXiv",
    "title": "Sulfur Plasma Opens Low-Temperature Reactive Sputtering to Diverse Sulfides",
@@ -495,7 +514,7 @@
    "doi": "10.1002/flm2.70173",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide spin coating",
+   "query": "low transmittance polyimide",
    "tags": [],
    "score": 4,
    "first_seen": "2026-11-29"

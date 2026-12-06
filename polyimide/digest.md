@@ -1,10 +1,10 @@
 # 반도체 패키징용 폴리이미드 동향 다이제스트
 
-- 생성일: 2026-12-05
-- 최근 7일 신규 수집: 21건 / 전체 보관: 163건
+- 생성일: 2026-12-06
+- 최근 7일 신규 수집: 21건 / 전체 보관: 164건
 - 웹 뷰어: https://gorafaduck.github.io/tools/polyimide/
 
-**주제 분포:** 시장·기업 11, PSPI·리소그래피 8, 고내열성 5, 코팅·박막/후막 3, 저온경화 2, 접착·신뢰성 2, 저CTE·휨 1, RDL·Fan-out 1, HBM·칩렛 1
+**주제 분포:** 시장·기업 11, PSPI·리소그래피 9, 고내열성 5, 코팅·박막/후막 3, 저온경화 2, 접착·신뢰성 2, 저CTE·휨 1, RDL·Fan-out 1, HBM·칩렛 1
 
 ## 📰 뉴스 (8)
 
@@ -14,7 +14,7 @@
 - [Asahi Kasei and JNC to expand photosensitive polyimide production](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbU1abTdZY09jVE5Wd2VQd3puNHhsZ0xfRmttNms5WktIbHdyMExHalhJTi1NLVVJcjY5TGVSTXQ4c085akxoQl9mZE41bldtcGJXbmVUQzRMU2h3S2lWTG1BemV6MEJKeEIzS1kxb3RVTkZDZnF2cDBtRTdJb0VjUFZZQ1JMeDV6VWtqNlZueTlLazNackdjLU16TGU?oc=5) — 2026-11-30 · ChemEngOnline `PSPI·리소그래피` `시장·기업`
 - [Polyimide Photosensitive Adhesive Film Market Outlook](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWklSWlJLMkhSekhNMzRsbGF3aWFiSWRZdUZwY0tYUHQ5UGtUUG9mcW52RUdvZUJqVkVfRWxtdDJMUlhLb3BlRml2WHY2M2RYdVNfMVVoRVpHNVk0VVkxUlE3LTBNOXdqZ0pBWEJOOU5vN2k2TGVpc1B4Sml1MGV1cVJTazZ2SDRRbjdHUTdNaVFBUGs?oc=5) — 2026-11-30 · openPR.com `PSPI·리소그래피` `시장·기업`
 - [Asahi Kasei and JNC to expand photosensitive polyimide production capacity](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcHVPVHd1Uy12ZHdOZVZ2YThiSTNMdzBJMUJXdS1KS2plQ080ZFFFOU9SbGJsOWF1cnUtZktvSEdGUG1KbWRqeFVtQjVhN0NNUTRsQXYtVmVYVWNOYWRLTG5ENXBXU0hHRUw3M0dsYWlBX1FyS3p2QWRtQUpXeVZrT2R6N3d4RGlkN2xZdEVsUUYwSUJYU05IR2pYUHphb19BZWRXaVVFR01HVmF0SlFJLUtocFN0OWJpNmpSa3l1eVBoQlByOThUV9IBzwFBVV95cUxQUlQ0UVRsSW9HeHVVd2hoeFZIQ3Y0SlVTZGJ1UkxCY2RvbmJZTEVUQTJ6Um5JaC15TXdsUHRJNXFhUDFXYWUtM1ZWZlM5VG54ZXNSS25mdm1SRTF5Uk1NU0ZtU3VyTkxCX2txOGZSQkZVSk9vbjRMSmpHQjlaQ19ldXZydUZzX2huVzM1MFlkZ1Z1SWw3NUJmWXJLeGozTUpMMGh4b1dEeURoaHdIb1NQaS02Tll4eTJKRUJEdzBxVml1SHJmUDVJVy05UDdnNnc?oc=5) — 2026-11-29 · Indian Chemical News `PSPI·리소그래피` `시장·기업`
-- [[장중수급포착] PI첨단소재, 외국인/기관 동시 순매수… 주가 +6.41%](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZSkxDeTZJcXFaUXVWRl9MM21UcTY0YVZSUTdDLXJveWR4ekxZaFFqMDNwSEhsalJmOXA4QzhHSUhaZDRIZW0yb2l2VVFYMFBlTU4wel9CZXUxYXVm?oc=5) — 2026-11-27 · 뉴스핌 `시장·기업`
+- [감광성 폴리이미드(PSPI) 시장 규모 및 성장 | 2035년](https://news.google.com/rss/articles/CBMingFBVV95cUxOMllWdHNaZjlzam9fbnNkbTRmMHRkZFQxN3o5QTZpZ0hoNDY5QkNLS25zUUwtcHdLb3VSWHFYT3dVQTlnVUZUQUR3NFFvcDN2UU1rV1Bmck9GRElFVVZ4eEtBTjBuVXZVUFdBdkRqSzFqNzRNeDFib3NQWFdXd3VnLXllUXUwNERHSzZFN1BXcjU0NTQzUzdtcHl5Z19qQQ?oc=5) — 2026-11-28 · Market Growth Reports `PSPI·리소그래피` `시장·기업`
 - [[리포트 브리핑]PI첨단소재, 'ASP는 맑음, 전방 수요는 흐림' 목표가 25,000원 - 메리츠증권](https://news.google.com/rss/articles/CBMiXEFVX3lxTE90TW14MkxSS3BhcEVxMllVeXRPbW5ycUJVUjRra1F2eHhtY1VsZ283WHlqY19GUzJvRHRHQmRLM3ZOcW9wTUhkZ20telJWZWxEeWN1d2doRUhSekFE?oc=5) — 2026-11-13 · 뉴스핌 `시장·기업`
 
 ## 📄 논문 (10)
