@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T02:22:42+00:00",
+ "generated_at": "2026-12-07T02:34:59+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 50,
-  "paper": 102,
+  "news": 51,
+  "paper": 103,
   "preprint": 12
  },
  "tags": [
@@ -22,6 +22,51 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1hpTFg2R3hRbS1ZdXMzaFZTbW9zYVlQTVZLbkE0ZnNsdTdqdV9hWHBkQzJaUUd0TmEtaEdGMFE1VVpVZmVSSFEwNENIQ1E3U2JLNTRwQmpuN2RCVHBqb05FNTJUSVlEYWFLNTlybGVBZE1sWHJDMzZzaExIUF9MMnFNMF9yR0tQeVJxaE1nNUpuTUM2dTZXYVd6QWdPZw?oc=5",
+   "source": "digitimes",
+   "date": "2026-12-07",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide advanced packaging",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Multi-scale control strategies for low dielectric polyimide films: Molecular design, filler composition, and porous structure",
+   "url": "https://doi.org/10.1177/09540083261515328",
+   "source": "High Performance Polymers",
+   "date": "2026-12-06",
+   "authors": [
+    "Lijun Quan",
+    "Chunshuang Chi",
+    "Zhifeng Li",
+    "Guoli Shen",
+    "Kai Wang"
+   ],
+   "abstract": "Polyimide (PI) has become the preferred material for microelectronic interlayer media due to its excellent thermal stability, mechanical strength, chemical inertness, and electrical insulation. With the miniaturization of integrated circuit manufacturing processes and the improvement of chip integration, traditional aromatic PI can no longer meet the demand for ultra-low dielectric performance in high-frequency and high-speed transmission. Improving the dielectric performance of PI has become an inevitable trend in its application development. This review focuses on two main strategies: intrinsic modification and the construction of porous structures. This paper reviews the research progress of low-dielectric PI, sorts out the mechanisms and regulation laws of reducing dielectric constant and dielectric loss. This paper analyzes the synergistic influence of factors such as molecular polarizability on dielectric properties, compares the advantages and disadvantages of different modification paths, and points out that there are key bottlenecks in the current balance of dielectric-mechanical-thermal stability, large-scale production, and environmental reliability of ultra-low dielect…",
+   "doi": "10.1177/09540083261515328",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "저유전(Dk/Df)",
+    "접착·신뢰성",
+    "고내열성"
+   ],
+   "score": 19,
+   "first_seen": "2026-12-07"
+  },
   {
    "type": "paper",
    "origin": "OpenAlex",
@@ -343,7 +388,7 @@
    "doi": "10.1038/s41598-026-82015-6",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "high heat resistance polyimide film",
    "tags": [
     "고내열성"
    ],
@@ -363,7 +408,7 @@
    ],
    "abstract": "The transition towards more‐electric and all‐electric aircraft and advanced space power systems is driving the adoption of kilovolt‐class distribution architectures to enable megawatt‐level power transfer with reduced conductor mass. Medium‐voltage (MV) and medium‐voltage direct current (MVDC) power cables are therefore becoming critical elements in future aerospace platforms. However, operation at elevated voltages in low‐pressure, vacuum and radiation environments fundamentally alters insulation behaviour and accelerates degradation mechanisms that are not encountered in terrestrial systems. This review focuses specifically on the insulation physics governing MV power cables under aerospace environmental stresses. The effects of reduced pressure on partial discharge inception, corona activity, surface tracking, internal void discharge and dielectric heating are examined, with emphasis on waveform and frequency influences associated with wide‐bandgap power electronics. Space radiation effects on polymeric cable insulation—including chemical, mechanical and electrical degradation pathways—are also analysed, highlighting the synergistic interaction between ionising radiation and el…",
    "doi": "10.1049/hve2.70267",
-   "cited_by": 0,
+   "cited_by": 1,
    "lang": "en",
    "query": "light shielding polyimide",
    "tags": [],
@@ -448,7 +493,7 @@
    "doi": "10.26599/nr.2026.94909211",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "polyimide temporary bonding debonding",
    "tags": [
     "접착·신뢰성"
    ],
@@ -821,6 +866,34 @@
    "cited_by": 0,
    "lang": "en",
    "query": "photosensitive polyimide",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Aqueous synthesis of chemically diverse photo-patternable polyimide dielectrics for IGZO thin-film transistor arrays and functional logic gates",
+   "url": "https://doi.org/10.1016/j.cej.2026.184451",
+   "source": "Chemical Engineering Journal",
+   "date": "2026-11-20",
+   "authors": [
+    "Subin Yoon",
+    "Yonghyun Albert Kwon",
+    "Min Ah Kwak",
+    "Minki Choi",
+    "Yu Jin Jeong",
+    "Min Sub Kim",
+    "Sang Woo Park",
+    "Yunho Kim"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.cej.2026.184451",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "poly(amic acid) dielectric",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -2075,34 +2148,6 @@
    ],
    "score": 6,
    "first_seen": "2026-11-15"
-  },
-  {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Aqueous synthesis of chemically diverse photo-patternable polyimide dielectrics for IGZO thin-film transistor arrays and functional logic gates",
-   "url": "https://doi.org/10.1016/j.cej.2026.184451",
-   "source": "Chemical Engineering Journal",
-   "date": "2026-11-01",
-   "authors": [
-    "Subin Yoon",
-    "Yonghyun Albert Kwon",
-    "Min Ah Kwak",
-    "Minki Choi",
-    "Yu Jin Jeong",
-    "Min Sub Kim",
-    "Sang Woo Park",
-    "Yunho Kim"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.cej.2026.184451",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [
-    "코팅·박막/후막"
-   ],
-   "score": 6,
-   "first_seen": "2026-11-21"
   },
   {
    "type": "paper",
