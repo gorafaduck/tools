@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T02:34:59+00:00",
+ "generated_at": "2026-12-08T07:09:48+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 51,
-  "paper": 103,
+  "news": 52,
+  "paper": 107,
   "preprint": 12
  },
  "tags": [
@@ -23,6 +23,32 @@
  ],
  "items": [
   {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Benzimidazole- and Catechol-Functionalized Photosensitive Polyimide for Palladium-Free Electroless Metallization toward Flexible Electronics and Energy Storage",
+   "url": "https://doi.org/10.1021/acsami.6c17286",
+   "source": "ACS Applied Materials & Interfaces",
+   "date": "2026-12-08",
+   "authors": [
+    "Wei Jie Mo",
+    "Ze Ping Zhang",
+    "Wen Hong Ruan",
+    "Min Zhi Rong"
+   ],
+   "abstract": "Abstract The growing demand for flexible electronics and high-energy-density batteries calls for efficient, cost-effective, and environmentally benign selective metallization on polymer substrates. Conventional methods, however, suffer from complex procedures, high costs, and reliance on toxic palladium catalysts. Herein, a novel photosensitive polyimide bearing benzimidazole main-chain moieties and catechol side-chain grafts is developed for rapid, palladium-free, and area-selective electroless copper plating. The benzimidazole units anchor Ag+ ions, and their combined photoinduced electron transfer with catechol groups under UV irradiation reduces Ag+ to catalytically active Ag nanoparticles, initiating autocatalytic copper deposition. Beyond the excellent mechanical strength (104.3 MPa) and superior thermal stability (&gt;520 °C), the BIMPI-2OH film also exhibits high transparency and good solubility, overcoming typical drawbacks of conventional thermosetting polyimides. Meanwhile, the deposited copper layers show low roughness (average roughness = 12.30 nm), strong adhesion (level 5B), excellent conductivity (1.780 × 10−6 Ω cm), and outstanding bending durability (&gt;3.4 mill…",
+   "doi": "10.1021/acsami.6c17286",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "PSPI·리소그래피",
+    "접착·신뢰성",
+    "고내열성"
+   ],
+   "score": 12,
+   "first_seen": "2026-12-08"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
@@ -39,6 +65,30 @@
    ],
    "score": 6,
    "first_seen": "2026-12-07"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Flexible p-SnSe and n-SnSe2 Thin-Film Thermoelectric Elements Produced via Vacuum Thermal Evaporation",
+   "url": "https://doi.org/10.1021/acsomega.6c07271",
+   "source": "ACS Omega",
+   "date": "2026-12-07",
+   "authors": [
+    "Fabiola De Bray Sánchez",
+    "Santhamma Maileppallil Thankamma Nair",
+    "Enue Barrios Salgado",
+    "Padmanabhan Karunakaran Nair"
+   ],
+   "abstract": "Abstract Tin selenide (SnSe) has attracted increasing attention as a thermoelectric material due to its excellent properties and its potential for use in lightweight, nontoxic, and scalable portable devices. However, the fabrication of SnSe thin films using scalable vacuum deposition techniques remains challenging, as it often leads to mixed-phase compositions such as SnSe–SnSe2–Sn2Se3. These phases have uncertain p- or n-type electrical conductivities (σ), which limit their commercial viability. In this work, p-type SnSe thin films of 200 nm thickness were deposited on glass and polyimide flexible substrates by vacuum thermal evaporation, controlling the rate of deposition and substrate temperature to ascertain the composition and hence its σ. The films showed an orthorhombic crystal structure, SnSe (ORT), and a σ (p-type) of 0.14–0.18 Ω–1 cm–1. Through thermal processing at 280 °C in the presence of selenium, these films were transformed into n-type SnSe2 with a σ of 2.3 to 8.4 Ω–1 cm–1. The Seebeck coefficient varied from +510 to +620 μV K–1 for the p-SnSe films and from −390 to −420 μV K–1 for the n-SnSe2 films. This facilitated the formation of three series-connected p/n ther…",
+   "doi": "10.1021/acsomega.6c07271",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thick film",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-08"
   },
   {
    "type": "paper",
@@ -66,6 +116,24 @@
    ],
    "score": 19,
    "first_seen": "2026-12-07"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Polyimide Film Market Size, Share & Forecast 2036",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WX2VnTDFyT0x5OGtxd2dQdFJoaURBZHNuaVZGN2JSbEVtdGRJTEdRYnh4WXRLNWljZ0xOQ2dMd1ROQUYxeTRkeEFOb3ducGlTRGtSRkNXM1FCU3RWZ0kwLQ?oc=5",
+   "source": "Fact.MR",
+   "date": "2026-12-06",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide coating semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-08"
   },
   {
    "type": "paper",
@@ -121,6 +189,27 @@
    "first_seen": "2026-12-04"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Graphene-Based Broadband Terahertz Absorption Using Coupled Resonators: Polarization and Angular Stability Analysis",
+   "url": "https://tesjournal.com/index.php/home/article/view/80",
+   "source": "Transactions on Electromagnetic Spectrum",
+   "date": "2026-12-03",
+   "authors": [
+    "Ebrahim Asadi",
+    "Mousa Abdollahvand",
+    "Sima Sobhi-Givi"
+   ],
+   "abstract": "This study presents a graphene-based broadband terahertz (THz) absorber designed to achieve high absorption over a wide frequency range. The proposed structure consists of five graphene resonators arranged symmetrically on a polyimide dielectric substrate, backed by a copper ground plane. The unit cell has dimensions of 20 × 20 μm², while the dielectric layer has a thickness of 10 μm. The electromagnetic response of the structure is numerically investigated by examining its absorption characteristics and electric-field distributions. The results demonstrate that the proposed absorber achieves a maximum absorption of approximately 98%, with absorption levels remaining above 90% over a frequency range of approximately 3.0–4.0 THz. This corresponds to an absolute bandwidth of 1.0 THz and a fractional bandwidth of 28.57%. The contribution of individual resonators to the broadband response is also examined, revealing that the central square and outer rectangular elements support resonances at different frequency regions. Furthermore, the effects of polarization and incident angles are evaluated under TE and TM excitation. The results indicate that the structure maintains a relatively s…",
+   "doi": "",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [],
+   "score": 2,
+   "first_seen": "2026-12-08"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Asahi Kasei Partners with JNC to Expand Photosensitive Polyimide Capacity",
@@ -157,6 +246,35 @@
    ],
    "score": 10,
    "first_seen": "2026-12-02"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Preparation and Properties of High-Temperature-Resistant Soluble Thermoplastic Polyimide Resin",
+   "url": "https://doi.org/10.1088/1742-6596/3353/5/052030",
+   "source": "Journal of Physics: Conference Series",
+   "date": "2026-12-01",
+   "authors": [
+    "Guofen Xu",
+    "Zhenqiang Huang",
+    "Jian Qi",
+    "Lei Wang",
+    "Long Yan",
+    "Wenjie Yuan",
+    "Peiyuan Zhu",
+    "Guoqiang Kong"
+   ],
+   "abstract": "Abstract A series of processable, heat-resistant, soluble thermoplastic polyimide (TPI) resins with controllable molecular weight were designed and synthesized via a two-step “solution polycondensation-imidization” route, using 6FDA and asymmetric α-BPDA as dianhydride monomers, 6FODA (containing flexible ether linkages and trifluoromethyl groups) as diamine monomer, and phthalic anhydride (PA) as a non-reactive end-capper to regulate the degree of polymerization. The resin structures and properties were systematically characterized by Fourier transform infrared spectroscopy, rotational viscometry, dynamic mechanical analysis, and universal testing machines. The results show that the obtained TPI exhibits a glass transition temperature of 325 °C and is soluble in common organic solvents such as DMAc and DMF at room temperature. The molded specimens display an unnotched impact strength of 29.3 kJ/m 2 , tensile strength and modulus of 124.2 MPa and 4.918 GPa, flexural strength and modulus of 149.6 MPa and 4.742 GPa, elongation at break of 3.46%, and compressive strength of 250.4 MPa. The resin combines excellent heat resistance with good processability, showing promising potential f…",
+   "doi": "10.1088/1742-6596/3353/5/052030",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "저온경화",
+    "고내열성"
+   ],
+   "score": 8,
+   "first_seen": "2026-12-08"
   },
   {
    "type": "news",
@@ -1153,6 +1271,24 @@
    "first_seen": "2026-11-18"
   },
   {
+   "type": "news",
+   "origin": "Google News",
+   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 박막",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-10-13"
+  },
+  {
    "type": "paper",
    "origin": "Crossref",
    "title": "Rigid‐Flexible Synergized Semi‐Crystalline Polyimide Dielectrics for High‐Temperature Capacitive Energy Storage",
@@ -1604,24 +1740,6 @@
    ],
    "score": 4,
    "first_seen": "2026-11-10"
-  },
-  {
-   "type": "news",
-   "origin": "Google News",
-   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
-   "source": "Fortune Business Insights",
-   "date": "2026-11-09",
-   "authors": [],
-   "abstract": "",
-   "doi": "",
-   "lang": "ko",
-   "query": "폴리이미드 박막",
-   "tags": [
-    "시장·기업"
-   ],
-   "score": 4,
-   "first_seen": "2026-10-13"
   },
   {
    "type": "paper",
