@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T07:09:48+00:00",
+ "generated_at": "2026-12-09T05:46:36+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 52,
-  "paper": 107,
+  "paper": 109,
   "preprint": 12
  },
  "tags": [
@@ -89,6 +89,35 @@
    ],
    "score": 5,
    "first_seen": "2026-12-08"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Advances in Thin‐Film Graphene Neurotechnology for Chronic Nerve Stimulation and Recording",
+   "url": "https://doi.org/10.1002/smll.76798",
+   "source": "Small",
+   "date": "2026-12-07",
+   "authors": [
+    "Nicola Ria",
+    "Bruno Rodríguez‐Meana",
+    "Eduard Masvidal‐Codina",
+    "David Andreu",
+    "Jose Crugeiras",
+    "Lucie William",
+    "Anna Graf",
+    "Xavi Illa"
+   ],
+   "abstract": "Neurotechnology is being explored for restoring sensorimotor functions after paralysis or amputation, which requires peripheral nerve interfaces that are selective, bidirectional, and chronically stable. Reduced graphene oxide (rGO)-based microelectrodes offer low impedance and a high charge-injection limit; however, chronic in vivo intraneural performance has been limited by the use of polymer-only encapsulations, which in thin-film form are susceptible to delamination and swelling, potentially compromising electrode functionality over time and due to electrode displacements outside the nerve. Here, we introduce a 10 µm-thick transversal intrafascicular multichannel electrode (TIME) with a hybrid polyimide-Al2O3 encapsulation engineered to improve fabrication yield, electrode-to-electrode uniformity, device stability, and tissue anchoring to minimize electrode displacements. In vitro, devices maintained near-ideal capacitive behaviour after accelerated ageing (3 months in PBS at 57°C) and sustained 109 biphasic electrical pulses without detectable electrochemical degradation. In vivo, the arrays recorded compound nerve action potentials after one month and enabled selective activ…",
+   "doi": "10.1002/smll.76798",
+   "cited_by": 1,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "코팅·박막/후막",
+    "접착·신뢰성"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09"
   },
   {
    "type": "paper",
@@ -246,6 +275,32 @@
    ],
    "score": 10,
    "first_seen": "2026-12-02"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Research Status of Low-Dielectric High-Performance Fiber Materials",
+   "url": "https://doi.org/10.1088/1742-6596/3353/5/052012",
+   "source": "Journal of Physics Conference Series",
+   "date": "2026-12-01",
+   "authors": [
+    "ZF Liu",
+    "WH Zhong",
+    "MJ Yu",
+    "Q N Liu",
+    "XY Peng",
+    "Y Dai"
+   ],
+   "abstract": "With the rapid development of 5G communications, high-frequency electronic devices and aerospace technology, high-performance fibre materials with low dielectric constant (ε<3.0) and low loss tangent (tanδ<0.005) have become a key area of research. This paper briefly outlines the classification of high-performance fibres; it compares the properties of typical high-performance fibres, whilst also introducing the dielectric constant and methods for achieving low dielectric properties in materials. It provides a systematic review of research progress on low-dielectric glass fibres, ceramic fibres, polyimide fibres and PBO fibres. It outlines future trends in the development of low-dielectric high-performance fibres. Through this summary and outlook, the paper provides theoretical support and relevant technical guidance for the application of next-generation high-performance fibres in high-frequency electronic devices and extreme environments.",
+   "doi": "10.1088/1742-6596/3353/5/052012",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide spin coating",
+   "tags": [
+    "저유전(Dk/Df)"
+   ],
+   "score": 10,
+   "first_seen": "2026-12-09"
   },
   {
    "type": "paper",
@@ -435,7 +490,7 @@
    "doi": "10.1021/acs.macromol.6c02222",
    "cited_by": 0,
    "lang": "en",
-   "query": "high glass transition temperature polyimide",
+   "query": "polyimide low temperature cure",
    "tags": [
     "고내열성"
    ],
