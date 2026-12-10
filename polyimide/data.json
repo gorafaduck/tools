@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T05:46:36+00:00",
+ "generated_at": "2026-12-10T09:39:51+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 52,
-  "paper": 109,
-  "preprint": 12
+  "paper": 110,
+  "preprint": 13
  },
  "tags": [
   "PSPI·리소그래피",
@@ -22,6 +22,33 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "preprint",
+   "origin": "arXiv",
+   "title": "Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design",
+   "url": "https://arxiv.org/abs/2612.15011v1",
+   "source": "arXiv",
+   "date": "2026-12-09",
+   "authors": [
+    "Johanna Byloff",
+    "Vivek Devulapalli",
+    "Claus O. W. Trost",
+    "Rebecca Janknecht",
+    "Stephan S. A. Gerstl",
+    "Alla Sologubenko",
+    "Barbara Putz"
+   ],
+   "abstract": "The mechanical reliability of functional thin-film heterostructures is fundamentally governed by the integrity of their interfaces. The atomic arrangement at and across the interface defines the adhesion between the two phases and is therefore a primary concern in system design. The present work reports the effect of an ultra-thin, atomic layer deposited (ALD) AlOxHy interlayer (0.14-25 nm thick), introduced between the aluminum film and the polymer, on the particular microstructural configuration of the interface region. The aluminum-polyimide (Al-PI) interface is studied using advanced high-resolution techniques - atom probe tomography (APT) and high-resolution (scanning) transmission electron microscopy (HR-(S)TEM), complemented by electron energy loss spectroscopy (EELS). Four distinctly different regimes of the resulting interfacial phase configuration are identified. Fragmentation analysis confirms that the introduction of an ALD wetting layer with controllable morphology at the Al-PI interface substantially improves adhesive characteristics of the system (35% higher interfacial shear strength and, for the 10 nm interlayer, a 2.7-fold higher adhesion energy). A mechanistic f…",
+   "doi": "",
+   "lang": "en",
+   "query": "all:polyimide OR all:\"polyamic acid\" OR all:\"poly(amic acid)\"",
+   "tags": [
+    "코팅·박막/후막",
+    "접착·신뢰성"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-10"
+  },
   {
    "type": "paper",
    "origin": "Crossref",
@@ -49,6 +76,27 @@
    "first_seen": "2026-12-08"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Finite Element Analysis of Cyclic Bending Fatigue and Electrical Failure of Cu-PI Bilayer Films under Different Bending Rates",
+   "url": "https://doi.org/10.54254/2755-2721/2027.ad39885",
+   "source": "Applied and Computational Engineering",
+   "date": "2026-12-08",
+   "authors": [
+    "Ziyuan Lin"
+   ],
+   "abstract": "Flexible electronics have spurred demand for conductive, bendable thin films, especially Cu-PI bilayer films in wearable devices, flexible displays, and biomedical sensors. However, repeated bending causes fatigue damage and crack propagation, increasing resistance and ultimately causing open-circuit failure. While most existing works examine fatigue at fixed bending rates, few explore how bending rate affects local stress-strain response, fatigue life, and resistance evolution. Here, this paper develops a finite element model of cyclic bending for Cu-PI films, integrating elastic-plastic behavior, strain-rate effects, and strain-life prediction. This paper simulates stress-strain distribution, fatigue life, and resistance evolution at different bending rates and validates against experimental data. Resistance evolves in three stages: crack initiation, stable propagation, and saturation. Faster bending reduces plastic strain accumulation and fatigue life; slower bending induces full cyclic hardening and earlier resistance drift. Resistance curves distinguish surface-bridging cracks from through-thickness cracks, offering a quantitative basis for electrical failure criteria. The fi…",
+   "doi": "10.54254/2755-2721/2027.ad39885",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 3,
+   "first_seen": "2026-12-10"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
@@ -68,22 +116,22 @@
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Flexible p-SnSe and n-SnSe2 Thin-Film Thermoelectric Elements Produced via Vacuum Thermal Evaporation",
    "url": "https://doi.org/10.1021/acsomega.6c07271",
    "source": "ACS Omega",
    "date": "2026-12-07",
    "authors": [
-    "Fabiola De Bray Sánchez",
-    "Santhamma Maileppallil Thankamma Nair",
+    "Fabiola De Bray Sánchez",
+    "M. T. S. Nair",
     "Enue Barrios Salgado",
     "Padmanabhan Karunakaran Nair"
    ],
-   "abstract": "Abstract Tin selenide (SnSe) has attracted increasing attention as a thermoelectric material due to its excellent properties and its potential for use in lightweight, nontoxic, and scalable portable devices. However, the fabrication of SnSe thin films using scalable vacuum deposition techniques remains challenging, as it often leads to mixed-phase compositions such as SnSe–SnSe2–Sn2Se3. These phases have uncertain p- or n-type electrical conductivities (σ), which limit their commercial viability. In this work, p-type SnSe thin films of 200 nm thickness were deposited on glass and polyimide flexible substrates by vacuum thermal evaporation, controlling the rate of deposition and substrate temperature to ascertain the composition and hence its σ. The films showed an orthorhombic crystal structure, SnSe (ORT), and a σ (p-type) of 0.14–0.18 Ω–1 cm–1. Through thermal processing at 280 °C in the presence of selenium, these films were transformed into n-type SnSe2 with a σ of 2.3 to 8.4 Ω–1 cm–1. The Seebeck coefficient varied from +510 to +620 μV K–1 for the p-SnSe films and from −390 to −420 μV K–1 for the n-SnSe2 films. This facilitated the formation of three series-connected p/n ther…",
+   "abstract": "Tin selenide (SnSe) has attracted increasing attention as a thermoelectric material due to its excellent properties and its potential for use in lightweight, nontoxic, and scalable portable devices. However, the fabrication of SnSe thin films using scalable vacuum deposition techniques remains challenging, as it often leads to mixed-phase compositions such as SnSe–SnSe2–Sn2Se3. These phases have uncertain p- or n-type electrical conductivities (σ), which limit their commercial viability. In this work, p-type SnSe thin films of 200 nm thickness were deposited on glass and polyimide flexible substrates by vacuum thermal evaporation, controlling the rate of deposition and substrate temperature to ascertain the composition and hence its σ. The films showed an orthorhombic crystal structure, SnSe (ORT), and a σ (p-type) of 0.14–0.18 Ω–1 cm–1. Through thermal processing at 280 °C in the presence of selenium, these films were transformed into n-type SnSe2 with a σ of 2.3 to 8.4 Ω–1 cm–1. The Seebeck coefficient varied from +510 to +620 μV K–1 for the p-SnSe films and from −390 to −420 μV K–1 for the n-SnSe2 films. This facilitated the formation of three series-connected p/n thermoelectri…",
    "doi": "10.1021/acsomega.6c07271",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "polyimide thin film processing",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -233,7 +281,7 @@
    "doi": "",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "black polyimide",
    "tags": [],
    "score": 2,
    "first_seen": "2026-12-08"
