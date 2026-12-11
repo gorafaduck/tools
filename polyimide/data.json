@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T09:39:51+00:00",
+ "generated_at": "2026-12-11T10:57:04+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 52,
-  "paper": 110,
+  "news": 55,
+  "paper": 111,
   "preprint": 13
  },
  "tags": [
@@ -22,6 +22,86 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "pi첨단소재 배당률 및 실적 기반 주주환원 정책 분석",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVENQdFJpdXFNamJWdWxMa2ozX3dUOEktWDdDUml1ejJFOURuM18zakp3UzJEclhpbjc2M1RaeHI3R2FMazBuY3ktOF9XWGlTdjQtVVNjY28xald0TndZd3B6NEVJeXRCdklGOUNUaTQ3dFFILVVEdWttUnY5c1dpeThzRHhmY1Z2VHVQQVFpWDZVZ3dOMnRoVndQOTVMZ2FOWFE?oc=5",
+   "source": "블로그차트",
+   "date": "2026-12-11",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 소재",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "불소화 폴리이미드 수지 시장 2035년 전망: 반도체·포토닉스 호황에 수요 가속",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbUZkTVpDUTlrT1BwM0JwYTF0TjhoRUFwaFRjX2k1bG9mM3VPYkt5ZGtLRDJHYUtYUFdHM0xRQ0U5d1lHb1hZVnBaLS1XRnFSVzFjUGxaRWxFZFdvazBfWk5hMUVPVU1mTjQwNHVSeE5zZTI0azloWDgtNUxvYkJCZy00dmxCR1lFTDZDQ05kMTJUMnV3WkR1M1o5Z3ZkSlFCS3FWenFxcmFxS3VtdjJLclVaYzB5MG5nYnlSSGo1VDU2RDVjUkZZZG5rYjJ0OEE1dWhrTldR?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-10",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 코팅",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Fluorinated Polyimide Resin Market Forecast to 2035: Demand Accelerates on Semiconductor and Photonics Boom",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRDEtSlNoZGhabUZTWkFwbmlLU1Y0NlhWX3Iyc3RjZF85NVJQN2ZnNER6cFpOZGRrQXZCcXpKdjVXYzh2LVBCQU55TjMzXzNndTRtLUVxMllEbGFiaUtWcXNRbXE4N0dWVV9xZXhIUmg4ejVHOU5Yb0VDTUlZZWpVbUVSelRJTW5nU2dfQ3JZaXl6eXdHNGgzM3dxNFhRYlJKYlpXeHlMZ2lkUHNOdHVFNHE4X2UycmdXTGZBdVJoRm9mODRiSkJ5MFlISXlNM1FMWHc?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-10",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide advanced packaging",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-11"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Green-Crosslinked PVA-Pullulan Aerogels as Sustainable Ultra-Low-Dielectric Lightweight Materials",
+   "url": "https://doi.org/10.1021/acsapm.6c04515",
+   "source": "ACS Applied Polymer Materials",
+   "date": "2026-12-09",
+   "authors": [
+    "Mohammed A.S. Ba Dughaish",
+    "Meysam Salari",
+    "Shahriar Ghaffari‐Mosanenzadeh",
+    "Chul B. Park",
+    "Hani E. Naguib"
+   ],
+   "abstract": "Aerogels offer exceptional lightweight and porous properties, but their sustainability is often limited by petrochemical precursors and toxic cross-linking agents. This work presents biobased PVA-pullulan aerogels fabricated via riboflavin-mediated UV photo-cross-linking, a green alternative to conventional chemical cross-linking agents. Aerogels were synthesized at 5, 10, and 12 wt % polymer concentrations and characterized for morphological, thermal, mechanical, and dielectric properties. The materials showed thermal stability with decomposition onset at 342 °C and 95% mass retention after 5 h at 100 °C. Mechanical testing revealed concentration-tunable behavior, ranging from highly flexible networks at 5 wt % to a superior tensile strength of 32.04 MPa at 12 wt %, values that exceed previously reported pullulan-based aerogels by one to 3 orders of magnitude. Surface hydrophobicity was engineered via a Maillard-reaction treatment, raising water contact angles from 68° to 116° without toxic reagents. The aerogels achieved ultralow dielectric constants down to 1.48 at 107 Hz with performance that remained competitive against recently reported low-k polyimide, cellulose, and cerami…",
+   "doi": "10.1021/acsapm.6c04515",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide low dielectric constant",
+   "tags": [
+    "저유전(Dk/Df)",
+    "고내열성"
+   ],
+   "score": 13,
+   "first_seen": "2026-12-11"
+  },
   {
    "type": "preprint",
    "origin": "arXiv",
@@ -66,7 +146,7 @@
    "doi": "10.1021/acsami.6c17286",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "polyimide temporary bonding debonding",
    "tags": [
     "PSPI·리소그래피",
     "접착·신뢰성",
@@ -185,7 +265,7 @@
    "doi": "10.1177/09540083261515328",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "photosensitive polyimide",
    "tags": [
     "저유전(Dk/Df)",
     "접착·신뢰성",
@@ -232,7 +312,7 @@
    "doi": "10.1007/s42114-026-02210-x",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "high glass transition temperature polyimide",
    "tags": [
     "저온경화",
     "고내열성"
@@ -819,7 +899,7 @@
    "doi": "10.1021/acsapm.6c03685",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) solution coating film",
+   "query": "poly(amic acid) dielectric",
    "tags": [
     "PSPI·리소그래피",
     "저유전(Dk/Df)",
@@ -1230,7 +1310,7 @@
    "source": "International Journal of Extreme Manufacturing",
    "date": "2026-11-18",
    "authors": [
-    "licheng sun",
+    "Licheng Sun",
     "Huihong Liu",
     "Jiaxun Li",
     "Yidi Wu",
