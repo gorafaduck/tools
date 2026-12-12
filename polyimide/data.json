@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11T10:57:04+00:00",
+ "generated_at": "2026-12-12T11:07:54+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 55,
-  "paper": 111,
+  "news": 57,
+  "paper": 112,
   "preprint": 13
  },
  "tags": [
@@ -25,6 +25,43 @@
   {
    "type": "news",
    "origin": "Google News",
+   "title": "폴리이미드 접착 필름 열전도 제품 시장 2035년 전망: 첨단 패키징 수요가 성장 견인 - 뉴스 및 통계",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWTZBS3RoUHBicWdKdDc3NDhSRlE5SG9uTzNCNUdiREVVekphMk95V1I5WXhxcTk5Q3ZaSldkVFEzTTFSNkZOS1ZIQWxDNXNHdWtNc3V5TlpqeS1zOTEtT1RobGxzMnZ2UExWNlZaU0NJb1R5YUxOWkpyUVlEclZLWloyX1ZHVnVzZGQ2RWRMYUNZbGlDcE02UGJMNjU3REFhQUhzOEY1VXFIdkpSRGVPVGJhZXVJYkVJd3FVbEM0eGlpYjdEZWctTEJ1dzJQcjB1dUxscQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 패키징",
+   "tags": [
+    "접착·신뢰성",
+    "시장·기업"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Polyimide Adhesive Film Thermal Market To 2035: Advanced Packaging Demand Drives Growth - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHFEaHN6VWZ6ZnVLZ2lkbUlTN19SMThiTVVrc05LcXhicTVITWJiMGdRUlQ2SW9SWWxLTlNNU0FuUkdKd2JIcTdCZGRvUlBSNnhGc3lfcEozc3I5WkpNdUlkNHV0bEN2Y20ycS1uUnhWOXc0elNjRkliQjdZLW9UQWsyR1FDSlFUdlFDSGttWjZtUUpPOVk4THRJcnpZUmtpVjZ3dEgzXzFKNWNacUVDRWFiUzVQWlNjdG96aWtGQTNLMWZZdm1YTHlXRkQ2bG1N?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-11",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "high heat resistant polyimide",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-12"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
    "title": "pi첨단소재 배당률 및 실적 기반 주주환원 정책 분석",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVENQdFJpdXFNamJWdWxMa2ozX3dUOEktWDdDUml1ejJFOURuM18zakp3UzJEclhpbjc2M1RaeHI3R2FMazBuY3ktOF9XWGlTdjQtVVNjY28xald0TndZd3B6NEVJeXRCdklGOUNUaTQ3dFFILVVEdWttUnY5c1dpeThzRHhmY1Z2VHVQQVFpWDZVZ3dOMnRoVndQOTVMZ2FOWFE?oc=5",
    "source": "블로그차트",
@@ -39,6 +76,32 @@
    ],
    "score": 4,
    "first_seen": "2026-12-11"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Ultrathin Flexible IGZO-TFT Platform Integrating Auxiliary-Transistor Bootstrap Amplification for Electrophysiological Monitoring",
+   "url": "https://doi.org/10.1021/acsami.6c15841",
+   "source": "ACS Applied Materials & Interfaces",
+   "date": "2026-12-10",
+   "authors": [
+    "Boyi Xing",
+    "Shicheng Wang",
+    "Dong Li",
+    "Xiaolin Guo",
+    "Jun Li",
+    "Jianhua Zhang"
+   ],
+   "abstract": "Wearable electrophysiological monitoring during movement requires mechanically compliant electronics that amplify weak biopotential signals near the skin while managing common-mode interference and parasitic loading. Here, we report an ultrathin flexible indium-gallium-zinc oxide thin-film transistor (IGZO-TFT) platform integrating local analog amplification for dynamic electrophysiological monitoring. The platform, fabricated on an approximately 5 μm-thick polyimide substrate, incorporates a 30 nm IGZO active layer and exhibits good device-to-device uniformity across 40 TFTs. Capacitance-voltage and low-frequency-noise measurements are used to evaluate the gate-dielectric/IGZO interface, while bias-stress, temperature-dependent, bending, and ambient-storage tests confirm stable electrical operation under conditions relevant to wearable use. At the circuit level, a diode-connected auxiliary transistor reconfigures the internal-node coupling of the bootstrap load and increases the effective output resistance without adding another gain stage, increasing the measured voltage gain from approximately 17 to 37 V/V. An interdigitated layout further suppresses interconnect and overlap pa…",
+   "doi": "10.1021/acsami.6c15841",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thick film",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-12"
   },
   {
    "type": "news",
@@ -146,7 +209,7 @@
    "doi": "10.1021/acsami.6c17286",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide temporary bonding debonding",
+   "query": "photosensitive polyimide",
    "tags": [
     "PSPI·리소그래피",
     "접착·신뢰성",
@@ -312,7 +375,7 @@
    "doi": "10.1007/s42114-026-02210-x",
    "cited_by": 0,
    "lang": "en",
-   "query": "high glass transition temperature polyimide",
+   "query": "polyimide low CTE film",
    "tags": [
     "저온경화",
     "고내열성"
@@ -423,7 +486,7 @@
    "doi": "10.1088/1742-6596/3353/5/052012",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide spin coating",
+   "query": "light shielding polyimide",
    "tags": [
     "저유전(Dk/Df)"
    ],
@@ -847,7 +910,7 @@
    "origin": "OpenAlex",
    "title": "Tin hierarchy engineering in amorphous tin–zinc‐oxide for high performance flexible display backplanes",
    "url": "https://doi.org/10.1002/flm2.70173",
-   "source": "FlexMat.",
+   "source": "FlexMat",
    "date": "2026-11-26",
    "authors": [
     "Goutham Raj Perumallapelli",
