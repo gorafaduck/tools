@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T11:07:54+00:00",
+ "generated_at": "2026-12-13T09:10:42+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 57,
-  "paper": 112,
+  "paper": 113,
   "preprint": 13
  },
  "tags": [
@@ -132,7 +132,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide advanced packaging",
+   "query": "HD MicroSystems polyimide",
    "tags": [
     "시장·기업"
    ],
@@ -375,7 +375,7 @@
    "doi": "10.1007/s42114-026-02210-x",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide low CTE film",
+   "query": "polyimide low temperature cure",
    "tags": [
     "저온경화",
     "고내열성"
@@ -592,6 +592,28 @@
    ],
    "score": 6,
    "first_seen": "2026-12-01"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Flexible ZnS:Cu ACEL Devices with an Integrated Polyimide Substrate-Dielectric and Electroless-Plated Silver Electrode",
+   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
+   "source": "Materials Today Communications",
+   "date": "2026-12-01",
+   "authors": [
+    "Qia Zhang",
+    "Lin Wang",
+    "ShengYing Liu",
+    "LiGang Wu"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.mtcomm.2026.116905",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [],
+   "score": 5,
+   "first_seen": "2026-12-13"
   },
   {
    "type": "paper",
