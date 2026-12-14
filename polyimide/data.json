@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T09:10:42+00:00",
+ "generated_at": "2026-12-14T09:35:52+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 57,
-  "paper": 113,
+  "paper": 114,
   "preprint": 13
  },
  "tags": [
@@ -76,6 +76,25 @@
    ],
    "score": 4,
    "first_seen": "2026-12-11"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Mitigating over-humidification risks for enhanced performance and durability of fuel cell powered electric vehicles",
+   "url": "https://doi.org/10.3217/p0wa0-bc303",
+   "source": "TUGraz OPEN Library (Graz University of Technology)",
+   "date": "2026-12-11",
+   "authors": [
+    "Maximilian Käfer"
+   ],
+   "abstract": "Water management is a central challenge for polymer electrolyte fuel cells (PEFCs), especially in dynamic transportation applications. Suffcient membrane hydration is required for eff- cient proton conduction; whereas excessive local water content can promote condensation, gas transport limitations, local fooding, voltage instability, and accelerated degradation. Conventional diagnostic approaches such as humidity measurement, pressure drop analysis, voltage monitoring, electrochemical impedance spectroscopy, modelling, and imaging provide important information on the humidifcation state in a PEFC. However, many of these methods are either indirect, infrastructure-intensive, or diffcult to implement as compact local diagnostics. In particular, the direct detection of condensed liquid water at selected positions remains challenging. This dissertation investigates interdigitated electrode (IDE) sensors for direct, localized detection of over-humidifcation-relevant liquid water in PEFC environments. The work is based on four publications that form a sequential development path. First, the diagnostic gap for over-humidifcation detection is identifed by reviewing simulation, imaging, e…",
+   "doi": "10.3217/p0wa0-bc303",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "light shielding polyimide",
+   "tags": [],
+   "score": 4,
+   "first_seen": "2026-12-14"
   },
   {
    "type": "paper",
@@ -274,7 +293,7 @@
    "doi": "10.1021/acsomega.6c07271",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "low transmittance polyimide",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -302,7 +321,7 @@
    "doi": "10.1002/smll.76798",
    "cited_by": 1,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "spin-coated polyimide film thickness",
    "tags": [
     "코팅·박막/후막",
     "접착·신뢰성"
@@ -375,7 +394,7 @@
    "doi": "10.1007/s42114-026-02210-x",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide low temperature cure",
+   "query": "polyimide low CTE film",
    "tags": [
     "저온경화",
     "고내열성"
@@ -452,8 +471,8 @@
    "type": "news",
    "origin": "Google News",
    "title": "Asahi Kasei and JNC to Expand Production Capacity for Pimel™ Photosensitive Polyimide Amid Growing Demand for Advanced Semiconductor Packaging Materials",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMXdUVGRsQmhUTlhxQ3JrSW51Y0wtV2FranQ4TFFSdmRJTWpCUEU0dlEtUzYxOVB6dUFnZXVVY1kxQ19MemxNWWJlQnJsRDNSN3FYNlVVMUVGamhmckpOV0JjdUZ2OUZDZHVjTkM2RmVHMU1VbEJkZWdMMlZfQ2FfT3ozQk45MURWREJHSW8tNGV3bV85a0VHTWtaVWwyNVpvejFVVTN4SDFsaU9faktUVDdvUkRLSmhXTTR4cXdtUUZuUFRNODlNRTloSElYMEtxTTQ0Vkd3RWplQU1TcXB4bkd0b0gyWWJyT2ZMTzlFQTVlN1E3dnhlN0Fjc3dJdGVKRDlnTjRhc0pBejVwZjYtZzNSUXROR1dpdnhibHR5d1ktRTdFdXlaTFNUXzBVc0xzTWc?oc=5",
-   "source": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0lhLVU3RnRQaTJMQU45OHE2dWlDSU1OUW9lOC1sNnpYbDVya3c3VmhuQVVvXzkxTHhUNm5JaEV6X1pHM08ycHpuM21xX25fZ0RqLU1mblNVeFN1STI3ZGJDWkRpZ3lic21HMVVQNDNzMnd2eTdpTmhKOGR4ZkhvTzJwdzNlT1pDeDV1ZElhOXlBSkR0dkplZzRn?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-01",
    "authors": [],
    "abstract": "",
@@ -492,6 +511,30 @@
    ],
    "score": 10,
    "first_seen": "2026-12-09"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Flexible ZnS:Cu ACEL Devices with an Integrated Polyimide Substrate-Dielectric and Electroless-Plated Silver Electrode",
+   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
+   "source": "Materials Today Communications",
+   "date": "2026-12-01",
+   "authors": [
+    "Qia Zhang",
+    "Lin Wang",
+    "ShengYing Liu",
+    "LiGang Wu"
+   ],
+   "abstract": "Flexible alternating-current electroluminescent (ACEL) devices are promising candidates for deformable displays and wearable optoelectronics. However, their fabrication usually needs separate conductive electrodes and dielectric layers. These extra layers complicate the device structure and weaken its mechanical robustness. This work presents commercial polyimide (PI) film serves simultaneously as the flexible substrate and the dielectric layer, thereby eliminating the need for an additional dielectric coating. A uniform silver back electrode is directly in situ grown on the PI surface through a low-temperature electroless plating route combining with alkaline ring opening, potassium-silver ion exchange, and in situ borohydride reduction. The optimized electrode exhibits a sheet resistance of 0.52 Ω sq⁻¹. The emissive layer (a ZnS:Cu phosphor-PB binder composite) and the top electrode (a percolating silver nanowire) are then deposited by spin coating. The resulting device emits at approximately 480 nm, and the emission intensity can be tuned by the electrode conductivity, the emissive-layer thickness, and the driving voltage. The device retains stable electroluminescence and dissi…",
+   "doi": "10.1016/j.mtcomm.2026.116905",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-13"
   },
   {
    "type": "paper",
@@ -592,28 +635,6 @@
    ],
    "score": 6,
    "first_seen": "2026-12-01"
-  },
-  {
-   "type": "paper",
-   "origin": "Crossref",
-   "title": "Flexible ZnS:Cu ACEL Devices with an Integrated Polyimide Substrate-Dielectric and Electroless-Plated Silver Electrode",
-   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
-   "source": "Materials Today Communications",
-   "date": "2026-12-01",
-   "authors": [
-    "Qia Zhang",
-    "Lin Wang",
-    "ShengYing Liu",
-    "LiGang Wu"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.mtcomm.2026.116905",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [],
-   "score": 5,
-   "first_seen": "2026-12-13"
   },
   {
    "type": "paper",
@@ -746,7 +767,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide dielectric",
+   "query": "polyimide advanced packaging",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
