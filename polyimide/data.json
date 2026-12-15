@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T09:35:52+00:00",
+ "generated_at": "2026-12-15T15:28:30+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 57,
+  "news": 59,
   "paper": 114,
   "preprint": 13
  },
@@ -22,6 +22,66 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "World Microporous Polyimide Film - Market Analysis, Forecast, Size, Trends and Insights",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk1aWk1BbWxYTlhBdmd5YmF2Ty1wcF9NNHNCXzBidThtRjVPRGhwRXktUXRwY21qYTJsWFFhX1Ftd0VBcDRlcU1oZ0I5VjBKZUtRYmtIamtBX1RoNjd0a0ZNMGdpeWtFcW5rbU5tZGxDNnp3U19oSjZVZTczNTY5MjdIMnp3cjN0dzZxcFdzLWU2TVdLRENhVDFsalJtWVZFM3A0YlNNZy1VQmVndGxKWkpmTndNT2huODI5SmhISlNROEFZZC1KbkZ3TTh4aUllSXhXbE16RXI5Y3NidzRkVnpiVQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-15",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "high heat resistant polyimide",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Polyimide Films for Electrical Insulation Market Forecast",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQURQVnRFNzBuM2NOTjhfUVNOWlhPc1MzZXlxN3NOa2hLZF85bmlkd05yQlFsNUJaRl95QlRKWW44MFBLRUxzaUh0N3dqbXctNUd0UjM4SWhHSlFwSVlNYWV4ZDhVaWJJRk9LUFA2c3E1b2tfT3ljeTlDVm5WcUYzUUZDWDNPeUJfOHZRc0tmWVVwZDBMc1pNSQ?oc=5",
+   "source": "openPR.com",
+   "date": "2026-12-15",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "high heat resistant polyimide",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-15"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Flexible ZnS:Cu ACEL devices with an integrated polyimide substrate-dielectric and electroless-plated silver electrode",
+   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
+   "source": "Materials Today Communications",
+   "date": "2026-12-13",
+   "authors": [
+    "Zhang Qia",
+    "Lin Wang",
+    "Shengying Liu",
+    "LiGang Wu"
+   ],
+   "abstract": "Flexible alternating-current electroluminescent (ACEL) devices are promising candidates for deformable displays and wearable optoelectronics. However, their fabrication usually needs separate conductive electrodes and dielectric layers. These extra layers complicate the device structure and weaken its mechanical robustness. This work presents commercial polyimide (PI) film serves simultaneously as the flexible substrate and the dielectric layer, thereby eliminating the need for an additional dielectric coating. A uniform silver back electrode is directly in situ grown on the PI surface through a low-temperature electroless plating route combining with alkaline ring opening, potassium-silver ion exchange, and in situ borohydride reduction. The optimized electrode exhibits a sheet resistance of 0.52 Ω sq⁻¹. The emissive layer (a ZnS:Cu phosphor-PB binder composite) and the top electrode (a percolating silver nanowire) are then deposited by spin coating. The resulting device emits at approximately 480 nm, and the emission intensity can be tuned by the electrode conductivity, the emissive-layer thickness, and the driving voltage. The device retains stable electroluminescence and dissi…",
+   "doi": "10.1016/j.mtcomm.2026.116905",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-13"
+  },
   {
    "type": "news",
    "origin": "Google News",
@@ -91,7 +151,7 @@
    "doi": "10.3217/p0wa0-bc303",
    "cited_by": 0,
    "lang": "en",
-   "query": "light shielding polyimide",
+   "query": "polyimide thin film processing",
    "tags": [],
    "score": 4,
    "first_seen": "2026-12-14"
@@ -251,7 +311,7 @@
    "doi": "10.54254/2755-2721/2027.ad39885",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "polyimide hybrid bonding",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -471,8 +531,8 @@
    "type": "news",
    "origin": "Google News",
    "title": "Asahi Kasei and JNC to Expand Production Capacity for Pimel™ Photosensitive Polyimide Amid Growing Demand for Advanced Semiconductor Packaging Materials",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0lhLVU3RnRQaTJMQU45OHE2dWlDSU1OUW9lOC1sNnpYbDVya3c3VmhuQVVvXzkxTHhUNm5JaEV6X1pHM08ycHpuM21xX25fZ0RqLU1mblNVeFN1STI3ZGJDWkRpZ3lic21HMVVQNDNzMnd2eTdpTmhKOGR4ZkhvTzJwdzNlT1pDeDV1ZElhOXlBSkR0dkplZzRn?oc=5",
-   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMXdUVGRsQmhUTlhxQ3JrSW51Y0wtV2FranQ4TFFSdmRJTWpCUEU0dlEtUzYxOVB6dUFnZXVVY1kxQ19MemxNWWJlQnJsRDNSN3FYNlVVMUVGamhmckpOV0JjdUZ2OUZDZHVjTkM2RmVHMU1VbEJkZWdMMlZfQ2FfT3ozQk45MURWREJHSW8tNGV3bV85a0VHTWtaVWwyNVpvejFVVTN4SDFsaU9faktUVDdvUkRLSmhXTTR4cXdtUUZuUFRNODlNRTloSElYMEtxTTQ0Vkd3RWplQU1TcXB4bkd0b0gyWWJyT2ZMTzlFQTVlN1E3dnhlN0Fjc3dJdGVKRDlnTjRhc0pBejVwZjYtZzNSUXROR1dpdnhibHR5d1ktRTdFdXlaTFNUXzBVc0xzTWc?oc=5",
+   "source": "Business Wire",
    "date": "2026-12-01",
    "authors": [],
    "abstract": "",
@@ -511,30 +571,6 @@
    ],
    "score": 10,
    "first_seen": "2026-12-09"
-  },
-  {
-   "type": "paper",
-   "origin": "Crossref",
-   "title": "Flexible ZnS:Cu ACEL Devices with an Integrated Polyimide Substrate-Dielectric and Electroless-Plated Silver Electrode",
-   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
-   "source": "Materials Today Communications",
-   "date": "2026-12-01",
-   "authors": [
-    "Qia Zhang",
-    "Lin Wang",
-    "ShengYing Liu",
-    "LiGang Wu"
-   ],
-   "abstract": "Flexible alternating-current electroluminescent (ACEL) devices are promising candidates for deformable displays and wearable optoelectronics. However, their fabrication usually needs separate conductive electrodes and dielectric layers. These extra layers complicate the device structure and weaken its mechanical robustness. This work presents commercial polyimide (PI) film serves simultaneously as the flexible substrate and the dielectric layer, thereby eliminating the need for an additional dielectric coating. A uniform silver back electrode is directly in situ grown on the PI surface through a low-temperature electroless plating route combining with alkaline ring opening, potassium-silver ion exchange, and in situ borohydride reduction. The optimized electrode exhibits a sheet resistance of 0.52 Ω sq⁻¹. The emissive layer (a ZnS:Cu phosphor-PB binder composite) and the top electrode (a percolating silver nanowire) are then deposited by spin coating. The resulting device emits at approximately 480 nm, and the emission intensity can be tuned by the electrode conductivity, the emissive-layer thickness, and the driving voltage. The device retains stable electroluminescence and dissi…",
-   "doi": "10.1016/j.mtcomm.2026.116905",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [
-    "코팅·박막/후막"
-   ],
-   "score": 9,
-   "first_seen": "2026-12-13"
   },
   {
    "type": "paper",
@@ -1180,7 +1216,7 @@
     "Shiyong Yang",
     "Haixia Yang"
    ],
-   "abstract": "To investigate the effect of poly(amic ester) (PAE) molecular weight on the photolithographic performance of negative-tone photosensitive poly(amic ester)s (n-PSPAE) and the comprehensive properties of cured negative-tone photosensitive polyimide films (n-PSPI), a series of molecular-weight-controlled PAE resins functionalized with photoreactive hydroxyethyl methacrylate (HEMA) moieties were prepared via a three-step esterification–acyl chlorination–polycondensation route. This route used 4,4′-(hexafluoroisopropylidene)diphthalic anhydride (6FDA) and 3,3′,4,4′-biphenyltetracarboxylic dianhydride (BPDA) as the mixed dianhydrides and 2,2′-bis(trifluoromethyl)benzidine (TFDB) as the diamine. Viscous n-PSPAE solutions were then formulated by dissolving PAEs along with photoinitiators, photocrosslinkers, polymerization inhibitors, and adhesion promoters in N-methyl-2-pyrrolidone (NMP). As PAE theoretical molecular weights (Mwcalc) increase, the gelation threshold energy density (D0.5) decreases from 118 to 44 mJ·cm−2 due to reduced dissolution kinetics in the developer. Optimized spatial resolutions of 6–8 μm for vias and lines are retained at Mwcalc ≤ 30 × 103 g·mol−1 (with n-PSPAE-2–…",
+   "abstract": "To investigate the effect of poly(amic ester) (PAE) molecular weight on the photolithographic performance of negative-tone photosensitive poly(amic ester)s (n-PSPAE) and the comprehensive properties of cured negative-tone photosensitive polyimide films (n-PSPI), a series of molecular-weight-controlled PAE resins functionalized with photoreactive hydroxyethyl methacrylate (HEMA) moieties were prepared via a three-step esterification-acyl chlorination-polycondensation route. This route used 4,4'-(hexafluoroisopropylidene)diphthalic anhydride (6FDA) and 3,3',4,4'-biphenyltetracarboxylic dianhydride (BPDA) as the mixed dianhydrides and 2,2'-bis(trifluoromethyl)benzidine (TFDB) as the diamine. Viscous n-PSPAE solutions were then formulated by dissolving PAEs along with photoinitiators, photocrosslinkers, polymerization inhibitors, and adhesion promoters in N-methyl-2-pyrrolidone (NMP). As PAE theoretical molecular weights (Mwcalc) increase, the gelation threshold energy density (D0.5) decreases from 118 to 44 mJ·cm-2 due to reduced dissolution kinetics in the developer. Optimized spatial resolutions of 6-8 μm for vias and lines are retained at Mwcalc ≤ 30 × 103 g·mol-1 (with n-PSPAE-2-…",
    "doi": "10.3390/molecules31234232",
    "cited_by": 0,
    "lang": "en",
@@ -1191,25 +1227,6 @@
    ],
    "score": 17,
    "first_seen": "2026-11-24"
-  },
-  {
-   "type": "news",
-   "origin": "Google News",
-   "title": "[소부장 테크페어] PI첨단소재, AI·HBM 겨냥 폴리이미드 기술 고도화",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWHBzN1lmeTd2X2ljeGRUcU9Hb2RPQ3RlMWVvdm5sOU1tdEstLWZtTVE5ZjJkVnRtQ0xOVzRpekdRWGlWUldnUUxidjhXdw?oc=5",
-   "source": "전자신문",
-   "date": "2026-11-21",
-   "authors": [],
-   "abstract": "",
-   "doi": "",
-   "lang": "ko",
-   "query": "폴리이미드 소재",
-   "tags": [
-    "HBM·칩렛",
-    "시장·기업"
-   ],
-   "score": 7,
-   "first_seen": "2026-11-22"
   },
   {
    "type": "preprint",
@@ -1231,6 +1248,25 @@
    ],
    "score": 3,
    "first_seen": "2026-11-24"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "[소부장 테크페어] PI첨단소재, AI·HBM 겨냥 폴리이미드 기술 고도화",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWHBzN1lmeTd2X2ljeGRUcU9Hb2RPQ3RlMWVvdm5sOU1tdEstLWZtTVE5ZjJkVnRtQ0xOVzRpekdRWGlWUldnUUxidjhXdw?oc=5",
+   "source": "전자신문",
+   "date": "2026-11-20",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 소재",
+   "tags": [
+    "HBM·칩렛",
+    "시장·기업"
+   ],
+   "score": 7,
+   "first_seen": "2026-11-22"
   },
   {
    "type": "news",
