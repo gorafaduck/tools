@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T15:28:30+00:00",
+ "generated_at": "2026-12-16T09:33:31+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 59,
-  "paper": 114,
+  "news": 60,
+  "paper": 115,
   "preprint": 13
  },
  "tags": [
@@ -57,6 +57,24 @@
    ],
    "score": 4,
    "first_seen": "2026-12-15"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Polyimide Foam Spacers Market in France: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkgteW9PSmdIRUxCdW42OTRNZzczWUlsRUl5WV9WRjRGZ3RjT0hCSnhLcE5rUVF5THo4eWxMaHNuYXBLNVFrNHFkemZnRnY2VXJ6cEhPTFllRnhwWE5JYm1CMW1hbG9mSHV6YnIzRlRiMGlrV0JFUnZIQVRucWZIeFNKOVJKdzNRZ1FOdl9USjBPZ0RVdlVGNUZMUkJ2ZG1ZeDVzOG10Z0FtbmhpSUJZ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-15",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "high heat resistant polyimide",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-16"
   },
   {
    "type": "paper",
@@ -565,7 +583,7 @@
    "doi": "10.1088/1742-6596/3353/5/052012",
    "cited_by": 0,
    "lang": "en",
-   "query": "light shielding polyimide",
+   "query": "low transmittance polyimide",
    "tags": [
     "저유전(Dk/Df)"
    ],
@@ -645,6 +663,34 @@
    ],
    "score": 7,
    "first_seen": "2026-12-02"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Preparation and properties of low-CTE thermoplastic polyimide with reversible boroxine network",
+   "url": "https://doi.org/10.1016/j.polymer.2026.131276",
+   "source": "Polymer",
+   "date": "2026-12-01",
+   "authors": [
+    "Gaojie Wu",
+    "Zhenhao Cheng",
+    "Zikang Zheng",
+    "Nan Jin",
+    "Haisheng Wu",
+    "Shengli Qi",
+    "Guofeng Tian",
+    "Dezhen Wu"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.polymer.2026.131276",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "저CTE·휨"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-16"
   },
   {
    "type": "paper",
