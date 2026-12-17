@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T09:33:31+00:00",
+ "generated_at": "2026-12-17T01:49:30+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 60,
-  "paper": 115,
+  "paper": 116,
   "preprint": 13
  },
  "tags": [
@@ -22,6 +22,27 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Enhanced interlaminar shear strength of CF/titanium FMLs by thermoplastic polyimide veil interleaves",
+   "url": "https://doi.org/10.1177/14644207261517698",
+   "source": "Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications",
+   "date": "2026-12-16",
+   "authors": [
+    "Okan Demir"
+   ],
+   "abstract": "This study investigates the enhancement of interlaminar shear strength (ILSS) in fiber metal laminates (FMLs) composed of titanium and unidirectional carbon fiber (CF) by incorporating a thermoplastic polyimide (PI) veil interlayer. The influence of the PI veil on the ILSS was evaluated at room temperature (RT) and after cryogenic conditioning. The PI veil increased the ILSS by 32% at RT and by 20.9% after cryogenic conditioning, in each case relative to the veil-free FML of the same condition. Fractographic analysis showed that failure occurred predominantly by adhesive debonding at the titanium/composite interface in all laminates, with the veil remaining integrated with the composite layer. The veil raised the load at the onset of interfacial debonding and changed the interfacial damage features from elongated and fiber-aligned to near-equiaxed, which is attributed to a fiber-reinforced, more compliant interlayer at the bondline that moderates interfacial stress concentrations. Tensile strength was not significantly affected by the veil or by cryogenic conditioning. These results identify PI veils as a simple, low-cost means of improving the interlaminar performance of titanium…",
+   "doi": "10.1177/14644207261517698",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "WSS·임시본딩"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-17"
+  },
   {
    "type": "news",
    "origin": "Google News",
@@ -849,7 +870,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide advanced packaging",
+   "query": "polyimide dielectric",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
