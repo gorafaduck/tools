@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:49:30+00:00",
+ "generated_at": "2026-12-18T00:36:49+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 60,
@@ -190,7 +190,7 @@
    "doi": "10.3217/p0wa0-bc303",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "polyimide thick film",
    "tags": [],
    "score": 4,
    "first_seen": "2026-12-14"

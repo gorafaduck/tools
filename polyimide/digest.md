@@ -1,10 +1,10 @@
 # 반도체 패키징용 폴리이미드 동향 다이제스트
 
-- 생성일: 2026-12-17
-- 최근 7일 신규 수집: 16건 / 전체 보관: 189건
+- 생성일: 2026-12-18
+- 최근 7일 신규 수집: 14건 / 전체 보관: 189건
 - 웹 뷰어: https://gorafaduck.github.io/tools/polyimide/
 
-**주제 분포:** 시장·기업 8, 코팅·박막/후막 4, 접착·신뢰성 2, WSS·임시본딩 1, 저유전(Dk/Df) 1, 고내열성 1, 저CTE·휨 1
+**주제 분포:** 시장·기업 8, 코팅·박막/후막 2, WSS·임시본딩 1, 접착·신뢰성 1, 저유전(Dk/Df) 1, 고내열성 1, 저CTE·휨 1
 
 ## 📰 뉴스 (8)
 
@@ -17,7 +17,7 @@
 - [Polyimide Foam Spacers Market in France: Size, Trends and Forecast to 2035](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQkgteW9PSmdIRUxCdW42OTRNZzczWUlsRUl5WV9WRjRGZ3RjT0hCSnhLcE5rUVF5THo4eWxMaHNuYXBLNVFrNHFkemZnRnY2VXJ6cEhPTFllRnhwWE5JYm1CMW1hbG9mSHV6YnIzRlRiMGlrV0JFUnZIQVRucWZIeFNKOVJKdzNRZ1FOdl9USjBPZ0RVdlVGNUZMUkJ2ZG1ZeDVzOG10Z0FtbmhpSUJZ?oc=5) — 2026-12-15 · IndexBox `시장·기업`
 - [pi첨단소재 배당률 및 실적 기반 주주환원 정책 분석](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVENQdFJpdXFNamJWdWxMa2ozX3dUOEktWDdDUml1ejJFOURuM18zakp3UzJEclhpbjc2M1RaeHI3R2FMazBuY3ktOF9XWGlTdjQtVVNjY28xald0TndZd3B6NEVJeXRCdklGOUNUaTQ3dFFILVVEdWttUnY5c1dpeThzRHhmY1Z2VHVQQVFpWDZVZ3dOMnRoVndQOTVMZ2FOWFE?oc=5) — 2026-12-11 · 블로그차트 `시장·기업`
 
-## 📄 논문 (7)
+## 📄 논문 (6)
 
 - [Green-Crosslinked PVA-Pullulan Aerogels as Sustainable Ultra-Low-Dielectric Lightweight Materials](https://doi.org/10.1021/acsapm.6c04515) — 2026-12-09 · ACS Applied Polymer Materials `저유전(Dk/Df)` `고내열성`
 - [Flexible ZnS:Cu ACEL devices with an integrated polyimide substrate-dielectric and electroless-plated silver electrode](https://doi.org/10.1016/j.mtcomm.2026.116905) — 2026-12-13 · Materials Today Communications `코팅·박막/후막`
@@ -25,8 +25,7 @@
 - [Enhanced interlaminar shear strength of CF/titanium FMLs by thermoplastic polyimide veil interleaves](https://doi.org/10.1177/14644207261517698) — 2026-12-16 · Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications `WSS·임시본딩`
 - [Ultrathin Flexible IGZO-TFT Platform Integrating Auxiliary-Transistor Bootstrap Amplification for Electrophysiological Monitoring](https://doi.org/10.1021/acsami.6c15841) — 2026-12-10 · ACS Applied Materials & Interfaces `코팅·박막/후막`
 - [Mitigating over-humidification risks for enhanced performance and durability of fuel cell powered electric vehicles](https://doi.org/10.3217/p0wa0-bc303) — 2026-12-11 · TUGraz OPEN Library (Graz University of Technology)
-- [Finite Element Analysis of Cyclic Bending Fatigue and Electrical Failure of Cu-PI Bilayer Films under Different Bending Rates](https://doi.org/10.54254/2755-2721/2027.ad39885) — 2026-12-08 · Applied and Computational Engineering `코팅·박막/후막`
 
-## 🧪 프리프린트 (1)
+## 🧪 프리프린트 (0)
 
-- [Linking Nanoscale Interlayer Structure to Macroscopic Adhesion for Metal-Polymer Interface Design](https://arxiv.org/abs/2612.15011v1) — 2026-12-09 · arXiv `코팅·박막/후막` `접착·신뢰성`
+_신규 항목 없음_
