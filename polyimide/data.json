@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T00:36:49+00:00",
+ "generated_at": "2026-12-19T00:32:13+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 60,
-  "paper": 116,
+  "paper": 117,
   "preprint": 13
  },
  "tags": [
@@ -22,6 +22,30 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Nanoconfinement-Induced Densification and Enhanced Compliance of Fresh and Aged Ultrathin Carbon Molecular Sieve Films Revealed by In-Situ Vapor-Sorption Ellipsometry",
+   "url": "https://doi.org/10.1021/acs.langmuir.6c05991",
+   "source": "Langmuir",
+   "date": "2026-12-17",
+   "authors": [
+    "Wojciech Ogieglo",
+    "Tiara Puspasari",
+    "Ingo Pinnau"
+   ],
+   "abstract": "Nanoconfinement effects such as variations in glass transition temperature or surface dynamics are well documented in soft, weakly bonded glasses but remain almost unexplored in rigid, highly networked amorphous materials such as carbon molecular sieves (CMS), particularly below ∼30 nm. Here, we studied ultrathin CMS films made from 6FDA-DAM polyimide pyrolyzed at 615 °C with thicknesses ranging from 4 to 350 nm by means of interference-enhanced in situ spectroscopic ellipsometry, atomic force microscopy, and Raman spectroscopy. The experiments revealed a pyrolysis-induced thickness collapse that amplified from about 28% for the thickest films to as much as 55% for the thinnest. Raman spectra showed evidence of a similar turbostratic carbon structure throughout the thickness series, consistent with structural compaction, although thickness-dependent carbon yields could not be excluded. The thinnest films swelled far more in chloroform vapors (up to 16% versus 1.5–3% for the thick films) and their refractive index decreased during sorption indicating the dominating role of matrix dilation rather than micropore filling which was distinctly observed in thicker films. Assuming compara…",
+   "doi": "10.1021/acs.langmuir.6c05991",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thick film",
+   "tags": [
+    "코팅·박막/후막",
+    "고내열성"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-19"
+  },
   {
    "type": "paper",
    "origin": "Crossref",
@@ -114,7 +138,7 @@
    "doi": "10.1016/j.mtcomm.2026.116905",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "polyimide thick film",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -190,7 +214,7 @@
    "doi": "10.3217/p0wa0-bc303",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "light shielding polyimide",
    "tags": [],
    "score": 4,
    "first_seen": "2026-12-14"
