@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T00:32:13+00:00",
+ "generated_at": "2026-12-19T23:55:11+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 60,
-  "paper": 117,
+  "paper": 118,
   "preprint": 13
  },
  "tags": [
@@ -34,7 +34,7 @@
     "Tiara Puspasari",
     "Ingo Pinnau"
    ],
-   "abstract": "Nanoconfinement effects such as variations in glass transition temperature or surface dynamics are well documented in soft, weakly bonded glasses but remain almost unexplored in rigid, highly networked amorphous materials such as carbon molecular sieves (CMS), particularly below ∼30 nm. Here, we studied ultrathin CMS films made from 6FDA-DAM polyimide pyrolyzed at 615 °C with thicknesses ranging from 4 to 350 nm by means of interference-enhanced in situ spectroscopic ellipsometry, atomic force microscopy, and Raman spectroscopy. The experiments revealed a pyrolysis-induced thickness collapse that amplified from about 28% for the thickest films to as much as 55% for the thinnest. Raman spectra showed evidence of a similar turbostratic carbon structure throughout the thickness series, consistent with structural compaction, although thickness-dependent carbon yields could not be excluded. The thinnest films swelled far more in chloroform vapors (up to 16% versus 1.5–3% for the thick films) and their refractive index decreased during sorption indicating the dominating role of matrix dilation rather than micropore filling which was distinctly observed in thicker films. Assuming compara…",
+   "abstract": "Nanoconfinement effects such as variations in glass transition temperature or surface dynamics are well documented in soft, weakly bonded glasses but remain almost unexplored in rigid, highly networked amorphous materials such as carbon molecular sieves (CMS), particularly below ∼30 nm. Here, we studied ultrathin CMS films made from 6FDA-DAM polyimide pyrolyzed at 615 °C with thicknesses ranging from 4 to 350 nm by means of interference-enhanced in situ spectroscopic ellipsometry, atomic force microscopy, and Raman spectroscopy. The experiments revealed a pyrolysis-induced thickness collapse that amplified from about 28% for the thickest films to as much as 55% for the thinnest. Raman spectra showed evidence of a similar turbostratic carbon structure throughout the thickness series, consistent with structural compaction, although thickness-dependent carbon yields could not be excluded. The thinnest films swelled far more in chloroform vapors (up to 16% versus 1.5-3% for the thick films) and their refractive index decreased during sorption indicating the dominating role of matrix dilation rather than micropore filling which was distinctly observed in thicker films. Assuming compara…",
    "doi": "10.1021/acs.langmuir.6c05991",
    "cited_by": 0,
    "lang": "en",
@@ -45,6 +45,34 @@
    ],
    "score": 5,
    "first_seen": "2026-12-19"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Preparation and properties of low-CTE thermoplastic polyimide with reversible boroxine network",
+   "url": "https://doi.org/10.1016/j.polymer.2026.131276",
+   "source": "Polymer",
+   "date": "2026-12-16",
+   "authors": [
+    "Gaojie Wu",
+    "Zhenhao Cheng",
+    "Zikang Zheng",
+    "Nan Ji Jin",
+    "Haisheng Wu",
+    "Shengli Qi",
+    "Guofeng Tian",
+    "Dezhen Wu"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.polymer.2026.131276",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "high glass transition temperature polyimide",
+   "tags": [
+    "저CTE·휨"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-16"
   },
   {
    "type": "paper",
@@ -66,6 +94,34 @@
    ],
    "score": 6,
    "first_seen": "2026-12-17"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Preparation of intrinsically black polyimide films derived from oligoaniline via Boc protection–deprotection: full visible-light absorption and structure–property relationships",
+   "url": "https://doi.org/10.1016/j.eurpolymj.2026.115274",
+   "source": "European Polymer Journal",
+   "date": "2026-12-15",
+   "authors": [
+    "Yanchun Cai",
+    "Hanfu Wang",
+    "Fuling Qi",
+    "Xuemin Dai",
+    "Yurun Lyu",
+    "Yanna Zhang",
+    "Zhixin Dong",
+    "Zhaoyan Sun"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.eurpolymj.2026.115274",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "light shielding polyimide",
+   "tags": [
+    "저투과도·차광"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-19"
   },
   {
    "type": "news",
@@ -138,7 +194,7 @@
    "doi": "10.1016/j.mtcomm.2026.116905",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "spin-coated polyimide film thickness",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -712,34 +768,6 @@
   {
    "type": "paper",
    "origin": "Crossref",
-   "title": "Preparation and properties of low-CTE thermoplastic polyimide with reversible boroxine network",
-   "url": "https://doi.org/10.1016/j.polymer.2026.131276",
-   "source": "Polymer",
-   "date": "2026-12-01",
-   "authors": [
-    "Gaojie Wu",
-    "Zhenhao Cheng",
-    "Zikang Zheng",
-    "Nan Jin",
-    "Haisheng Wu",
-    "Shengli Qi",
-    "Guofeng Tian",
-    "Dezhen Wu"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.polymer.2026.131276",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [
-    "저CTE·휨"
-   ],
-   "score": 7,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "type": "paper",
-   "origin": "Crossref",
    "title": "Study on fabrication and optical imaging performance of photosensitive polyimide hollow film photon sieves",
    "url": "https://doi.org/10.1016/j.optlastec.2026.115967",
    "source": "Optics & Laser Technology",
@@ -894,7 +922,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide dielectric",
+   "query": "polyimide advanced packaging",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
@@ -1427,7 +1455,7 @@
    "doi": "10.1016/j.cej.2026.184451",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "photosensitive polyimide",
    "tags": [
     "코팅·박막/후막"
    ],
