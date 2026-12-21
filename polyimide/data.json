@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T23:55:11+00:00",
+ "generated_at": "2026-12-21T00:26:10+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 60,
-  "paper": 118,
-  "preprint": 13
+  "news": 61,
+  "paper": 120,
+  "preprint": 14
  },
  "tags": [
   "PSPI·리소그래피",
@@ -22,6 +22,78 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVTBhTWZheDZlS3lGampGMWlIZEdLQ3JzYXRrMUhQcXFzVlUwX3puUGh1WjBUMTJBMGFGeHhIZm5GVjFHRXhkbWpneXloT0tvTXBxdHBPaEYwTk5CQk5z?oc=5",
+   "source": "Nature",
+   "date": "2026-12-20",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "high heat resistant polyimide",
+   "tags": [
+    "고내열성"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage",
+   "url": "https://doi.org/10.1038/s41467-026-81257-2",
+   "source": "Nature Communications",
+   "date": "2026-12-18",
+   "authors": [
+    "Dong-Duan Liu",
+    "Qiao Li",
+    "Feng Wang",
+    "Yong-Qiu Li",
+    "Hong-Xiao Yang",
+    "Qian Zhou",
+    "Jinliang He",
+    "Qi Li"
+   ],
+   "abstract": "Polymer dielectrics capable of high energy density and ultra-low loss at elevated temperatures are critically needed for next-generation power electronics and energy storage systems. Polyimides offer excellent thermal stability but suffer from high conduction loss and limited dipolar polarization. Herein, we report a conformation-induced dipole polarization engineering strategy to regulate the twisted conformation of polymer chains. Introducing bulky substituents into the polymer chain disrupts the coplanarity of the polyimide backbone and π ‑electron delocalization, thereby suppressing intrachain conjugation and interchain π – π stacking. This structural distortion, combined with electronic localization, blocks long-range charge transport pathways while enhancing dipolar orientational polarization without sacrificing glass transition temperature. The resulting HBPDA-6FODA dielectric polymer delivers exceptional high-temperature energy storage performance, achieving discharged energy densities of 7.30 J cm −3 at 200 °C and 4.68 J cm −3 at 250 °C with energy efficiency exceeding 90%. Furthermore, the material exhibits outstanding cycling stability over 200,000 cycles, rapid self-cl…",
+   "doi": "10.1038/s41467-026-81257-2",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "poly(amic acid) solution coating film",
+   "tags": [
+    "저온경화",
+    "고내열성"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "type": "preprint",
+   "origin": "OpenAlex",
+   "title": "Sol-Gel Synthesized Cu-Doped ZnO as a Complementary Thermoelectric Generator for Low-Grade Heat Harvesting",
+   "url": "https://doi.org/10.21203/rs.3.rs-11889526/v1",
+   "source": "Research Square",
+   "date": "2026-12-18",
+   "authors": [
+    "Nur Aini Fauziyah",
+    "Prastika Ramadhani",
+    "Autia Nurul Pujianti",
+    "Akbar Sujiwa",
+    "Zakiah Muhamed",
+    "F. Fitriana",
+    "Darminto Darminto"
+   ],
+   "abstract": "Oxide semiconductors based on earth-abundant elements are attractive for low-grade heat harvesting. In this work, a thermoelectric generator (TEG) was assembled from undoped ZnO and Cu-doped ZnO (ZnO:Cu, nominally 3 wt% Cu) legs. The ZnO:Cu powder was synthesized by a sol-gel route with monoethanolamine as a stabilizer and calcined at 500°C, whereas the undoped legs were pressed from commercial ZnO. Both powders were compacted with a PVA binder and sintered at 1000°C, and 14 pellet pairs were connected in series on a flexible polyimide substrate. XRD showed hexagonal wurtzite ZnO in both powders; no crystalline Cu-containing phase was resolved, so the location and oxidation state of Cu remain undetermined. SEM and a geometric density estimate indicated highly porous pellets (porosity of about 60%). Without an applied temperature gradient, ZnO:Cu pellets gave higher baseline voltages (5.1–5.3 mV) than ZnO pellets (1.3–1.4 mV); these readings are not thermoelectric voltages. The module produced 0.7, 1.1, and 1.4 mV at hotplate set-points of 40, 50, and 60°C (ΔT = 9–27°C), corresponding to an effective Seebeck coefficient of 0.05–0.06 mV/°C at higher ΔT, or about 4 µV/°C per couple.…",
+   "doi": "10.21203/rs.3.rs-11889526/v1",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [],
+   "score": 2,
+   "first_seen": "2026-12-21"
+  },
   {
    "type": "paper",
    "origin": "OpenAlex",
@@ -88,7 +160,7 @@
    "doi": "10.1177/14644207261517698",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "polyimide temporary bonding debonding",
    "tags": [
     "WSS·임시본딩"
    ],
@@ -500,7 +572,7 @@
    "doi": "10.1002/smll.76798",
    "cited_by": 1,
    "lang": "en",
-   "query": "spin-coated polyimide film thickness",
+   "query": "polyimide wafer level packaging",
    "tags": [
     "코팅·박막/후막",
     "접착·신뢰성"
@@ -684,7 +756,7 @@
    "doi": "10.1088/1742-6596/3353/5/052012",
    "cited_by": 0,
    "lang": "en",
-   "query": "low transmittance polyimide",
+   "query": "polyimide low CTE film",
    "tags": [
     "저유전(Dk/Df)"
    ],
@@ -790,6 +862,34 @@
    ],
    "score": 6,
    "first_seen": "2026-12-01"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Rapid thermal insertion system for the crystallization of ferroelectric oxide thin films on flexible polymeric substrates",
+   "url": "https://doi.org/10.1016/j.jmat.2026.101396",
+   "source": "Journal of Materiomics",
+   "date": "2026-12-01",
+   "authors": [
+    "Adriana Barreto",
+    "Doris Rivero",
+    "Paolo Rueda",
+    "Íñigo Bretos",
+    "Miguel Algueró",
+    "Maria Lourdes Calzada",
+    "Ricardo Jiménez"
+   ],
+   "abstract": "The integration of ferroelectric metal-oxide thin films onto polymeric substrates remains a major challenge for next-generation flexible electronics. Rapid thermal processing (RTP), the standard crystallization route on Si wafers, performs poorly on polymers, whose weak near-infrared absorption and low thermal conductivity cause non-uniform heating, severe thermal gradients, film cracking and delamination. Here, we present a Rapid Thermal Insertion System (RTIS), a low-cost tube-furnace platform with a motor-driven insertion stage and closed-loop temperature feedback that achieves programmable heating ramps of up to 20 °C·s –1 under controlled atmospheres. The system is validated by crystallizing solution-derived BiFeO 3 -PbTiO 3 (BFO-PTO) thin films at 450 °C on 75 μm thick Upilex-S polyimide foils and Pt-coated Si substrates. Unlike lamp-based RTP, RTIS produces continuous, crack-free and ferroelectrically active films on the polymer. The heating rate emerges as a critical crystallization parameter: increasing it from 7 °C·s –1 to 20 °C·s –1 suppresses secondary phases, densifies the microstructure and shifts the texture from (012)-preferred toward random orientation, consistent…",
+   "doi": "10.1016/j.jmat.2026.101396",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide low CTE film",
+   "tags": [
+    "코팅·박막/후막",
+    "접착·신뢰성"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-21"
   },
   {
    "type": "paper",
@@ -910,6 +1010,24 @@
    "tags": [],
    "score": 5,
    "first_seen": "2026-12-03"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-30",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 박막",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-10-13"
   },
   {
    "type": "news",
@@ -1160,7 +1278,7 @@
    "doi": "10.1021/acsapm.6c03685",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "polyimide low CTE film",
    "tags": [
     "PSPI·리소그래피",
     "저유전(Dk/Df)",
@@ -1713,24 +1831,6 @@
    ],
    "score": 10,
    "first_seen": "2026-11-18"
-  },
-  {
-   "type": "news",
-   "origin": "Google News",
-   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
-   "source": "Fortune Business Insights",
-   "date": "2026-11-16",
-   "authors": [],
-   "abstract": "",
-   "doi": "",
-   "lang": "ko",
-   "query": "폴리이미드 박막",
-   "tags": [
-    "시장·기업"
-   ],
-   "score": 4,
-   "first_seen": "2026-10-13"
   },
   {
    "type": "paper",
