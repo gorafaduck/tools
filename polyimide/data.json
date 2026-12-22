@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T00:26:10+00:00",
+ "generated_at": "2026-12-22T02:44:04+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 61,
-  "paper": 120,
+  "news": 64,
+  "paper": 122,
   "preprint": 14
  },
  "tags": [
@@ -25,10 +25,75 @@
   {
    "type": "news",
    "origin": "Google News",
-   "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVTBhTWZheDZlS3lGampGMWlIZEdLQ3JzYXRrMUhQcXFzVlUwX3puUGh1WjBUMTJBMGFGeHhIZm5GVjFHRXhkbWpneXloT0tvTXBxdHBPaEYwTk5CQk5z?oc=5",
-   "source": "Nature",
-   "date": "2026-12-20",
+   "title": "Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUMwSWp0WGlfX2x5b2xMemoxZi1mRnpqNmtzbG5ZVVFOZHI3V0tNMFdzWnBiRzVCMFVucVJObGZqS1Fjbm5QTmp4WHJ3ZEpxOUFQcWpmdjFrLVEybVVYbDgwSlU3QUlxbWNsRDhRV0dvV2hXOVZLWWttal9kRmFJeTBRRXFoRk8yQ0hYYll6WXQ5X0hmQ05EN09rVTlfMVRyVEE?oc=5",
+   "source": "digitimes",
+   "date": "2026-12-22",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Ultrahigh energy density at high temperature in all-organic PEI via polarization tuning",
+   "url": "https://doi.org/10.20517/energymater.2026.286",
+   "source": "Energy Materials",
+   "date": "2026-12-22",
+   "authors": [
+    "Dong Yue",
+    "Zhenyue Zhan",
+    "Qixin Yuan",
+    "Yuanhang Yao",
+    "Wenchao Zhang",
+    "Xiaoming Wang",
+    "Hang Xu",
+    "Yu Feng"
+   ],
+   "abstract": "Polymer dielectric capacitors are promising for pulsed-power and advanced power-electronic systems because of their high power density and rapid charge-discharge capability. However, high temperatures and electric fields promote carrier injection and transport, increasing leakage current and conduction loss. Here, all-organic polyetherimide/poly(methyl methacrylate) (PEI/PMMA) composite films with different PMMA contents were fabricated by in situ blending followed by thermal imidization. The polar ester groups of PMMA, together with the imide groups of PEI and interfacial polarization, enhance the polarization response and electric displacement. Thermogravimetry-mass spectrometry (TG-MS), spectroscopic and Gel Permeation Chromatography (GPC) results suggest possible interactions between poly(amic acid) (PAA) and PMMA during processing; limited aminolysis between residual amino groups and PMMA methyl ester groups may form localized amide linkages. These interactions, combined with chain entanglement and heterogeneous interfaces, may restrict segmental motion and hinder carrier transport. Trapping sites and energy barriers may further suppress leakage current under high-temperature…",
+   "doi": "10.20517/energymater.2026.286",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "high glass transition temperature polyimide",
+   "tags": [
+    "저온경화",
+    "고내열성"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Taiwan's Advanced Echem Materials and Japan's Toray to Form Polyimide Materials Joint Venture in Taoyuan in February 2027",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55c2VpMDJBZkZETmFnR1lsM1Rmdjl1cGVQWnE0aWg1UGkwenZqTEN1VXR4VkhGenN1aVF1aFhiazVBbGxrM3VpZWdDSk14LWNwM2xyeG9DQnViNy1OTmdqRnkzbVRqOHJfS3BlMUhpLVpnQUxCbUE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-21",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide coating semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "High-Temperature Performance of Polyimide Films",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94OHhRU2pLdkdna2M1MVpiNnc1RXR4amdPRlBZN1otSHllTFY0V0hXSlFYa0NTQ3dGcHNzcVJreUlwcmx3VEdjLXRvQ2lveTBWNEhKN0lEdWxQTnlMM0E?oc=5",
+   "source": "AZoM",
+   "date": "2026-12-21",
    "authors": [],
    "abstract": "",
    "doi": "",
@@ -38,7 +103,53 @@
     "고내열성"
    ],
    "score": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
+   "url": "https://doi.org/10.1038/s41467-026-81329-3",
+   "source": "Nature Communications",
+   "date": "2026-12-20",
+   "authors": [
+    "Guanghu He",
+    "Hang Luo",
+    "Deng Hu",
+    "Yuan Liu",
+    "Yuting Wan",
+    "Xiaona Li",
+    "Min Zhong",
+    "Ru Guo"
+   ],
+   "abstract": "Efficient capacitive energy storage at elevated temperatures requires polymer dielectrics to suppress leakage conduction under high electric fields. However, the molecular origin of this conduction loss and its relationship to thermally activated chain motion remain poorly defined. Here, positional-isomer engineering is used to modify the local conformation and electronic response of single-component polyimides (PIs) by relocating one amino group in the diamine unit among the para, meta and ortho positions. The ortho-linked PI exhibits the narrowest torsional distribution, lowest segmental mobility and smallest field-induced entropy response, together with weaker electronic coupling and higher inner reorganization energy. These molecular responses are associated with the lowest leakage current and highest DC resistivity among the three isomers. At 250 °C, PI-o achieves a discharge energy density of 5.12 J cm −3 and retains an efficiency above 96% over 10⁵ cycles at 300 MV m −1 . This work establishes positional-isomer engineering as a molecular strategy for tuning charge transport and capacitive energy storage in high-temperature polymer dielectrics.",
+   "doi": "10.1038/s41467-026-81329-3",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "high glass transition temperature polyimide",
+   "tags": [
+    "고내열성"
+   ],
+   "score": 6,
    "first_seen": "2026-12-21"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "한국산업기술기획평가원과 전자신문이 주최한 2026 글로벌 소재·부품·장비 테크페어가 '대체불가한 소부장 생태계 조성을 위한 개발전략'을 주제로 20일 서울 강남구 섬유센터빌딩에서 열렸다. 원동영 PI첨단소재 상무가 '폴리이미드 필름의 최신 개발 동향'을 주제로",
+   "url": "https://news.google.com/rss/articles/CBMizxFBVV95cUxObDVpckw1aTd0aVhzZ1hJTHNNb0dON0JwazhzMVN4X212VlBHeFBUME1LWU9sZmxPSFFEaVl1Sy0zOE9Sd0dnT2NTZ2k5WDd6R3M2c05PS01sZWZ1MzBuSEIzby15bE9xNFdKVjJDNVFVUWxCcDhMTDNxNjQ1OG5JSGNsX21ZV181Sy04YXVmR0ZaZ2lPT1gtMzlrRVZ2Yms0eEFmcUNXM0FzU1B6My1lNXFISGxqcjM5c2wyLXo3SFpfM2taNjNvUldkUDBmVy0zTTVaRlR4RGVfWmZkOFhocGVjQldIZ3lqb1NKcGNvMjh2VXR2TzdQaVIzV2o2RFg5bkdzRGFUai1GNlVjTDc5c3ZhdEVCbGh6a05XZ3ZOc1p6WVVCa3N6RFF4ZEhJcldoeWt0SDdVZG5pQ2J5dHJJMGU3alBudFEwT2JzSlBGZ0NNbWNtV1I4NVQ5YnJtcW5peGtQZ2ZPQnhvNjZEdDlMNXZkeWpnQ1dhMzlqanczcC15cXJoS0s5RC12RUpiSnp2S09GTWZveFJyOXQ1cjBBMS1LaDMxRlktdHNFSUhlYko2bEVsWFBIbFNob25HSWM2blVEOWdxOTI1WWdpZnhucmR4YkVJaW1EWGJRS25MRkJFYkY4eURjNW1yMTdVMVRKdDduRzFucko0SjFhZXhMN0RyOU9CemFKTmtESThrMFdqaUhINmlneEZ5XzU3cVVNRVJ0MzMwWWxzVFJ3clg0SzF2S285SkdXUk9Zb1NFemt6Q1l3bHd0akZLZ1dRQTE3SC1zNkdscGpzM0xYYlhYY0x3a1RSX2ZkQm53czR1RXZwX2E1MXhERFR6eUZKWjBYOXpkdGhub3lMa1l6OVBJeENzVlB4T1FXY3V3MEZMTVlxald3VHRTVmgzcXN2YjExaW1PYzlCdHpVZ08tMWFRVlh2b3FIMkt0M0Y0SmthSmhiaW1BSFZDTmprczJ3Zjl1UG9fMzdCRXRQeWI0UWhZYWF6YmpoRHFLT0ZtWmFoYkRqVnl0NGd6eUVNWnI4NUdvNDh4akNGYk5uSHQtdFdKQXNxb3VLU0VBNW5QNzlyRWZ6UXFLVVk1OHd3cjVSQkpLZFRWQ1Z5VG1UQV93MllCaGhfZURmelJHNmktc0YtWmZnWUREUklqQjVYamd4bWc3ZFprRkdma3A4N3JrQW80QXFqTjBiSWtoNENrbFU5VWJjVnRkSW10WHQzbzhHYS1uUHdvUHhHTEotZTJqblJYV2pJaVFSSVRiSDRxMXc5NzVUbGhXd2p3bDNSZHZiOGtCSU41cHI4TzVOdDB3em56TVJzSWtudVdLT2VpNk9RYVJsQkRHNEYxTGtuQ0h6WHV1bGNmSnBRdk1STkZvRjQ3OENaNWJIOWR6ejh4aUQ3SF84SWgzUjE0NnQ5d1hoRWRVYVdrN2RRSkJZRHFDRjd1T3BxTU5xQk5LeGtBbmdqWjhuVE54V0NvVW40eHMtZG1pWkpkSnQ3VWxMYkpwd2R3UG9GSi1IUVVQbjVQcVplN1hwUFNlbi1feWFqcWpjTjFXNE9ZbHJFclh6bE5MUzRqVTVmd2tibHFxZmY5b3lOM2hXMmNWTGpULU9wTXFxbFFDZFVwVVdubUMzS01KbllfRGdiSUdEU0xpR0M5ZHZxX19BZ2R6T3ZzWjFjLWxXY0FaT0ItMGNOMnNOWkZDY0F0ZDczc0kzLVlzbThhMDVxeGx0RTh0d3RyZEMwUkhZYjJ2YWRvNnBiWDB4eGFkaHh5bk9naEl2aldkVUMyYk9pRVhaM3JHVlZlWnliY1dnakJTTVg3bjAwR0gyWGh2bHdBQVJPYktzVnBFdWdlZzBWZ3JTOF8wZ1RJRkt6QWMtVktRTkdXYlNiQjlveDhfTEN2N2V4T1M5U3BZeFRZRUVwSWVsQTg2N2V1MEdxTTZZY1lDTUo0dERpV2hCUUR2ejlyQjduWEFBWUhyY2prUzlxVE10aTltUlhGdkJZc29CQ2w1TzF3ZFJkODMyTElqRUZLSXRCTzhnZTBQdjBCUkVMSEVIMm0yWFdVNDNObi1CZGs5SkF5YlRqSlFnbDlpTElsbXI0WUsxeHI3cWk4ci1hUUV1RnBzM0VBNkZDa19yVTFUS2RScWFKMGtKT0Q0Sm1sYS04VkhhUWE1R2VmU1ItY2NDY3Y4V08tZnNDZC1UbnhERGJCYlpWSm1wRXB5Y3lYLWZHS3Rma3RCakNaWFQ3b09xd0VOQVFleEdWdTFRUm8zTFpXVHJsOWNEdGtpSDl2RlpZVlEwSHR2d0N1TkV0WWdGU1JGYkNfdDNFMFFqQTRkcmRYODZHXzNxcUVQeVYyUi1XdldiRGxlZlZRUGFxbThsNmJEMTlSS2EyVk5NblU4TDJNazVsQWY5Yk1aTF9KOGFiZS1kMGt3VWROSk1wVk5ialU4cUJPNG1zRFFYLXF4YVpQM1RiYXNDSDBlc2tVYlc4UXZBMmpiQ0Frd0tNY2dpd1JIaVVfMmRNOV8wVFlQeDBaYzV1TnREQ3FSMm1YbndSLVBwWGEzTVdDQnZ1Q3NFallwcXlXQmU5QVpNWVdFbmtEbEJHOU9DYmxHbHVrOUtocE9GNjd4blo5b0FzN3otbHFvOHRSSHB3eUNXRFBxU1psYmVYM203cE5HVVVYU0ZaS2JyMWNSeGR5YWR6WFpWdXZDN2ZQdU11Q0M0SlJ4ZHVMN1p1YmkydnkweVlHRk1aRHZmSXNEcUw4cUIxaS1VY3pETUgxOVR1VU0ycDV1Y2hCS3d1TFFOVHlOamtrYUFBYmFFX2EwVmpnOGdRNTItMS1tWElkd3g4NkJwNmZOdkhKSHFxTkFHYnJUcVhZLUlDRXRPeXVhRGdITFZWSDBjdTJvVThHdTZEdFF3RWlrWUdTaHpVTGNXTUZtNFRWUzdIelF3NlhEcXJ5RVBaUHpqa2d0dHF6M0U4aWExVnpoZGQxal9PbVpVeWNaOHE1c0pYR3VGWnJhZDN2Z2RQRQ?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-20",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "PI첨단소재",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-22"
   },
   {
    "type": "paper",
@@ -160,7 +271,7 @@
    "doi": "10.1177/14644207261517698",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide temporary bonding debonding",
+   "query": "photosensitive polyimide",
    "tags": [
     "WSS·임시본딩"
    ],
@@ -1040,7 +1151,7 @@
    "abstract": "",
    "doi": "",
    "lang": "en",
-   "query": "polyimide advanced packaging",
+   "query": "polyimide dielectric",
    "tags": [
     "PSPI·리소그래피",
     "시장·기업"
