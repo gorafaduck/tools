@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T02:44:04+00:00",
+ "generated_at": "2026-12-23T01:27:13+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 64,
-  "paper": 122,
+  "news": 68,
+  "paper": 124,
   "preprint": 14
  },
  "tags": [
@@ -25,6 +25,53 @@
   {
    "type": "news",
    "origin": "Google News",
+   "title": "Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdktZaklmU055Q2lpajUyU2t0TTlhdXljck00SnpEU0ZJYUFMdlRyXy05Y1lOcjB4WFpBVnhWWC1MUWp4YVZ0M29KcGh1ZHlxWFhmVDVKTF9jTWtDSXoxOUUwTmY0QmJWbXJqek1kMjgxbnBjV04wVExnNjd0X1VwUFY0YjVScnBCWmVMQ1FvUi02TTRZVDQ0X3o4d0lIUE1zdTAzcW1pZC0?oc=5",
+   "source": "ChemEngOnline",
+   "date": "2026-12-23",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Branched Aliphatic Cross-Linked Bismaleimide Networks as Low-Dielectric Adhesive Layers for Flexible Copper-Clad Laminates",
+   "url": "https://doi.org/10.1021/acsapm.6c03695",
+   "source": "ACS Applied Polymer Materials",
+   "date": "2026-12-22",
+   "authors": [
+    "Jun Ha Choi",
+    "Sungmi Yoo",
+    "Sanghyun Moon",
+    "Hyunjin Park",
+    "Hyun Kim",
+    "Jinsoo Kim",
+    "Dae Woo Kim",
+    "Jong Chan Won"
+   ],
+   "abstract": "Abstract The development of fifth-generation (5G) communication demands polymer substrates that simultaneously provide low dielectric properties and robust adhesion to copper foils. However, conventional low-dielectric polymers such as PTFE and liquid crystalline polymers often suffer from limited processability or poor interfacial adhesion, whereas polyimides generally require structural modification to reduce dielectric polarization and moisture uptake. Here, we report cross-linked bismaleimide networks containing branched aliphatic dimer diamine units as dual-function low-dielectric insulation/adhesive materials for FCCL applications. Oligomeric bismaleimide precursors were synthesized with controlled molecular lengths and dianhydride structures, followed by thermally induced self-cross-linking through terminal maleimide groups. The branched aliphatic units are expected to disrupt dense chain packing, while the cross-linked network suppressed segmental relaxation without introducing additional polar components. As a result, the resulting cross-linked bismaleimide networks (BMI-X) films exhibited dielectric constants as low as 2.33 and dielectric loss values of 0.0016–0.0031 at…",
+   "doi": "10.1021/acsapm.6c03695",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "poly(amic acid) dielectric",
+   "tags": [
+    "저유전(Dk/Df)",
+    "접착·신뢰성"
+   ],
+   "score": 16,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
    "title": "Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUMwSWp0WGlfX2x5b2xMemoxZi1mRnpqNmtzbG5ZVVFOZHI3V0tNMFdzWnBiRzVCMFVucVJObGZqS1Fjbm5QTmp4WHJ3ZEpxOUFQcWpmdjFrLVEybVVYbDgwSlU3QUlxbWNsRDhRV0dvV2hXOVZLWWttal9kRmFJeTBRRXFoRk8yQ0hYYll6WXQ5X0hmQ05EN09rVTlfMVRyVEE?oc=5",
    "source": "digitimes",
@@ -41,8 +88,26 @@
    "first_seen": "2026-12-22"
   },
   {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Toray and AEMC join hands to establish Taiwan JV for semiconductor polyimide materials",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU1lOVjBPSlgzSHUyYnFsVzhjQV9RQVQzTDNST2xkeFkwRTh2SmswZ19nVXFzNVNfUFg4cEs2c3ZiT3ZfTEkyLUUyU3QzdFBMbGFISkNfRHhVWGZVdHc0N0s2d2RHX3BreGRQTVhNa3NCZlptN1hWcUhfbGRVQlc2VnJXNGQzMkhDUnhQaW1ZRTUyYVhtbEhXY2xxa3l2azBUS1VNc3JnU0xabm5tel9SZnR1b1VPalRpcVZOMmtSSXI2SEdnTTJCQWhKWmNLTzFkTGNIQjEteHDSAd8BQVVfeXFMT2N6NjRZV093YURTRFdEUVFKdjlUTEpwWHUwMy1wYUs5SUNYT0tvT0NucnpQbFhLMGtWcS1tbFNFNzdQaWdKbnlFVWkwWTNtMmw4QVR3RXVuZkNEeTJDRkVPa1dGTGt3bDRoRlR1dVNpWXRVSXlQcVVGOFBiY0ViMUJBakpUaGNrZDk1WGNnTXU2OHJtNmYtTVZnWDBBS0llZ185eGlGSE1EOXZTYTFmUmJWU3VSdDVyaVpLUjg4NXRnNk8zUThfTWU4M0ZobGpnR0FUNHBjeERsRG9uRktzcw?oc=5",
+   "source": "Indian Chemical News",
+   "date": "2026-12-22",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23"
+  },
+  {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Ultrahigh energy density at high temperature in all-organic PEI via polarization tuning",
    "url": "https://doi.org/10.20517/energymater.2026.286",
    "source": "Energy Materials",
@@ -61,13 +126,47 @@
    "doi": "10.20517/energymater.2026.286",
    "cited_by": 0,
    "lang": "en",
-   "query": "high glass transition temperature polyimide",
+   "query": "poly(amic acid) dielectric",
    "tags": [
     "저온경화",
     "고내열성"
    ],
    "score": 4,
    "first_seen": "2026-12-22"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5",
+   "source": "디일렉",
+   "date": "2026-12-22",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "블랙 폴리이미드",
+   "tags": [],
+   "score": 4,
+   "first_seen": "2026-12-23"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Sino-Polymer Partners with Japan's Toray to Establish Joint Venture, Investing NT$197 Million in Semiconductor Polyimide Materials",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrTVpsSFBERnpuTXg3bllrM090bnJ0STBEbnBGZkl5RFhFeTJIWU9rV1lEcUdHWVNXZElUNDNEY3BCcnI5R1lnWEZwMVJ4MmVpQ2ZMeDZ0dUpQakNUekRPX3AwWDIyNkRMb1hEd1FuRzlNVWNmR0tRSlFwRQ?oc=5",
+   "source": "VOCO News",
+   "date": "2026-12-21",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide coating semiconductor",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-23"
   },
   {
    "type": "news",
@@ -144,12 +243,35 @@
    "abstract": "",
    "doi": "",
    "lang": "ko",
-   "query": "PI첨단소재",
+   "query": "폴리이미드 소재",
    "tags": [
     "시장·기업"
    ],
    "score": 4,
    "first_seen": "2026-12-22"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted AeroacousticSensor Arrays",
+   "url": "https://doi.org/10.3390/s26248049",
+   "source": "Sensors",
+   "date": "2026-12-19",
+   "authors": [
+    "Kolja Erbacher",
+    "Michael Schiffer",
+    "Ulrich Schmid"
+   ],
+   "abstract": "Aeroacoustic flight testing requires microphone arrays mounted flush with the aircraft outer skin, because topography protruding into the boundary layer disturbs the flow. This work presents a piezoresistive micro-electro-mechanical system (MEMS) microphone together with a chip-scale packaging architecture that contacts the chip from the rear using through-silicon vias (TSVs) and embeds it flush in a thin, flexible substrate. The transducer was dimensioned by nonlinear finite element analysis and fabricated on 200 mm silicon-on-insulator wafers with a 5 µm membrane. Two demonstrators sharing an identical sensing element were built. A wire-bonded version reached a mean sensitivity of 4.5 µV/(V·Pa), an equivalent input noise of at most 42 dB sound pressure level (SPL) measured in a wind tunnel, and withstood a static differential pressure equivalent to 174 dB SPL. Its measured resonance of 19 kHz agrees with the FEM modal prediction. A TSV-integrated version with 300 µm deep vias and a rear-side redistribution layer was soldered onto a flexible polyimide carrier and embedded in thermoplastic polyurethane, forming an array of eight electrically continuous bridges with a build height…",
+   "doi": "10.3390/s26248049",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide wafer level packaging",
+   "tags": [
+    "RDL·Fan-out"
+   ],
+   "score": 11,
+   "first_seen": "2026-12-23"
   },
   {
    "type": "paper",
@@ -853,7 +975,7 @@
    "origin": "OpenAlex",
    "title": "Research Status of Low-Dielectric High-Performance Fiber Materials",
    "url": "https://doi.org/10.1088/1742-6596/3353/5/052012",
-   "source": "Journal of Physics Conference Series",
+   "source": "Journal of Physics: Conference Series",
    "date": "2026-12-01",
    "authors": [
     "ZF Liu",
