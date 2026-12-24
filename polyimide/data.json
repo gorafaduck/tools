@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T01:27:13+00:00",
+ "generated_at": "2026-12-24T01:32:56+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 68,
-  "paper": 124,
+  "news": 69,
+  "paper": 125,
   "preprint": 14
  },
  "tags": [
@@ -41,8 +41,24 @@
    "first_seen": "2026-12-23"
   },
   {
+   "type": "news",
+   "origin": "Google News",
+   "title": "도레이, 대만 소재사와 폴리이미드 합작 추진",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XLTh1ZzZsN1hXS3hBRnJWUDlFWFludWdGUDhHcUtVdEJIM0RvblhvWFZTc1RVZ0gzYmpQQTdjd04xYW15bVU5YXhpMmNPRGxZUUJj0gFYQVVfeXFMTWg1NkdnOWtPT2hKd3Q3NDRtYmFBRUtyWE5ySEduVmdqUC11MGhfYUhsU01Ib1A1M0NUeHpmX3B1alRrdlNHRGZidGhxTkI5VlZKTk42aGIzaw?oc=5",
+   "source": "토큰포스트",
+   "date": "2026-12-23",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 소재",
+   "tags": [],
+   "score": 3,
+   "first_seen": "2026-12-24"
+  },
+  {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Branched Aliphatic Cross-Linked Bismaleimide Networks as Low-Dielectric Adhesive Layers for Flexible Copper-Clad Laminates",
    "url": "https://doi.org/10.1021/acsapm.6c03695",
    "source": "ACS Applied Polymer Materials",
@@ -50,18 +66,18 @@
    "authors": [
     "Jun Ha Choi",
     "Sungmi Yoo",
-    "Sanghyun Moon",
+    "Sang‐Hyun Moon",
     "Hyunjin Park",
     "Hyun Kim",
     "Jinsoo Kim",
     "Dae Woo Kim",
     "Jong Chan Won"
    ],
-   "abstract": "Abstract The development of fifth-generation (5G) communication demands polymer substrates that simultaneously provide low dielectric properties and robust adhesion to copper foils. However, conventional low-dielectric polymers such as PTFE and liquid crystalline polymers often suffer from limited processability or poor interfacial adhesion, whereas polyimides generally require structural modification to reduce dielectric polarization and moisture uptake. Here, we report cross-linked bismaleimide networks containing branched aliphatic dimer diamine units as dual-function low-dielectric insulation/adhesive materials for FCCL applications. Oligomeric bismaleimide precursors were synthesized with controlled molecular lengths and dianhydride structures, followed by thermally induced self-cross-linking through terminal maleimide groups. The branched aliphatic units are expected to disrupt dense chain packing, while the cross-linked network suppressed segmental relaxation without introducing additional polar components. As a result, the resulting cross-linked bismaleimide networks (BMI-X) films exhibited dielectric constants as low as 2.33 and dielectric loss values of 0.0016–0.0031 at…",
+   "abstract": "The development of fifth-generation (5G) communication demands polymer substrates that simultaneously provide low dielectric properties and robust adhesion to copper foils. However, conventional low-dielectric polymers such as PTFE and liquid crystalline polymers often suffer from limited processability or poor interfacial adhesion, whereas polyimides generally require structural modification to reduce dielectric polarization and moisture uptake. Here, we report cross-linked bismaleimide networks containing branched aliphatic dimer diamine units as dual-function low-dielectric insulation/adhesive materials for FCCL applications. Oligomeric bismaleimide precursors were synthesized with controlled molecular lengths and dianhydride structures, followed by thermally induced self-cross-linking through terminal maleimide groups. The branched aliphatic units are expected to disrupt dense chain packing, while the cross-linked network suppressed segmental relaxation without introducing additional polar components. As a result, the resulting cross-linked bismaleimide networks (BMI-X) films exhibited dielectric constants as low as 2.33 and dielectric loss values of 0.0016–0.0031 at 40 GHz. I…",
    "doi": "10.1021/acsapm.6c03695",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "polyimide low dielectric constant",
    "tags": [
     "저유전(Dk/Df)",
     "접착·신뢰성"
@@ -126,7 +142,7 @@
    "doi": "10.20517/energymater.2026.286",
    "cited_by": 0,
    "lang": "en",
-   "query": "poly(amic acid) dielectric",
+   "query": "poly(amic acid) solution coating film",
    "tags": [
     "저온경화",
     "고내열성"
@@ -203,6 +219,34 @@
    ],
    "score": 4,
    "first_seen": "2026-12-22"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Interfacial Enhancement of Carbon Fiber/Poly(Ether Ether Ketone) Composites via Non‐Dehydrative Rearrangement and Rigid‐Flexible Design of Waterborne Polyisoimide Sizing",
+   "url": "https://doi.org/10.1002/pc.72018",
+   "source": "Polymer Composites",
+   "date": "2026-12-21",
+   "authors": [
+    "Bowei Li",
+    "Rong Liu",
+    "Weiming Shen",
+    "Jisheng Ling",
+    "Shengtao Dai",
+    "Yu Liu",
+    "Yan Wang"
+   ],
+   "abstract": "Interfacial defects generated during high‐temperature processing limit the performance of carbon fiber/poly(ether ether ketone) (CF/PEEK) composites. Here, a waterborne polyisoimide (PII) sizing strategy was developed by combining non‐dehydrative precursor conversion with rigid‐flexible segment regulation. The BAPB/DCHM ratio was varied to balance load transfer and deformation accommodation within the interphase. Unlike conventional polyamic acid (PAA), PII rearranged into polyimide without releasing water, thereby reducing the risk of consolidation‐induced defects. The optimized PII‐7Ar sizing produced a relatively uniform coating and enhanced fiber wettability and interfacial adhesion. The resulting CF‐PII‐7Ar/PEEK composite exhibited a flexural strength of 933.0 ± 10.2 MPa, an interlaminar shear strength of 83.8 ± 1.2 MPa, and an interfacial shear strength of 85.0 ± 1.5 MPa, corresponding to increases of 85.8%, 90.8%, and 40.9%, respectively, over the desized‐fiber composite. Compared with the PAA‐7Ar control prepared under identical conditions, PII‐7Ar reduced the void content from 1.5% to 0.6% and achieved superior mechanical performance. These results demonstrate that coupli…",
+   "doi": "10.1002/pc.72018",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "poly(amic acid) solution coating film",
+   "tags": [
+    "코팅·박막/후막",
+    "접착·신뢰성"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-24"
   },
   {
    "type": "paper",
@@ -575,7 +619,7 @@
    "doi": "10.3217/p0wa0-bc303",
    "cited_by": 0,
    "lang": "en",
-   "query": "light shielding polyimide",
+   "query": "low transmittance polyimide",
    "tags": [],
    "score": 4,
    "first_seen": "2026-12-14"
