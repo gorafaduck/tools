@@ -1,10 +1,10 @@
 # 반도체 패키징용 폴리이미드 동향 다이제스트
 
-- 생성일: 2026-12-24
-- 최근 7일 신규 수집: 20건 / 전체 보관: 208건
+- 생성일: 2026-12-25
+- 최근 7일 신규 수집: 20건 / 전체 보관: 209건
 - 웹 뷰어: https://gorafaduck.github.io/tools/polyimide/
 
-**주제 분포:** 시장·기업 6, 고내열성 5, 접착·신뢰성 3, 코팅·박막/후막 3, 저온경화 2, 저유전(Dk/Df) 1, RDL·Fan-out 1, WSS·임시본딩 1, 저투과도·차광 1
+**주제 분포:** 시장·기업 6, 고내열성 5, 접착·신뢰성 4, 코팅·박막/후막 3, 저온경화 2, 저유전(Dk/Df) 1, RDL·Fan-out 1, 저투과도·차광 1
 
 ## 📰 뉴스 (9)
 
@@ -23,8 +23,8 @@
 - [Branched Aliphatic Cross-Linked Bismaleimide Networks as Low-Dielectric Adhesive Layers for Flexible Copper-Clad Laminates](https://doi.org/10.1021/acsapm.6c03695) — 2026-12-22 · ACS Applied Polymer Materials `저유전(Dk/Df)` `접착·신뢰성`
 - [A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted AeroacousticSensor Arrays](https://doi.org/10.3390/s26248049) — 2026-12-19 · Sensors `RDL·Fan-out`
 - [Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage](https://doi.org/10.1038/s41467-026-81257-2) — 2026-12-18 · Nature Communications `저온경화` `고내열성`
+- [Determination of polyimide degradation by electrochemical setups and analytical characterization](https://doi.org/10.1016/j.mee.2026.112590) — 2026-12-21 · Microelectronic Engineering `접착·신뢰성`
 - [Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.](https://doi.org/10.1038/s41467-026-81329-3) — 2026-12-20 · Nature Communications `고내열성`
-- [Enhanced interlaminar shear strength of CF/titanium FMLs by thermoplastic polyimide veil interleaves](https://doi.org/10.1177/14644207261517698) — 2026-12-16 · Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications `WSS·임시본딩`
 - [Preparation of intrinsically black polyimide films derived from oligoaniline via Boc protection–deprotection: full visible-light absorption and structure–property relationships](https://doi.org/10.1016/j.eurpolymj.2026.115274) — 2026-12-15 · European Polymer Journal `저투과도·차광`
 - [Rapid thermal insertion system for the crystallization of ferroelectric oxide thin films on flexible polymeric substrates](https://doi.org/10.1016/j.jmat.2026.101396) — 2026-12-01 · Journal of Materiomics `코팅·박막/후막` `접착·신뢰성`
 - [Nanoconfinement-Induced Densification and Enhanced Compliance of Fresh and Aged Ultrathin Carbon Molecular Sieve Films Revealed by In-Situ Vapor-Sorption Ellipsometry](https://doi.org/10.1021/acs.langmuir.6c05991) — 2026-12-17 · Langmuir `코팅·박막/후막` `고내열성`

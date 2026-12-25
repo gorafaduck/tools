@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T01:32:56+00:00",
+ "generated_at": "2026-12-25T01:23:20+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 69,
-  "paper": 125,
+  "paper": 126,
   "preprint": 14
  },
  "tags": [
@@ -165,6 +165,32 @@
    "tags": [],
    "score": 4,
    "first_seen": "2026-12-23"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Determination of polyimide degradation by electrochemical setups and analytical characterization",
+   "url": "https://doi.org/10.1016/j.mee.2026.112590",
+   "source": "Microelectronic Engineering",
+   "date": "2026-12-21",
+   "authors": [
+    "Florian Maerzweiler",
+    "Valentin Jung",
+    "Maximilian Podsednik",
+    "Lars Varain",
+    "Andreas Limbeck",
+    "Guenter Fafilek"
+   ],
+   "abstract": "Despite excellent mechanical, chemical and electronic properties of polyimide insulations, corrosion damage can still occur and pose a threat by unexpected failure of electronic devices. This work presents a combination of accelerated electrochemical stress tests at the material level and elemental analysis, enabling the investigation of insulation failure mechanisms and the assessment of material performance concerning reliability in aqueous conditions under voltage. Employing these combined methods, electrochemical processes are suggested as a possible degradation mechanism and supported by revealing cation incorporation caused by migration.",
+   "doi": "10.1016/j.mee.2026.112590",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thick film",
+   "tags": [
+    "접착·신뢰성"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-25"
   },
   {
    "type": "news",
@@ -366,7 +392,7 @@
    "doi": "10.21203/rs.3.rs-11889526/v1",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "polyimide thick film",
    "tags": [],
    "score": 2,
    "first_seen": "2026-12-21"
