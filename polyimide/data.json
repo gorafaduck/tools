@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T01:14:46+00:00",
+ "generated_at": "2026-12-27T00:52:20+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 70,
-  "paper": 127,
+  "news": 71,
+  "paper": 129,
   "preprint": 14
  },
  "tags": [
@@ -25,6 +25,74 @@
   {
    "type": "paper",
    "origin": "Crossref",
+   "title": "High‐quality black patterning of polyimide enabled by endpoint‐triggered blackening that circumvents competitive UV absorption",
+   "url": "https://doi.org/10.1002/flm2.70122",
+   "source": "FlexMat",
+   "date": "2026-12-26",
+   "authors": [
+    "Peng Sun",
+    "Feng Shan",
+    "Yunhao Wei",
+    "Qinghua Lu"
+   ],
+   "abstract": "Abstract Black polyimide photoresist (b‐PSPI) is a critical material for flexible display COE (Color Filter on Elastomer) technology. However, current carbon black‐doped polyimide photoresists face significant challenges, including severe residue issues and degraded dielectric properties, which fundamentally hinder the advancement of flexible organic light‐emitting diode. Our proposed endpoint‐triggered blacking strategy for polyimide photoresist employs a latent black dye anilino‐6‐dibutylamino‐3‐methylfluoran (ODB‐2) along with a thermally activated acid generator (thermal acid generators), which enables achieving endpoint blackening by the chain reaction of thermally activated acid‐catalyzed chromogenic transition at the curing stage of PSPI, thereby circumventing the competitive UV absorption between black additives and photoactive compounds (PAC) in the photosensitive system at the exposure stage, preserving the intrinsic photosensitivity of PSPI. Experimental results reveal that the b‐PSPIs exhibit tunable light‐shielding capability (optical density (OD) = 1.12 for PI‐6FAP‐40%, 0.28 OD value per 10 wt.% ODB‐2), enhanced photosensitivity (D 100 ≤ 185 mJ/cm 2 ), and high‐resol…",
+   "doi": "10.1002/flm2.70122",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "PSPI·리소그래피",
+    "저투과도·차광"
+   ],
+   "score": 21,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Demetallation‐Engineered Chlorophyll Derivatives in Polyamic Acid Electrets for High‐Performance Organic Phototransistor Memory",
+   "url": "https://doi.org/10.1002/pola.70398",
+   "source": "Journal of Polymer Science",
+   "date": "2026-12-26",
+   "authors": [
+    "Yu‐Jun Xie",
+    "Yuan‐Xian Xu",
+    "Bi‐Hsuan Lin",
+    "Chun‐Jen Su",
+    "U‐Ser Jeng",
+    "Yan‐Cheng Lin",
+    "Yang‐Yen Yu"
+   ],
+   "abstract": "ABSTRACT Organic phototransistor memories integrating optical sensing and persistent information storage offer promising opportunities for low‐power optoelectronics. Here, naturally derived chlorophyll (CHL) and its demetallated derivative, pheophytin (PHEO), are incorporated into polyamic acid (PAA) electrets to investigate the effects of demetallation on interfacial morphology, semiconductor organization, and memory performance. PHEO incorporation produces a smoother electret surface and modifies the electronic and structural characteristics of the overlying semiconductor, facilitating photoinduced charge storage. Under 455‐nm illumination, the PAA/PHEO device exhibits an average ON/OFF current ratio of 5.5 × 10 5 after 1 s of photowriting. Remarkably, an average ratio of 2.9 × 10 4 is maintained with an ultrashort photowriting time of 0.05 s, demonstrating rapid optical programming. Distinct memory states remain detectable at a drain voltage as low as −5 V, with stable retention over 10,000 s and reproducible photowriting/electrical‐erasing operation. These findings establish a relationship among chlorophyll demetallation, polymer–dye interfacial properties, semiconductor organ…",
+   "doi": "10.1002/pola.70398",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "poly(amic acid) solution coating film",
+   "tags": [],
+   "score": 5,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "PI첨단소재 투자분석 2026. 12. 25",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGYmFJdTBxSU1LNlpkOWYxU3ZBejMwOXllUnNDOFVuYWJZdFNpQ0VYR195WnlRVmFHMTU4UjNqWVFEXzZMdXRWNDY0VG1MN0VwUU5QeVdnV1lrMkJvU1VsVDJZMnFVUy1DSVZudUhlbno3UVE?oc=5",
+   "source": "주달",
+   "date": "2026-12-26",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "PI첨단소재",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
    "title": "Constructing Carrier Traps in Polyimides Through B‐N Coordination for High‐Temperature Energy Storage",
    "url": "https://doi.org/10.1002/adfm.80496",
    "source": "Advanced Functional Materials",
@@ -39,7 +107,7 @@
     "Birong Zeng",
     "Lizong Dai"
    ],
-   "abstract": "ABSTRACT High‐temperature‐resistant polyimides (PIs) hold tremendous potential for application in the energy storage field. However, charge transfer complexes (CTCs) formed within and between PI chains dramatically increase conductive current under high temperatures and strong electric fields, thus limiting the energy storage performance of PIs. Here, this study shows that anchoring boron‐nitrogen (B‐N) coordinative moieties onto PI chains (named DPI‐FBs) may develop into a general strategy to concurrently mitigate CTC formation, suppress dielectric loss (tan δ), and elevate the glass transition temperature (T g ). This is achieved by simply introducing a B‐N coordination acceptor into the PI chains comprising tripyridine as a B‐N coordination donor. The B‐N coordination can construct carrier traps and effectively capture carriers generated by thermal excitation, thereby significantly reducing leakage current and dielectric loss, enabling PIs to maintain excellent energy storage performance. The optimized DPI‐FB film exhibits ultra‐high discharge energy densities (U e ) (7.86 J cm −3 at 150°C and 6.85 J cm −3 at 200°C), coupled with exceptional charge–discharge efficiency (η > 90%…",
+   "abstract": "High‐temperature‐resistant polyimides (PIs) hold tremendous potential for application in the energy storage field. However, charge transfer complexes (CTCs) formed within and between PI chains dramatically increase conductive current under high temperatures and strong electric fields, thus limiting the energy storage performance of PIs. Here, this study shows that anchoring boron‐nitrogen (B‐N) coordinative moieties onto PI chains (named DPI‐FBs) may develop into a general strategy to concurrently mitigate CTC formation, suppress dielectric loss (tan δ), and elevate the glass transition temperature (T g). This is achieved by simply introducing a B‐N coordination acceptor into the PI chains comprising tripyridine as a B‐N coordination donor. The B‐N coordination can construct carrier traps and effectively capture carriers generated by thermal excitation, thereby significantly reducing leakage current and dielectric loss, enabling PIs to maintain excellent energy storage performance. The optimized DPI‐FB film exhibits ultra‐high discharge energy densities (U e) (7.86 J cm −3 at 150°C and 6.85 J cm −3 at 200°C), coupled with exceptional charge–discharge efficiency (η > 90%) and remar…",
    "doi": "10.1002/adfm.80496",
    "cited_by": 0,
    "lang": "en",
@@ -371,7 +439,7 @@
   {
    "type": "paper",
    "origin": "OpenAlex",
-   "title": "A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted AeroacousticSensor Arrays",
+   "title": "A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted Aeroacoustic Sensor Arrays",
    "url": "https://doi.org/10.3390/s26248049",
    "source": "Sensors",
    "date": "2026-12-19",
@@ -440,7 +508,7 @@
    "doi": "10.21203/rs.3.rs-11889526/v1",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thick film",
+   "query": "high heat resistance polyimide film",
    "tags": [],
    "score": 2,
    "first_seen": "2026-12-21"
@@ -617,7 +685,7 @@
    "doi": "10.1016/j.mtcomm.2026.116905",
    "cited_by": 0,
    "lang": "en",
-   "query": "low transmittance polyimide",
+   "query": "spin-coated polyimide film thickness",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -901,6 +969,35 @@
    ],
    "score": 5,
    "first_seen": "2026-12-08"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Advances in Thin‐Film Graphene Neurotechnology for Chronic Nerve Stimulation and Recording",
+   "url": "https://doi.org/10.1002/smll.76798",
+   "source": "Small",
+   "date": "2026-12-07",
+   "authors": [
+    "Nicola Ria",
+    "Bruno Rodríguez‐Meana",
+    "Eduard Masvidal‐Codina",
+    "David Andreu",
+    "Jose Crugeiras",
+    "Lucie William",
+    "Anna Graf",
+    "Xavi Illa"
+   ],
+   "abstract": "Neurotechnology is being explored for restoring sensorimotor functions after paralysis or amputation, which requires peripheral nerve interfaces that are selective, bidirectional, and chronically stable. Reduced graphene oxide (rGO)-based microelectrodes offer low impedance and a high charge-injection limit; however, chronic in vivo intraneural performance has been limited by the use of polymer-only encapsulations, which in thin-film form are susceptible to delamination and swelling, potentially compromising electrode functionality over time and due to electrode displacements outside the nerve. Here, we introduce a 10 µm-thick transversal intrafascicular multichannel electrode (TIME) with a hybrid polyimide-Al2O3 encapsulation engineered to improve fabrication yield, electrode-to-electrode uniformity, device stability, and tissue anchoring to minimize electrode displacements. In vitro, devices maintained near-ideal capacitive behaviour after accelerated ageing (3 months in PBS at 57°C) and sustained 109 biphasic electrical pulses without detectable electrochemical degradation. In vivo, the arrays recorded compound nerve action potentials after one month and enabled selective activ…",
+   "doi": "10.1002/smll.76798",
+   "cited_by": 1,
+   "lang": "en",
+   "query": "polyimide wafer level packaging",
+   "tags": [
+    "코팅·박막/후막",
+    "접착·신뢰성"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09"
   },
   {
    "type": "paper",
@@ -1212,35 +1309,6 @@
    ],
    "score": 6,
    "first_seen": "2026-12-21"
-  },
-  {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Advances in Thin‐Film Graphene Neurotechnology for Chronic Nerve Stimulation and Recording",
-   "url": "https://doi.org/10.1002/smll.76798",
-   "source": "Small",
-   "date": "2026-12-01",
-   "authors": [
-    "Nicola Ria",
-    "Bruno Rodríguez‐Meana",
-    "Eduard Masvidal‐Codina",
-    "David Andreu",
-    "Jose Crugeiras",
-    "Lucie William",
-    "Anna Graf",
-    "Xavi Illa"
-   ],
-   "abstract": "Neurotechnology is being explored for restoring sensorimotor functions after paralysis or amputation, which requires peripheral nerve interfaces that are selective, bidirectional, and chronically stable. Reduced graphene oxide (rGO)-based microelectrodes offer low impedance and a high charge-injection limit; however, chronic in vivo intraneural performance has been limited by the use of polymer-only encapsulations, which in thin-film form are susceptible to delamination and swelling, potentially compromising electrode functionality over time and due to electrode displacements outside the nerve. Here, we introduce a 10 µm-thick transversal intrafascicular multichannel electrode (TIME) with a hybrid polyimide-Al2O3 encapsulation engineered to improve fabrication yield, electrode-to-electrode uniformity, device stability, and tissue anchoring to minimize electrode displacements. In vitro, devices maintained near-ideal capacitive behaviour after accelerated ageing (3 months in PBS at 57°C) and sustained 109 biphasic electrical pulses without detectable electrochemical degradation. In vivo, the arrays recorded compound nerve action potentials after one month and enabled selective activ…",
-   "doi": "10.1002/smll.76798",
-   "cited_by": 1,
-   "lang": "en",
-   "query": "polyimide wafer level packaging",
-   "tags": [
-    "코팅·박막/후막",
-    "접착·신뢰성"
-   ],
-   "score": 4,
-   "first_seen": "2026-12-09"
   },
   {
    "type": "paper",

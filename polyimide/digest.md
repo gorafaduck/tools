@@ -1,18 +1,19 @@
 # 반도체 패키징용 폴리이미드 동향 다이제스트
 
-- 생성일: 2026-12-26
-- 최근 7일 신규 수집: 22건 / 전체 보관: 211건
+- 생성일: 2026-12-27
+- 최근 7일 신규 수집: 23건 / 전체 보관: 214건
 - 웹 뷰어: https://gorafaduck.github.io/tools/polyimide/
 
-**주제 분포:** 시장·기업 7, 고내열성 6, 코팅·박막/후막 4, 접착·신뢰성 4, 저유전(Dk/Df) 2, 저온경화 2, RDL·Fan-out 1, 저투과도·차광 1
+**주제 분포:** 시장·기업 8, 고내열성 5, 접착·신뢰성 4, 코팅·박막/후막 3, 저유전(Dk/Df) 2, 저온경화 2, PSPI·리소그래피 1, 저투과도·차광 1, RDL·Fan-out 1
 
-## 📰 뉴스 (10)
+## 📰 뉴스 (11)
 
 - [Polyimide Varnish Coating Market Demand to Accelerate by 2035 as Semiconductor Fabrication Expands](https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ2cwUlBrQmVJVEV0b2N1aElQNFNWYllVUlRYUHAza1ZpVjhqUzZUQjJ3ZFNBSTJRSDFxUS1YNEozdkNvRC00dGxRUXBId3pSblg3ZkF6MEt2aFVRSEpjSlR6N0NsQWJtWC0zdXRBaWxBS2FRUGo4VUVpbmJ3RGJIVlVUYlZBN3JJam9IQWRTdktKT0xGUkp5ekJTMEdOUTNRZDVrcGRFQXB2UjV0cFRGZlBPNDBWTWpDWDRDN1QwX3NzQ0toTDFN?oc=5) — 2026-12-25 · IndexBox `코팅·박막/후막` `시장·기업`
 - [Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdktZaklmU055Q2lpajUyU2t0TTlhdXljck00SnpEU0ZJYUFMdlRyXy05Y1lOcjB4WFpBVnhWWC1MUWp4YVZ0M29KcGh1ZHlxWFhmVDVKTF9jTWtDSXoxOUUwTmY0QmJWbXJqek1kMjgxbnBjV04wVExnNjd0X1VwUFY0YjVScnBCWmVMQ1FvUi02TTRZVDQ0X3o4d0lIUE1zdTAzcW1pZC0?oc=5) — 2026-12-23 · ChemEngOnline `시장·기업`
 - [Toray, Advanced Echem to set up Taiwan joint venture for semiconductor polyimide](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTUMwSWp0WGlfX2x5b2xMemoxZi1mRnpqNmtzbG5ZVVFOZHI3V0tNMFdzWnBiRzVCMFVucVJObGZqS1Fjbm5QTmp4WHJ3ZEpxOUFQcWpmdjFrLVEybVVYbDgwSlU3QUlxbWNsRDhRV0dvV2hXOVZLWWttal9kRmFJeTBRRXFoRk8yQ0hYYll6WXQ5X0hmQ05EN09rVTlfMVRyVEE?oc=5) — 2026-12-22 · digitimes `시장·기업`
 - [Toray and AEMC join hands to establish Taiwan JV for semiconductor polyimide materials](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU1lOVjBPSlgzSHUyYnFsVzhjQV9RQVQzTDNST2xkeFkwRTh2SmswZ19nVXFzNVNfUFg4cEs2c3ZiT3ZfTEkyLUUyU3QzdFBMbGFISkNfRHhVWGZVdHc0N0s2d2RHX3BreGRQTVhNa3NCZlptN1hWcUhfbGRVQlc2VnJXNGQzMkhDUnhQaW1ZRTUyYVhtbEhXY2xxa3l2azBUS1VNc3JnU0xabm5tel9SZnR1b1VPalRpcVZOMmtSSXI2SEdnTTJCQWhKWmNLTzFkTGNIQjEteHDSAd8BQVVfeXFMT2N6NjRZV093YURTRFdEUVFKdjlUTEpwWHUwMy1wYUs5SUNYT0tvT0NucnpQbFhLMGtWcS1tbFNFNzdQaWdKbnlFVWkwWTNtMmw4QVR3RXVuZkNEeTJDRkVPa1dGTGt3bDRoRlR1dVNpWXRVSXlQcVVGOFBiY0ViMUJBakpUaGNrZDk1WGNnTXU2OHJtNmYtTVZnWDBBS0llZ185eGlGSE1EOXZTYTFmUmJWU3VSdDVyaVpLUjg4NXRnNk8zUThfTWU4M0ZobGpnR0FUNHBjeERsRG9uRktzcw?oc=5) — 2026-12-22 · Indian Chemical News `시장·기업`
 - [Sino-Polymer Partners with Japan's Toray to Establish Joint Venture, Investing NT$197 Million in Semiconductor Polyimide Materials](https://news.google.com/rss/articles/CBMie0FVX3lxTFBrTVpsSFBERnpuTXg3bllrM090bnJ0STBEbnBGZkl5RFhFeTJIWU9rV1lEcUdHWVNXZElUNDNEY3BCcnI5R1lnWEZwMVJ4MmVpQ2ZMeDZ0dUpQakNUekRPX3AwWDIyNkRMb1hEd1FuRzlNVWNmR0tRSlFwRQ?oc=5) — 2026-12-21 · VOCO News `시장·기업`
+- [PI첨단소재 투자분석 2026. 12. 25](https://news.google.com/rss/articles/CBMic0FVX3lxTFBGYmFJdTBxSU1LNlpkOWYxU3ZBejMwOXllUnNDOFVuYWJZdFNpQ0VYR195WnlRVmFHMTU4UjNqWVFEXzZMdXRWNDY0VG1MN0VwUU5QeVdnV1lrMkJvU1VsVDJZMnFVUy1DSVZudUhlbno3UVE?oc=5) — 2026-12-26 · 주달 `시장·기업`
 - [日도레이, 대만에 반도체용 폴리이미드 생산거점 구축](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mYU1yYVRfWm9pNEE5T2FDbHAxVGw3cFNCVkJUT19MUWQ3elplSk80dG5uRm1KZTQ4RkVlQjg4N0lhb1JtbG1aUDJhYU4zSFVMX05aXzdWRlJlRklzeVNIT2dlZ0xGUQ?oc=5) — 2026-12-22 · 디일렉
 - [Taiwan's Advanced Echem Materials and Japan's Toray to Form Polyimide Materials Joint Venture in Taoyuan in February 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE55c2VpMDJBZkZETmFnR1lsM1Rmdjl1cGVQWnE0aWg1UGkwenZqTEN1VXR4VkhGenN1aVF1aFhiazVBbGxrM3VpZWdDSk14LWNwM2xyeG9DQnViNy1OTmdqRnkzbVRqOHJfS3BlMUhpLVpnQUxCbUE?oc=5) — 2026-12-21 · BigGo Finance `시장·기업`
 - [High-Temperature Performance of Polyimide Films](https://news.google.com/rss/articles/CBMiXkFVX3lxTE94OHhRU2pLdkdna2M1MVpiNnc1RXR4amdPRlBZN1otSHllTFY0V0hXSlFYa0NTQ3dGcHNzcVJreUlwcmx3VEdjLXRvQ2lveTBWNEhKN0lEdWxQTnlMM0E?oc=5) — 2026-12-21 · AZoM `고내열성`
@@ -21,15 +22,15 @@
 
 ## 📄 논문 (11)
 
+- [High‐quality black patterning of polyimide enabled by endpoint‐triggered blackening that circumvents competitive UV absorption](https://doi.org/10.1002/flm2.70122) — 2026-12-26 · FlexMat `PSPI·리소그래피` `저투과도·차광`
 - [Branched Aliphatic Cross-Linked Bismaleimide Networks as Low-Dielectric Adhesive Layers for Flexible Copper-Clad Laminates](https://doi.org/10.1021/acsapm.6c03695) — 2026-12-22 · ACS Applied Polymer Materials `저유전(Dk/Df)` `접착·신뢰성`
-- [A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted AeroacousticSensor Arrays](https://doi.org/10.3390/s26248049) — 2026-12-19 · Sensors `RDL·Fan-out`
+- [A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted Aeroacoustic Sensor Arrays](https://doi.org/10.3390/s26248049) — 2026-12-19 · Sensors `RDL·Fan-out`
 - [Constructing Carrier Traps in Polyimides Through B‐N Coordination for High‐Temperature Energy Storage](https://doi.org/10.1002/adfm.80496) — 2026-12-25 · Advanced Functional Materials `저유전(Dk/Df)` `고내열성`
 - [Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage](https://doi.org/10.1038/s41467-026-81257-2) — 2026-12-18 · Nature Communications `저온경화` `고내열성`
 - [Determination of polyimide degradation by electrochemical setups and analytical characterization](https://doi.org/10.1016/j.mee.2026.112590) — 2026-12-21 · Microelectronic Engineering `접착·신뢰성`
 - [Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.](https://doi.org/10.1038/s41467-026-81329-3) — 2026-12-20 · Nature Communications `고내열성`
-- [Preparation of intrinsically black polyimide films derived from oligoaniline via Boc protection–deprotection: full visible-light absorption and structure–property relationships](https://doi.org/10.1016/j.eurpolymj.2026.115274) — 2026-12-15 · European Polymer Journal `저투과도·차광`
 - [Rapid thermal insertion system for the crystallization of ferroelectric oxide thin films on flexible polymeric substrates](https://doi.org/10.1016/j.jmat.2026.101396) — 2026-12-01 · Journal of Materiomics `코팅·박막/후막` `접착·신뢰성`
-- [Nanoconfinement-Induced Densification and Enhanced Compliance of Fresh and Aged Ultrathin Carbon Molecular Sieve Films Revealed by In-Situ Vapor-Sorption Ellipsometry](https://doi.org/10.1021/acs.langmuir.6c05991) — 2026-12-17 · Langmuir `코팅·박막/후막` `고내열성`
+- [Demetallation‐Engineered Chlorophyll Derivatives in Polyamic Acid Electrets for High‐Performance Organic Phototransistor Memory](https://doi.org/10.1002/pola.70398) — 2026-12-26 · Journal of Polymer Science
 - [Ultrahigh energy density at high temperature in all-organic PEI via polarization tuning](https://doi.org/10.20517/energymater.2026.286) — 2026-12-22 · Energy Materials `저온경화` `고내열성`
 - [Interfacial Enhancement of Carbon Fiber/Poly(Ether Ether Ketone) Composites via Non‐Dehydrative Rearrangement and Rigid‐Flexible Design of Waterborne Polyisoimide Sizing](https://doi.org/10.1002/pc.72018) — 2026-12-21 · Polymer Composites `코팅·박막/후막` `접착·신뢰성`
 
