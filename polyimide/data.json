@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:52:20+00:00",
+ "generated_at": "2026-12-28T01:09:11+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 71,
@@ -429,7 +429,7 @@
    "abstract": "",
    "doi": "",
    "lang": "ko",
-   "query": "폴리이미드 소재",
+   "query": "PI첨단소재",
    "tags": [
     "시장·기업"
    ],
@@ -685,7 +685,7 @@
    "doi": "10.1016/j.mtcomm.2026.116905",
    "cited_by": 0,
    "lang": "en",
-   "query": "spin-coated polyimide film thickness",
+   "query": "low transmittance polyimide",
    "tags": [
     "코팅·박막/후막"
    ],
