@@ -1,10 +1,10 @@
 # 반도체 패키징용 폴리이미드 동향 다이제스트
 
-- 생성일: 2026-12-28
-- 최근 7일 신규 수집: 23건 / 전체 보관: 214건
+- 생성일: 2026-12-29
+- 최근 7일 신규 수집: 22건 / 전체 보관: 217건
 - 웹 뷰어: https://gorafaduck.github.io/tools/polyimide/
 
-**주제 분포:** 시장·기업 8, 고내열성 5, 접착·신뢰성 4, 코팅·박막/후막 3, 저유전(Dk/Df) 2, 저온경화 2, PSPI·리소그래피 1, 저투과도·차광 1, RDL·Fan-out 1
+**주제 분포:** 시장·기업 8, 코팅·박막/후막 4, 고내열성 4, 접착·신뢰성 3, 저유전(Dk/Df) 2, PSPI·리소그래피 1, 저투과도·차광 1, 저온경화 1, RDL·Fan-out 1
 
 ## 📰 뉴스 (11)
 
@@ -26,14 +26,14 @@
 - [Branched Aliphatic Cross-Linked Bismaleimide Networks as Low-Dielectric Adhesive Layers for Flexible Copper-Clad Laminates](https://doi.org/10.1021/acsapm.6c03695) — 2026-12-22 · ACS Applied Polymer Materials `저유전(Dk/Df)` `접착·신뢰성`
 - [A Piezoresistive MEMS Microphone with TSV-Based Chip-Scale Integration for Flush-Mounted Aeroacoustic Sensor Arrays](https://doi.org/10.3390/s26248049) — 2026-12-19 · Sensors `RDL·Fan-out`
 - [Constructing Carrier Traps in Polyimides Through B‐N Coordination for High‐Temperature Energy Storage](https://doi.org/10.1002/adfm.80496) — 2026-12-25 · Advanced Functional Materials `저유전(Dk/Df)` `고내열성`
-- [Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage](https://doi.org/10.1038/s41467-026-81257-2) — 2026-12-18 · Nature Communications `저온경화` `고내열성`
+- [Low-temperature solution-processable nonplanar cardo polyimide for high-performance high-temperature capacitive energy storage](https://doi.org/10.1063/5.0365155) — 2026-12-28 · Applied Physics Letters `코팅·박막/후막` `고내열성`
+- [Hybrid Interfacial Engineering of CF / PI Composites by Electrophoretic Zn/ ZnO and CNTs for Mechanical, Thermal, and Microwave Absorption Enhancement](https://doi.org/10.1002/pc.72049) — 2026-12-28 · Polymer Composites
+- [Molecularly Integrated Nanocages Enable Synergistic Mechanical Reinforcement and UV Stabilization of PBO Fibers](https://doi.org/10.1021/acsapm.6c05689) — 2026-12-28 · ACS Applied Polymer Materials `코팅·박막/후막`
 - [Determination of polyimide degradation by electrochemical setups and analytical characterization](https://doi.org/10.1016/j.mee.2026.112590) — 2026-12-21 · Microelectronic Engineering `접착·신뢰성`
-- [Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.](https://doi.org/10.1038/s41467-026-81329-3) — 2026-12-20 · Nature Communications `고내열성`
-- [Rapid thermal insertion system for the crystallization of ferroelectric oxide thin films on flexible polymeric substrates](https://doi.org/10.1016/j.jmat.2026.101396) — 2026-12-01 · Journal of Materiomics `코팅·박막/후막` `접착·신뢰성`
 - [Demetallation‐Engineered Chlorophyll Derivatives in Polyamic Acid Electrets for High‐Performance Organic Phototransistor Memory](https://doi.org/10.1002/pola.70398) — 2026-12-26 · Journal of Polymer Science
 - [Ultrahigh energy density at high temperature in all-organic PEI via polarization tuning](https://doi.org/10.20517/energymater.2026.286) — 2026-12-22 · Energy Materials `저온경화` `고내열성`
 - [Interfacial Enhancement of Carbon Fiber/Poly(Ether Ether Ketone) Composites via Non‐Dehydrative Rearrangement and Rigid‐Flexible Design of Waterborne Polyisoimide Sizing](https://doi.org/10.1002/pc.72018) — 2026-12-21 · Polymer Composites `코팅·박막/후막` `접착·신뢰성`
 
-## 🧪 프리프린트 (1)
+## 🧪 프리프린트 (0)
 
-- [Sol-Gel Synthesized Cu-Doped ZnO as a Complementary Thermoelectric Generator for Low-Grade Heat Harvesting](https://doi.org/10.21203/rs.3.rs-11889526/v1) — 2026-12-18 · Research Square
+_신규 항목 없음_

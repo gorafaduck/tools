@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T01:09:11+00:00",
+ "generated_at": "2026-12-29T03:46:13+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 71,
-  "paper": 129,
+  "paper": 132,
   "preprint": 14
  },
  "tags": [
@@ -22,6 +22,83 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Low-temperature solution-processable nonplanar cardo polyimide for high-performance high-temperature capacitive energy storage",
+   "url": "https://doi.org/10.1063/5.0365155",
+   "source": "Applied Physics Letters",
+   "date": "2026-12-28",
+   "authors": [
+    "Ze Li",
+    "Meng Zhang",
+    "Li Tan",
+    "Qiyan Zhang"
+   ],
+   "abstract": "High-temperature capacitive energy storage requires polyimide (PI) dielectrics that can suppress charge-transfer complex (CTC) effects while remaining solution-processable. Herein, a twisted nonplanar Cardo diamine, 9,9-bis(4-aminophenyl)fluorene (BAFL), was polymerized with two structurally distinct dianhydrides, bisphenol A diphthalic dianhydride (BPADA) and 3,3′,4,4′-benzophenonetetracarboxylic dianhydride (BTDA), to afford two PIs, FL-BPA-PI and FL-BT-PI, respectively, with commercial polyetherimide (PEI) as a benchmark. The flexible BPADA units, in synergy with the bulky Cardo moiety, disrupt chain packing and suppress CTC formation without sacrificing chain rigidity, endowing FL-BPA-PI with a wide bandgap (3.36 eV), the high glass transition temperature (Tg) (278 °C), and excellent solubility in volatile solvents that enables low-temperature (50 °C) solution casting. Consequently, FL-BPA-PI surpasses PEI in high-temperature capacitive energy storage, delivering a breakdown strength of 544 MV/m and a discharged energy density of 4.01 J/cm3 at ∼90% efficiency at 150 °C. In contrast, despite its higher Tg (396 °C), FL-BT-PI suffers from strong CTC effects induced by the conjuga…",
+   "doi": "10.1063/5.0365155",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "코팅·박막/후막",
+    "고내열성"
+   ],
+   "score": 8,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Hybrid Interfacial Engineering of CF / PI Composites by Electrophoretic Zn/ ZnO and CNTs for Mechanical, Thermal, and Microwave Absorption Enhancement",
+   "url": "https://doi.org/10.1002/pc.72049",
+   "source": "Polymer Composites",
+   "date": "2026-12-28",
+   "authors": [
+    "Yuxuan Li",
+    "Zheng Liu",
+    "Hao Wang",
+    "Xiaobo Han",
+    "Jiangyuan Zhang",
+    "Zhe Zhang",
+    "Xu Chen"
+   ],
+   "abstract": "ABSTRACT Carbon fiber reinforced polyimide (CF/PI) composites are attractive for aerospace and electronic packaging, but simultaneously improving mechanical, thermal, and electromagnetic wave (EMW) absorption performance remains challenging. Herein, a synergistic strategy combining electrophoretic deposition (EPD) of Zn/ZnO onto carbon fibers with carbon nanotube (CNT) incorporation into the polyimide matrix is proposed. Moderate EPD (ED 1 ) uniformly deposits discrete Zn/ZnO particles, increases surface roughness and polar functional groups, and improves fiber wettability and interfacial bonding. CNTs dispersed in the matrix provide mechanical interlocking and bridging, constructing a multiscale fiber–matrix interlayer. The combined fiber–CNT modification synergy enables balanced property enhancement: ED 1 ‐CF/PI/CNTs exhibits 38.3% higher tensile strength and 60.1% higher interlaminar shear strength (ILSS) than pristine CF/PI, with thermal conductivity increased by 11.4% to 3.32 W/(m K), and minimum reflection loss (RL min ) improved from −43.2 to −58.7 dB. Excessive EPD (ED 2 ) gives higher thermal conductivity (3.88 W/(m K), +30.2%) and RL min (−69.6 dB), but a thick brittle Z…",
+   "doi": "10.1002/pc.72049",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide hybrid bonding",
+   "tags": [],
+   "score": 7,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Molecularly Integrated Nanocages Enable Synergistic Mechanical Reinforcement and UV Stabilization of PBO Fibers",
+   "url": "https://doi.org/10.1021/acsapm.6c05689",
+   "source": "ACS Applied Polymer Materials",
+   "date": "2026-12-28",
+   "authors": [
+    "Chunyan Wang",
+    "Hao Cheng",
+    "Zhiqiang Wei",
+    "Chuanli Qin",
+    "Yudong Huang",
+    "Shumao Li",
+    "Mingqiang Wang"
+   ],
+   "abstract": "Abstract Poly(p-phenylene benzobisoxazole) (PBO) fibers exhibit good mechanical and thermal properties but suffer from poor ultraviolet (UV) stability. Here, amino-functionalized polyhedral oligomeric silsesquioxane (OAPS) was incorporated into PBO through in situ polymerization to simultaneously enhance mechanical performance and UV aging resistance. The reactive OAPS nanocages were homogeneously dispersed within the PBO matrix and strengthened interactions with the polymer chains. At an optimal OAPS loading of 0.75 wt %, the tensile strength and modulus increased by approximately 25% and 41%, respectively, while the onset decomposition temperature increased from 580 to 610 °C. After 240 h of UV irradiation, the composite fibers exhibited higher tensile strength and viscosity retention, together with reduced surface deterioration. Electronic-structure calculations further suggest that OAPS modifies the excited-state electronic characteristics and decreases the radical susceptibility of reactive sites, suppressing UV-induced degradation. This work provides an effective molecular-level strategy for producing mechanically robust and UV-stable PBO fibers.",
+   "doi": "10.1021/acsapm.6c05689",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "UV absorbing polyimide laser debonding",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-29"
+  },
   {
    "type": "paper",
    "origin": "Crossref",
@@ -429,7 +506,7 @@
    "abstract": "",
    "doi": "",
    "lang": "ko",
-   "query": "PI첨단소재",
+   "query": "폴리이미드 소재",
    "tags": [
     "시장·기업"
    ],
