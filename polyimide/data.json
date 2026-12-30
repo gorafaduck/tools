@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T03:46:13+00:00",
+ "generated_at": "2026-12-30T01:56:15+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 71,
-  "paper": 132,
-  "preprint": 14
+  "news": 72,
+  "paper": 133,
+  "preprint": 15
  },
  "tags": [
   "PSPI·리소그래피",
@@ -22,6 +22,24 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "[데이터 뉴스룸] 고무플라스틱 업체 50곳 영업益 10% 넘게 줄어…LX하우시스·PI첨단소재 1년 새 영업내실 30% 이상 상승",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42cElKZC13SFFxeFp3TkVCSm9aUUtuVy1ZZVVhQXVoM2tJaTR3bzhNQWpiV0ZWYTJvZjZKSENMVEhhNTJvUjh6T0xBX2pCeU5EZ2ZpUFBmZWJkem5yZENyYTJIRjlHcmxq?oc=5",
+   "source": "녹색경제신문",
+   "date": "2026-12-29",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "PI첨단소재",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-30"
+  },
   {
    "type": "paper",
    "origin": "Crossref",
@@ -49,7 +67,7 @@
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Hybrid Interfacial Engineering of CF / PI Composites by Electrophoretic Zn/ ZnO and CNTs for Mechanical, Thermal, and Microwave Absorption Enhancement",
    "url": "https://doi.org/10.1002/pc.72049",
    "source": "Polymer Composites",
@@ -98,6 +116,28 @@
    ],
    "score": 6,
    "first_seen": "2026-12-29"
+  },
+  {
+   "type": "preprint",
+   "origin": "OpenAlex",
+   "title": "A Diffusion–Reaction–Passivation Model for Atomic Oxygen Degradation of POSS–Polyimides in Low Earth Orbit Environment",
+   "url": "https://doi.org/10.26434/chemrxiv.15014890/v1",
+   "source": "ChemRxiv",
+   "date": "2026-12-27",
+   "authors": [
+    "Santiago Marin",
+    "Giuseppe Caramanno",
+    "Timothy K. Minton",
+    "Maryam Shakiba"
+   ],
+   "abstract": "This work develops a diffusion–reaction–passivation (DRP) constitutive model that describes and predicts the degradation of silicon-containing polyimides under atomic oxygen (AO) exposure. AO exposure in low Earth orbit leads to progressive mass loss in polymeric materials, which can be mitigated by the formation of a protective SiOx passivation layer in silicon-containing systems. This work establishes a physically and chemically grounded computational constitutive model that captures self-passivation by coupling oxygen diffusion with interfacial reaction kinetics while explicitly tracking the growth of the passivation layer through a moving-boundary formulation. The model also creates a direct relationship between experimentally measured mass loss and the evolution of the protective layer, accounting for partial mass retention due to oxide formation. The resulting DRP constitutive equation captures the transition from an initial reaction-controlled regime to a diffusion-limited regime as the barrier develops. DRP predictions demonstrate excellent agreement with experimental data for silicon-containing polyimides with different silicon contents. The extracted transport properties…",
+   "doi": "10.26434/chemrxiv.15014890/v1",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [],
+   "score": 5,
+   "first_seen": "2026-12-30"
   },
   {
    "type": "paper",
@@ -404,6 +444,34 @@
    "first_seen": "2026-12-23"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Monolithically spray-integrated flexible perovskite photovoltaics for mechanically reliable self-sustaining IoT nodes",
+   "url": "https://doi.org/10.26599/nr.2027.94909450",
+   "source": "Nano Research",
+   "date": "2026-12-21",
+   "authors": [
+    "Wenqi Han",
+    "Yudi Wang",
+    "Jie Zhang",
+    "Rongli Yang",
+    "Ming Lu",
+    "Dequan Cao",
+    "Lida Liu",
+    "Guangzhi Sun"
+   ],
+   "abstract": "Flexible perovskite solar cells (f-PSCs) offer a lightweight and mechanically compliant power source for distributed Internet-of-Things (IoT) electronics, yet device-level flexibility does not necessarily translate into reliable system-level integration. Conventional post-assembled architectures introduce mechanically vulnerable photovoltaic-circuit interfaces that can undergo relative displacement and contact failure under dynamic deformation. Here, we establish a monolithic photovoltaic-electronic integration strategy enabled by spatially selective spray coating, allowing photovoltaic functional layers to be directly constructed within pre-patterned circuitry on an ultrathin 25-μm polyimide substrate. The monolithically integrated architecture suppresses deformation-induced interconnection failure, retaining 84.31% of its initial PCE after 1,000 bending cycles at a radius of 2.5 mm, and sustains autonomous sensing and wireless communication across varying deformation states during outdoor flight. Beyond autonomous monitoring, the flexible self-sustaining node (F-SSN) enables bidirectional interaction with human-inaccessible environments through high-dimensional perception of rep…",
+   "doi": "10.26599/nr.2027.94909450",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "spin-coated polyimide film thickness",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-30"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Taiwan's Advanced Echem Materials and Japan's Toray to Form Polyimide Materials Joint Venture in Taoyuan in February 2027",
@@ -488,7 +556,7 @@
    "doi": "10.1038/s41467-026-81329-3",
    "cited_by": 0,
    "lang": "en",
-   "query": "high glass transition temperature polyimide",
+   "query": "high heat resistance polyimide film",
    "tags": [
     "고내열성"
    ],
@@ -506,7 +574,7 @@
    "abstract": "",
    "doi": "",
    "lang": "ko",
-   "query": "폴리이미드 소재",
+   "query": "PI첨단소재",
    "tags": [
     "시장·기업"
    ],
@@ -1261,26 +1329,26 @@
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Preparation and Properties of High-Temperature-Resistant Soluble Thermoplastic Polyimide Resin",
    "url": "https://doi.org/10.1088/1742-6596/3353/5/052030",
    "source": "Journal of Physics: Conference Series",
    "date": "2026-12-01",
    "authors": [
     "Guofen Xu",
-    "Zhenqiang Huang",
+    "Huang Zhenqiang",
     "Jian Qi",
     "Lei Wang",
     "Long Yan",
     "Wenjie Yuan",
     "Peiyuan Zhu",
-    "Guoqiang Kong"
+    "孔国强"
    ],
-   "abstract": "Abstract A series of processable, heat-resistant, soluble thermoplastic polyimide (TPI) resins with controllable molecular weight were designed and synthesized via a two-step “solution polycondensation-imidization” route, using 6FDA and asymmetric α-BPDA as dianhydride monomers, 6FODA (containing flexible ether linkages and trifluoromethyl groups) as diamine monomer, and phthalic anhydride (PA) as a non-reactive end-capper to regulate the degree of polymerization. The resin structures and properties were systematically characterized by Fourier transform infrared spectroscopy, rotational viscometry, dynamic mechanical analysis, and universal testing machines. The results show that the obtained TPI exhibits a glass transition temperature of 325 °C and is soluble in common organic solvents such as DMAc and DMF at room temperature. The molded specimens display an unnotched impact strength of 29.3 kJ/m 2 , tensile strength and modulus of 124.2 MPa and 4.918 GPa, flexural strength and modulus of 149.6 MPa and 4.742 GPa, elongation at break of 3.46%, and compressive strength of 250.4 MPa. The resin combines excellent heat resistance with good processability, showing promising potential f…",
+   "abstract": "A series of processable, heat-resistant, soluble thermoplastic polyimide (TPI) resins with controllable molecular weight were designed and synthesized via a two-step “solution polycondensation-imidization” route, using 6FDA and asymmetric α-BPDA as dianhydride monomers, 6FODA (containing flexible ether linkages and trifluoromethyl groups) as diamine monomer, and phthalic anhydride (PA) as a non-reactive end-capper to regulate the degree of polymerization. The resin structures and properties were systematically characterized by Fourier transform infrared spectroscopy, rotational viscometry, dynamic mechanical analysis, and universal testing machines. The results show that the obtained TPI exhibits a glass transition temperature of 325 °C and is soluble in common organic solvents such as DMAc and DMF at room temperature. The molded specimens display an unnotched impact strength of 29.3 kJ/m 2, tensile strength and modulus of 124.2 MPa and 4.918 GPa, flexural strength and modulus of 149.6 MPa and 4.742 GPa, elongation at break of 3.46%, and compressive strength of 250.4 MPa. The resin combines excellent heat resistance with good processability, showing promising potential for high-te…",
    "doi": "10.1088/1742-6596/3353/5/052030",
    "cited_by": 0,
    "lang": "en",
-   "query": "photosensitive polyimide",
+   "query": "poly(amic acid) dielectric",
    "tags": [
     "저온경화",
     "고내열성"
