@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T01:56:15+00:00",
+ "generated_at": "2026-12-31T01:46:28+00:00",
  "lookback_days": 30,
  "counts": {
   "news": 72,
-  "paper": 133,
+  "paper": 134,
   "preprint": 15
  },
  "tags": [
@@ -22,6 +22,33 @@
   "고내열성"
  ],
  "items": [
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Water Vapor Permeability in Polyimide Materials during Hybrid Bonding",
+   "url": "https://doi.org/10.2494/photopolymer.39.383",
+   "source": "Journal of Photopolymer Science and Technology",
+   "date": "2026-12-31",
+   "authors": [
+    "Kai Ishigami",
+    "Kota Nomura",
+    "Masaya Jukei",
+    "Yugo Tanigaki",
+    "Takenori Fujiwara",
+    "Yu Shoji",
+    "Hitoshi Araki"
+   ],
+   "abstract": "",
+   "doi": "10.2494/photopolymer.39.383",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "하이브리드 본딩"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-31"
+  },
   {
    "type": "news",
    "origin": "Google News",
@@ -57,7 +84,7 @@
    "doi": "10.1063/5.0365155",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "photosensitive polyimide",
    "tags": [
     "코팅·박막/후막",
     "고내열성"
@@ -156,7 +183,7 @@
    "doi": "10.1002/flm2.70122",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "photosensitive polyimide",
    "tags": [
     "PSPI·리소그래피",
     "저투과도·차광"
@@ -556,7 +583,7 @@
    "doi": "10.1038/s41467-026-81329-3",
    "cited_by": 0,
    "lang": "en",
-   "query": "high heat resistance polyimide film",
+   "query": "polyimide low dielectric constant",
    "tags": [
     "고내열성"
    ],
