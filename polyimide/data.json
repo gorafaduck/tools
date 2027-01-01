@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T01:46:28+00:00",
+ "generated_at": "2027-01-01T01:56:40+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 72,
-  "paper": 134,
+  "news": 74,
+  "paper": 137,
   "preprint": 15
  },
  "tags": [
@@ -25,6 +25,169 @@
   {
    "type": "paper",
    "origin": "Crossref",
+   "title": "Flexible ZnS:Cu ACEL devices with an integrated polyimide substrate-dielectric and electroless-plated silver electrode",
+   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
+   "source": "Materials Today Communications",
+   "date": "2027-01-01",
+   "authors": [
+    "Qia Zhang",
+    "Lin Wang",
+    "ShengYing Liu",
+    "LiGang Wu"
+   ],
+   "abstract": "Flexible alternating-current electroluminescent (ACEL) devices are promising candidates for deformable displays and wearable optoelectronics. However, their fabrication usually needs separate conductive electrodes and dielectric layers. These extra layers complicate the device structure and weaken its mechanical robustness. This work presents commercial polyimide (PI) film serves simultaneously as the flexible substrate and the dielectric layer, thereby eliminating the need for an additional dielectric coating. A uniform silver back electrode is directly in situ grown on the PI surface through a low-temperature electroless plating route combining with alkaline ring opening, potassium-silver ion exchange, and in situ borohydride reduction. The optimized electrode exhibits a sheet resistance of 0.52 Ω sq⁻¹. The emissive layer (a ZnS:Cu phosphor-PB binder composite) and the top electrode (a percolating silver nanowire) are then deposited by spin coating. The resulting device emits at approximately 480 nm, and the emission intensity can be tuned by the electrode conductivity, the emissive-layer thickness, and the driving voltage. The device retains stable electroluminescence and dissi…",
+   "doi": "10.1016/j.mtcomm.2026.116905",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-13"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "MXene/WS2 heterostructure-reinforced polyimide coatings with improved thermal stability, mechanical robustness, and wear resistance",
+   "url": "https://doi.org/10.1016/j.polymdegradstab.2026.112600",
+   "source": "Polymer Degradation and Stability",
+   "date": "2027-01-01",
+   "authors": [
+    "Wangfei Shen",
+    "Jingkang Liu",
+    "Qingzhe Zhang",
+    "Xinyi Zhang",
+    "Chunxia Wu",
+    "Yanming Wang",
+    "Gai Zhao",
+    "Xiaoliang Zhang"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.polymdegradstab.2026.112600",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "코팅·박막/후막",
+    "고내열성"
+   ],
+   "score": 7,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Preparation of intrinsically black polyimide films derived from oligoaniline via Boc protection–deprotection: full visible-light absorption and structure–property relationships",
+   "url": "https://doi.org/10.1016/j.eurpolymj.2026.115274",
+   "source": "European Polymer Journal",
+   "date": "2027-01-01",
+   "authors": [
+    "Yanchun Cai",
+    "Hanfu Wang",
+    "Fuling Qi",
+    "Xuemin Dai",
+    "Yurun Lyu",
+    "Yanna Zhang",
+    "Zhixin Dong",
+    "Zhaoyan Sun"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.eurpolymj.2026.115274",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "저투과도·차광"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-19"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Aqueous synthesis of chemically diverse photo-patternable polyimide dielectrics for IGZO thin-film transistor arrays and functional logic gates",
+   "url": "https://doi.org/10.1016/j.cej.2026.184451",
+   "source": "Chemical Engineering Journal",
+   "date": "2027-01-01",
+   "authors": [
+    "Subin Yoon",
+    "Yonghyun Albert Kwon",
+    "Min A Gwak",
+    "Minki Choi",
+    "Yu Jin Jeong",
+    "Min Sub Kim",
+    "Sang Woo Park",
+    "Yunho Kim"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.cej.2026.184451",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide varnish viscosity coating",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
+   "title": "Directly patternable bio-based Polyimide/POSS hybrids with simultaneously ultralow Dk and Df via UV-triggered thiol-ene click chemistry",
+   "url": "https://doi.org/10.1016/j.polymer.2026.131065",
+   "source": "Polymer",
+   "date": "2027-01-01",
+   "authors": [
+    "Xinhao Nie",
+    "Daliao Tao",
+    "Zhuo Wang",
+    "Yunzhi Fang",
+    "Jialong Zhang",
+    "Yuan Ji",
+    "Haoyuan Li",
+    "Xiaojun Peng"
+   ],
+   "abstract": "",
+   "doi": "10.1016/j.polymer.2026.131065",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "photosensitive polyimide",
+   "tags": [
+    "저유전(Dk/Df)"
+   ],
+   "score": 6,
+   "first_seen": "2026-11-03"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Copper oxide nanoparticle/stainless steel hybrid structures for non-enzymatic glucose detection",
+   "url": "https://doi.org/10.1039/d6na00575f",
+   "source": "Nanoscale Advances",
+   "date": "2027-01-01",
+   "authors": [
+    "Andrei V. Alaferdov",
+    "Bruna M. Hryniewicz",
+    "Kelly T.C. Thomaz",
+    "Jordelson Araújo Abreu Junior",
+    "Carolina C Carvalho Previdi Nunes",
+    "Fernando Idalirio de Lima Leite"
+   ],
+   "abstract": "The global prevalence of diabetes necessitates the development of cost-effective, durable, high-performance platforms for glucose monitoring. In this work, a flexible hybrid architecture for non-enzymatic glucose sensing is reported. The sensing platform, supported by a flexible polyimide (PI) substrate, consists of a stainless steel (SS) thin film-characterized by a non-flat granular morphology (average grain size ∼364 nm)-decorated with copper oxide nanoparticles (NPs). Fabricated via DC sputtering, followed by optimized thermal oxidation (310 °C for 2 h), the hybrid structure exhibits a distinct catalytic interface with a significant fraction (∼40%) of the glucose-sensitive polycrystalline CuO phase, as estimated by XPS and supported by SAED analysis. Structural characterization via HRSEM, HRTEM, and SAED reveals a uniform distribution of predominantly polycrystalline NPs (average size ∼11 nm) across the SS film, resulting in a high electrical conductivity of 6.7 kS cm-1. Electrochemical analysis demonstrates a sensitivity of 831 µA cm-2 mM-1 within a linear detection range of 1-5 mM and a limit of detection of 0.13 mM, determined from a linear calibration over the 1-5 mM range…",
+   "doi": "10.1039/d6na00575f",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 3,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "type": "paper",
+   "origin": "Crossref",
    "title": "Water Vapor Permeability in Polyimide Materials during Hybrid Bonding",
    "url": "https://doi.org/10.2494/photopolymer.39.383",
    "source": "Journal of Photopolymer Science and Technology",
@@ -42,12 +205,31 @@
    "doi": "10.2494/photopolymer.39.383",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide varnish viscosity coating",
+   "query": "photosensitive polyimide",
    "tags": [
     "하이브리드 본딩"
    ],
    "score": 6,
    "first_seen": "2026-12-31"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "Low-Dk PI Film Market Heats Up: Size to Hit $36.07mn by 2032 as HF Electronics Rise",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9US0VUcmdNVDdORXJtUWtzbjgxTnRNYk5CdkNNRGVTU0lpVlRhRmpZMEFKRWZ6SGlBWlZlZk03b2FkV1VSOTdFNkt4TmkwNjFyS3Z3?oc=5",
+   "source": "Longbridge",
+   "date": "2026-12-29",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "en",
+   "query": "polyimide dielectric",
+   "tags": [
+    "저유전(Dk/Df)",
+    "시장·기업"
+   ],
+   "score": 7,
+   "first_seen": "2027-01-01"
   },
   {
    "type": "news",
@@ -69,7 +251,35 @@
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
+   "title": "Silver Nanoparticle Inks for Piezoelectric Inkjet Printing: Particle Synthesis, Ink Formulation, and Printing Performance",
+   "url": "https://doi.org/10.3390/ma0004747498",
+   "source": "Materials",
+   "date": "2026-12-29",
+   "authors": [
+    "Yu Dong",
+    "Jiemin Dong",
+    "Wan Rong",
+    "Li Sun",
+    "Jianfei Liu",
+    "Yaxin Ji",
+    "Qigao Cao",
+    "Yukun Xiao"
+   ],
+   "abstract": "Piezoelectric inkjet printing enables digitally controlled, non-contact, on-demand deposition of conductive materials for flexible electronics. Its application requires suitable ink properties, reproducible pattern formation, and electrical conductivity after thermal treatment. In this work, silver nanoparticles are synthesized by ascorbic acid reduction at 25 °C in the presence of polyvinylpyrrolidone, treated with diethanolamine, and formulated into a conductive ink. The synthesized silver nanoparticles are nearly spherical with a DLS hydrodynamic size of 67.8 nm, and the lab-made ink exhibits a viscosity of approximately 15 mPa·s and a surface tension of 26.28 mN/m. Single-layer printing produces well-defined preset patterns on polyimide (PI) and polyethylene terephthalate (PET) films, while multilayer printing produces continuous silver lines and maintains favorable deposition stability. The printed silver-based patterns have a resistivity of 22.1 μΩ·cm after curing at 240 °C for 30 min. Printed lines on PET cured at 120 °C for 90 min are used as conductive connections in a simple circuit to light a bulb, and they remain conductive while being bent. This work provides a feasib…",
+   "doi": "10.3390/ma0004747498",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide low temperature cure",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 3,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
    "title": "Low-temperature solution-processable nonplanar cardo polyimide for high-performance high-temperature capacitive energy storage",
    "url": "https://doi.org/10.1063/5.0365155",
    "source": "Applied Physics Letters",
@@ -84,7 +294,7 @@
    "doi": "10.1063/5.0365155",
    "cited_by": 0,
    "lang": "en",
-   "query": "photosensitive polyimide",
+   "query": "high glass transition temperature polyimide",
    "tags": [
     "코팅·박막/후막",
     "고내열성"
@@ -161,14 +371,14 @@
    "doi": "10.26434/chemrxiv.15014890/v1",
    "cited_by": 0,
    "lang": "en",
-   "query": "polyimide thin film processing",
+   "query": "spin-coated polyimide film thickness",
    "tags": [],
    "score": 5,
    "first_seen": "2026-12-30"
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "High‐quality black patterning of polyimide enabled by endpoint‐triggered blackening that circumvents competitive UV absorption",
    "url": "https://doi.org/10.1002/flm2.70122",
    "source": "FlexMat",
@@ -179,11 +389,11 @@
     "Yunhao Wei",
     "Qinghua Lu"
    ],
-   "abstract": "Abstract Black polyimide photoresist (b‐PSPI) is a critical material for flexible display COE (Color Filter on Elastomer) technology. However, current carbon black‐doped polyimide photoresists face significant challenges, including severe residue issues and degraded dielectric properties, which fundamentally hinder the advancement of flexible organic light‐emitting diode. Our proposed endpoint‐triggered blacking strategy for polyimide photoresist employs a latent black dye anilino‐6‐dibutylamino‐3‐methylfluoran (ODB‐2) along with a thermally activated acid generator (thermal acid generators), which enables achieving endpoint blackening by the chain reaction of thermally activated acid‐catalyzed chromogenic transition at the curing stage of PSPI, thereby circumventing the competitive UV absorption between black additives and photoactive compounds (PAC) in the photosensitive system at the exposure stage, preserving the intrinsic photosensitivity of PSPI. Experimental results reveal that the b‐PSPIs exhibit tunable light‐shielding capability (optical density (OD) = 1.12 for PI‐6FAP‐40%, 0.28 OD value per 10 wt.% ODB‐2), enhanced photosensitivity (D 100 ≤ 185 mJ/cm 2 ), and high‐resol…",
+   "abstract": "Black polyimide photoresist (b‐PSPI) is a critical material for flexible display COE (Color Filter on Elastomer) technology. However, current carbon black‐doped polyimide photoresists face significant challenges, including severe residue issues and degraded dielectric properties, which fundamentally hinder the advancement of flexible organic light‐emitting diode. Our proposed endpoint‐triggered blacking strategy for polyimide photoresist employs a latent black dye anilino‐6‐dibutylamino‐3‐methylfluoran (ODB‐2) along with a thermally activated acid generator (thermal acid generators), which enables achieving endpoint blackening by the chain reaction of thermally activated acid‐catalyzed chromogenic transition at the curing stage of PSPI, thereby circumventing the competitive UV absorption between black additives and photoactive compounds (PAC) in the photosensitive system at the exposure stage, preserving the intrinsic photosensitivity of PSPI. Experimental results reveal that the b‐PSPIs exhibit tunable light‐shielding capability (optical density (OD) = 1.12 for PI‐6FAP‐40%, 0.28 OD value per 10 wt.% ODB‐2), enhanced photosensitivity (D 100 ≤ 185 mJ/cm 2), and high‐resolution (3 μ…",
    "doi": "10.1002/flm2.70122",
    "cited_by": 0,
    "lang": "en",
-   "query": "photosensitive polyimide",
+   "query": "poly(amic acid) solution coating film",
    "tags": [
     "PSPI·리소그래피",
     "저투과도·차광"
@@ -281,6 +491,34 @@
    ],
    "score": 8,
    "first_seen": "2026-12-26"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Design and 3D Printing of Multilayer Soft Bioelectronic Interfaces for Anatomy-Adapted ECoG Applications",
+   "url": "https://doi.org/10.3390/bioengineering0004691003",
+   "source": "Bioengineering",
+   "date": "2026-12-25",
+   "authors": [
+    "Adrian Onken",
+    "Niclas Gellert",
+    "Čestmír Vejmola",
+    "Noah Smith",
+    "Boutaina Zerrik",
+    "David Skvorc",
+    "Helmut Schütte",
+    "Stefan Gaßmann"
+   ],
+   "abstract": "Flexible bioelectronic interfaces require mechanically compliant architectures combining electrical functionality with adaptation to anatomical geometries. This study establishes a material-informed extrusion-based 3D-printing methodology for multilayer silicone-based bioelectronic interfaces, demonstrated using two anatomy-adapted ECoG electrode layouts. The printability, geometric resolution, layer formation, and multilayer integration of PDMS and a conductive silver-filled epoxy were evaluated. The flow and thermal cross-linking behavior of PDMS were utilized for intrinsic planarization and encapsulation without modifying the original material formulation. Printed conductors and electrodes were evaluated using four-point resistance measurements, electrochemical impedance spectroscopy, and optical surface profilometry. Minimum stable line widths of approximately 320 µm for PDMS and 280 µm for the conductive epoxy were achieved. Sequential deposition enabled electrically isolated routing across two functional layers with embedded conductive traces and defined exposed electrode sites. Electrical characterization confirmed conductive continuity, while enlarged 4 mm-diameter test el…",
+   "doi": "10.3390/bioengineering0004691003",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "spin-coated polyimide film thickness",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 4,
+   "first_seen": "2027-01-01"
   },
   {
    "type": "news",
@@ -563,27 +801,17 @@
    "first_seen": "2026-12-24"
   },
   {
-   "type": "paper",
-   "origin": "OpenAlex",
+   "type": "news",
+   "origin": "Google News",
    "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
-   "url": "https://doi.org/10.1038/s41467-026-81329-3",
-   "source": "Nature Communications",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVTBhTWZheDZlS3lGampGMWlIZEdLQ3JzYXRrMUhQcXFzVlUwX3puUGh1WjBUMTJBMGFGeHhIZm5GVjFHRXhkbWpneXloT0tvTXBxdHBPaEYwTk5CQk5z?oc=5",
+   "source": "Nature",
    "date": "2026-12-20",
-   "authors": [
-    "Guanghu He",
-    "Hang Luo",
-    "Deng Hu",
-    "Yuan Liu",
-    "Yuting Wan",
-    "Xiaona Li",
-    "Min Zhong",
-    "Ru Guo"
-   ],
+   "authors": [],
    "abstract": "Efficient capacitive energy storage at elevated temperatures requires polymer dielectrics to suppress leakage conduction under high electric fields. However, the molecular origin of this conduction loss and its relationship to thermally activated chain motion remain poorly defined. Here, positional-isomer engineering is used to modify the local conformation and electronic response of single-component polyimides (PIs) by relocating one amino group in the diamine unit among the para, meta and ortho positions. The ortho-linked PI exhibits the narrowest torsional distribution, lowest segmental mobility and smallest field-induced entropy response, together with weaker electronic coupling and higher inner reorganization energy. These molecular responses are associated with the lowest leakage current and highest DC resistivity among the three isomers. At 250 °C, PI-o achieves a discharge energy density of 5.12 J cm −3 and retains an efficiency above 96% over 10⁵ cycles at 300 MV m −1 . This work establishes positional-isomer engineering as a molecular strategy for tuning charge transport and capacitive energy storage in high-temperature polymer dielectrics.",
-   "doi": "10.1038/s41467-026-81329-3",
-   "cited_by": 0,
+   "doi": "",
    "lang": "en",
-   "query": "polyimide low dielectric constant",
+   "query": "high heat resistant polyimide",
    "tags": [
     "고내열성"
    ],
@@ -601,7 +829,7 @@
    "abstract": "",
    "doi": "",
    "lang": "ko",
-   "query": "PI첨단소재",
+   "query": "폴리이미드 소재",
    "tags": [
     "시장·기업"
    ],
@@ -759,34 +987,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Preparation of intrinsically black polyimide films derived from oligoaniline via Boc protection–deprotection: full visible-light absorption and structure–property relationships",
-   "url": "https://doi.org/10.1016/j.eurpolymj.2026.115274",
-   "source": "European Polymer Journal",
-   "date": "2026-12-15",
-   "authors": [
-    "Yanchun Cai",
-    "Hanfu Wang",
-    "Fuling Qi",
-    "Xuemin Dai",
-    "Yurun Lyu",
-    "Yanna Zhang",
-    "Zhixin Dong",
-    "Zhaoyan Sun"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.eurpolymj.2026.115274",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "light shielding polyimide",
-   "tags": [
-    "저투과도·차광"
-   ],
-   "score": 6,
-   "first_seen": "2026-12-19"
-  },
-  {
    "type": "news",
    "origin": "Google News",
    "title": "World Microporous Polyimide Film - Market Analysis, Forecast, Size, Trends and Insights",
@@ -839,30 +1039,6 @@
    ],
    "score": 4,
    "first_seen": "2026-12-16"
-  },
-  {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Flexible ZnS:Cu ACEL devices with an integrated polyimide substrate-dielectric and electroless-plated silver electrode",
-   "url": "https://doi.org/10.1016/j.mtcomm.2026.116905",
-   "source": "Materials Today Communications",
-   "date": "2026-12-13",
-   "authors": [
-    "Zhang Qia",
-    "Lin Wang",
-    "Shengying Liu",
-    "LiGang Wu"
-   ],
-   "abstract": "Flexible alternating-current electroluminescent (ACEL) devices are promising candidates for deformable displays and wearable optoelectronics. However, their fabrication usually needs separate conductive electrodes and dielectric layers. These extra layers complicate the device structure and weaken its mechanical robustness. This work presents commercial polyimide (PI) film serves simultaneously as the flexible substrate and the dielectric layer, thereby eliminating the need for an additional dielectric coating. A uniform silver back electrode is directly in situ grown on the PI surface through a low-temperature electroless plating route combining with alkaline ring opening, potassium-silver ion exchange, and in situ borohydride reduction. The optimized electrode exhibits a sheet resistance of 0.52 Ω sq⁻¹. The emissive layer (a ZnS:Cu phosphor-PB binder composite) and the top electrode (a percolating silver nanowire) are then deposited by spin coating. The resulting device emits at approximately 480 nm, and the emission intensity can be tuned by the electrode conductivity, the emissive-layer thickness, and the driving voltage. The device retains stable electroluminescence and dissi…",
-   "doi": "10.1016/j.mtcomm.2026.116905",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "low transmittance polyimide",
-   "tags": [
-    "코팅·박막/후막"
-   ],
-   "score": 9,
-   "first_seen": "2026-12-13"
   },
   {
    "type": "news",
@@ -1055,7 +1231,7 @@
   },
   {
    "type": "paper",
-   "origin": "Crossref",
+   "origin": "OpenAlex",
    "title": "Benzimidazole- and Catechol-Functionalized Photosensitive Polyimide for Palladium-Free Electroless Metallization toward Flexible Electronics and Energy Storage",
    "url": "https://doi.org/10.1021/acsami.6c17286",
    "source": "ACS Applied Materials & Interfaces",
@@ -1063,10 +1239,10 @@
    "authors": [
     "Wei Jie Mo",
     "Ze Ping Zhang",
-    "Wen Hong Ruan",
+    "Wenhong Ruan",
     "Min Zhi Rong"
    ],
-   "abstract": "Abstract The growing demand for flexible electronics and high-energy-density batteries calls for efficient, cost-effective, and environmentally benign selective metallization on polymer substrates. Conventional methods, however, suffer from complex procedures, high costs, and reliance on toxic palladium catalysts. Herein, a novel photosensitive polyimide bearing benzimidazole main-chain moieties and catechol side-chain grafts is developed for rapid, palladium-free, and area-selective electroless copper plating. The benzimidazole units anchor Ag+ ions, and their combined photoinduced electron transfer with catechol groups under UV irradiation reduces Ag+ to catalytically active Ag nanoparticles, initiating autocatalytic copper deposition. Beyond the excellent mechanical strength (104.3 MPa) and superior thermal stability (&gt;520 °C), the BIMPI-2OH film also exhibits high transparency and good solubility, overcoming typical drawbacks of conventional thermosetting polyimides. Meanwhile, the deposited copper layers show low roughness (average roughness = 12.30 nm), strong adhesion (level 5B), excellent conductivity (1.780 × 10−6 Ω cm), and outstanding bending durability (&gt;3.4 mill…",
+   "abstract": "The growing demand for flexible electronics and high-energy-density batteries calls for efficient, cost-effective, and environmentally benign selective metallization on polymer substrates. Conventional methods, however, suffer from complex procedures, high costs, and reliance on toxic palladium catalysts. Herein, a novel photosensitive polyimide bearing benzimidazole main-chain moieties and catechol side-chain grafts is developed for rapid, palladium-free, and area-selective electroless copper plating. The benzimidazole units anchor Ag+ ions, and their combined photoinduced electron transfer with catechol groups under UV irradiation reduces Ag+ to catalytically active Ag nanoparticles, initiating autocatalytic copper deposition. Beyond the excellent mechanical strength (104.3 MPa) and superior thermal stability (>520 °C), the BIMPI-2OH film also exhibits high transparency and good solubility, overcoming typical drawbacks of conventional thermosetting polyimides. Meanwhile, the deposited copper layers show low roughness (average roughness = 12.30 nm), strong adhesion (level 5B), excellent conductivity (1.780 × 10-6 Ω cm), and outstanding bending durability (>3.4 million cycles). No…",
    "doi": "10.1021/acsami.6c17286",
    "cited_by": 0,
    "lang": "en",
@@ -2144,34 +2320,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Aqueous synthesis of chemically diverse photo-patternable polyimide dielectrics for IGZO thin-film transistor arrays and functional logic gates",
-   "url": "https://doi.org/10.1016/j.cej.2026.184451",
-   "source": "Chemical Engineering Journal",
-   "date": "2026-11-20",
-   "authors": [
-    "Subin Yoon",
-    "Yonghyun Albert Kwon",
-    "Min Ah Kwak",
-    "Minki Choi",
-    "Yu Jin Jeong",
-    "Min Sub Kim",
-    "Sang Woo Park",
-    "Yunho Kim"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.cej.2026.184451",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [
-    "코팅·박막/후막"
-   ],
-   "score": 6,
-   "first_seen": "2026-11-21"
-  },
-  {
    "type": "news",
    "origin": "Google News",
    "title": "폴리이미드 매트릭스 프리프레그 시장 2035년 전망: 극초음속·재사용 발사체 수요가 성장 견인",
@@ -3175,34 +3323,6 @@
    ],
    "score": 8,
    "first_seen": "2026-11-06"
-  },
-  {
-   "type": "paper",
-   "origin": "OpenAlex",
-   "title": "Directly patternable bio-based Polyimide/POSS hybrids with simultaneously ultralow Dk and Df via UV-triggered thiol-ene click chemistry",
-   "url": "https://doi.org/10.1016/j.polymer.2026.131065",
-   "source": "Polymer",
-   "date": "2026-11-02",
-   "authors": [
-    "Xiumei Nie",
-    "Daliao Tao",
-    "Zhuo Wang",
-    "Yunzhi Fang",
-    "Jialong Zhang",
-    "Yuan Ji",
-    "Haoyuan Li",
-    "Xiaojun Peng"
-   ],
-   "abstract": "",
-   "doi": "10.1016/j.polymer.2026.131065",
-   "cited_by": 0,
-   "lang": "en",
-   "query": "photosensitive polyimide",
-   "tags": [
-    "저유전(Dk/Df)"
-   ],
-   "score": 6,
-   "first_seen": "2026-11-03"
   },
   {
    "type": "paper",
