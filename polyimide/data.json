@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T01:56:40+00:00",
+ "generated_at": "2027-01-02T02:00:54+00:00",
  "lookback_days": 30,
  "counts": {
-  "news": 74,
-  "paper": 137,
+  "news": 75,
+  "paper": 139,
   "preprint": 15
  },
  "tags": [
@@ -160,6 +160,24 @@
    "first_seen": "2026-11-03"
   },
   {
+   "type": "news",
+   "origin": "Google News",
+   "title": "반도체·항공우주 제조 수요에 글로벌 폴리이미드 봉재 튜빙 시장 2035년까지 성장 전망 - 뉴스 및 통계",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORTFuU1dsM3FGSUZWaG5zb2I2SzJGNE91bmNEWVpPd0pYWXlNdnFTLUpoR0FQNmFZM254bkRDUW1OakNPQ2V5M1dxVjhwTmlUcncyUG9zUmNNM1dkNGpVUXduTVpMZnpzQzE0b1lGdVRUb1cyVGVweUt5aV9MaFJMMDU2V05yejY3VFZobjRGN19XcXozb1B6TVZ5blcwVVh0ODdtdzV5UEIyek5xeGwwT2NjTW1JX1JJRmdLWVozM0NSc0hnQUlDOU5uRTFXUlVjSVA1Ui1sbF94WnBnb3MyU0Vn?oc=5",
+   "source": "IndexBox",
+   "date": "2027-01-01",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 패키징",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 5,
+   "first_seen": "2027-01-02"
+  },
+  {
    "type": "paper",
    "origin": "OpenAlex",
    "title": "Copper oxide nanoparticle/stainless steel hybrid structures for non-enzymatic glucose detection",
@@ -201,7 +219,7 @@
     "Yu Shoji",
     "Hitoshi Araki"
    ],
-   "abstract": "",
+   "abstract": "Hybrid bonding (HB) is attracting increasing attention for high density packaging. However, case studies from the past have reported that water was generated in inorganic dielectric materials during the HB process, leading to void formation. To address this issue, polyimide materials are considered to become promising dielectric layer candidates for HB because of their higher gas permeability when compared to inorganic materials. In this paper, we have confirmed that even when water is generated in polyimide materials, it can be released through the film. These results indicate that void free polymer-based HB can potentially be achieved.",
    "doi": "10.2494/photopolymer.39.383",
    "cited_by": 0,
    "lang": "en",
@@ -209,8 +227,29 @@
    "tags": [
     "하이브리드 본딩"
    ],
-   "score": 6,
+   "score": 9,
    "first_seen": "2026-12-31"
+  },
+  {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "Technical Scope: Decentralized Metasurface Hardware, Sparse Block-Toeplitz Mutual-Coupling Inversion, DAC-Free 2-Bit Shift-Register Actuation, and Closed-Loop Wavefront Telemetry (N_total ≥ 50,000 elements, T_cycle ≤ 0.50 ms, −40 °C to +85 °C",
+   "url": "https://doi.org/10.5281/zenodo.25838958",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "date": "2026-12-31",
+   "authors": [
+    "Claude Ouellette"
+   ],
+   "abstract": "Kynéo Humata lighthouse · prevent before cure. Research Extension on reference below, Technical Scope: Decentralized Metasurface Hardware, Sparse Block-Toeplitz Mutual-Coupling Inversion, DAC-Free 2-Bit Shift-Register Actuation, and Closed-Loop Wavefront Telemetry (N_total ≥ 50,000 elements, T_cycle ≤ 0.50 ms, −40 °C to +85 °C). 33. Kynéo TILE-RIS Claude Ouellette — Gestion Claude Ouellette · Laboratoire Kynéo (Laval / Montréal, Québec, Canada & Heyuan, Guangdong, China) · claude.ouellette@kyneo.ca · ORCID: 0009-0004-9535-5003 Executive Abstract Scaling passive Reconfigurable Intelligent Surfaces (RIS) from laboratory prototypes (~ 1,000 elements) to operational high-gain satellite, radar, and 6G apertures exceeding 50,000 radiating cells encounters three severe physical hardware barriers: (i) centralized row and column addressing lines suffer prohibitive capacitive-resistive (RC) charging delays that exceed sub-millisecond ionospheric coherence times, (ii) per-element analog Digital-to-Analog Converters (DACs) and high-frequency PIN diodes above 20 GHz impose unsustainable cost, static power dissipation, and dielectric insertion loss, and (iii) inter element electromagnetic cross…",
+   "doi": "10.5281/zenodo.25838958",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "polyimide thin film processing",
+   "tags": [
+    "저유전(Dk/Df)"
+   ],
+   "score": 5,
+   "first_seen": "2027-01-02"
   },
   {
    "type": "news",
@@ -521,6 +560,33 @@
    "first_seen": "2027-01-01"
   },
   {
+   "type": "paper",
+   "origin": "OpenAlex",
+   "title": "High-strength conductive polyimide fibers via low-cost and rapid TP/PEI-assisted Pd-free activation for electroless Cu plating",
+   "url": "https://doi.org/10.1016/j.jmrt.2026.12.213",
+   "source": "Journal of Materials Research and Technology",
+   "date": "2026-12-24",
+   "authors": [
+    "Jiafa He",
+    "Huapeng Li",
+    "Zhao Yizhi",
+    "Lue Huang",
+    "Haifeng Li",
+    "Wenjing Zhang",
+    "Xujun Mi"
+   ],
+   "abstract": "High-strength conductive polyimide (PI) fibers are attractive for lightweight and flexible electronic applications, yet conventional metallization often involves harsh surface treatments and costly Pd-based activation. In this study, tea polyphenols (TP) and polyethyleneimine (PEI) are used to construct an interfacial layer rich in phenolic hydroxyl and amine groups to promote Ag + adsorption and Ag seed formation, thereby enabling Pd-free activation for subsequent electroless Cu plating. This strategy avoids concentrated alkaline hydrolysis, which can induce imide-ring cleavage and compromise the mechanical properties of high-strength PI fibers. At a TP/PEI volume ratio of 5:1 and a modification time of 6 h, fine Ag seeds are uniformly distributed on the fiber surface. Electroless Cu plating for 20 min produces a continuous and uniform Cu coating on the PI fibers. The resulting Cu-coated PI fibers exhibit an optimal combination of electrical and mechanical properties, with an electrical conductivity of 7.79 × 10 6 S m -1 and a tensile strength of 2.95 GPa. After 60 min of ultrasound, the fibers retain 96.6% of their initial conductivity. After 300 bending cycles, the electrical r…",
+   "doi": "10.1016/j.jmrt.2026.12.213",
+   "cited_by": 0,
+   "lang": "en",
+   "query": "light shielding polyimide",
+   "tags": [
+    "코팅·박막/후막"
+   ],
+   "score": 6,
+   "first_seen": "2027-01-02"
+  },
+  {
    "type": "news",
    "origin": "Google News",
    "title": "Toray and AEMC form polyimide JV in Taiwan for semiconductor manufacturing",
@@ -729,7 +795,7 @@
    "doi": "10.26599/nr.2027.94909450",
    "cited_by": 0,
    "lang": "en",
-   "query": "spin-coated polyimide film thickness",
+   "query": "low transmittance polyimide",
    "tags": [
     "코팅·박막/후막"
    ],
@@ -1039,6 +1105,24 @@
    ],
    "score": 4,
    "first_seen": "2026-12-16"
+  },
+  {
+   "type": "news",
+   "origin": "Google News",
+   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-12-14",
+   "authors": [],
+   "abstract": "",
+   "doi": "",
+   "lang": "ko",
+   "query": "폴리이미드 반도체",
+   "tags": [
+    "시장·기업"
+   ],
+   "score": 4,
+   "first_seen": "2026-10-13"
   },
   {
    "type": "news",
@@ -1777,24 +1861,6 @@
    "tags": [],
    "score": 5,
    "first_seen": "2026-12-03"
-  },
-  {
-   "type": "news",
-   "origin": "Google News",
-   "title": "폴리이미드 필름 시장 규모, 점유율, 성장 보고서(2034년)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IY2hCVlFZQktpSDFROGpGNHVmVlRFc1ZwRHpZcHE5XzZwQzV6YmtYU1NWSjd0WHB3NGk1dENCeVdZZnZDVnpnLWVhN1VVNkFjSDhMUEZ0SFcwdkdhaTNVZ19CaS1nUVpXRDZwTWxacU96WjhqbGhBNjJlWHE?oc=5",
-   "source": "Fortune Business Insights",
-   "date": "2026-11-30",
-   "authors": [],
-   "abstract": "",
-   "doi": "",
-   "lang": "ko",
-   "query": "폴리이미드 박막",
-   "tags": [
-    "시장·기업"
-   ],
-   "score": 4,
-   "first_seen": "2026-10-13"
   },
   {
    "type": "news",
